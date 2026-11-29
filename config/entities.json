@@ -13,7 +13,10 @@
       "enabled": true,
       "color": "#175f4a",
       "name_en": "OpenAI",
-      "pricing_provider": "OpenAI"
+      "pricing_provider": "OpenAI",
+      "official_url": "https://openai.com/",
+      "description_zh": "AI 研究与产品公司，研发通用大模型、推理模型、ChatGPT 与开发者 API 平台。",
+      "description_en": "AI research and product company developing general-purpose models, reasoning models, ChatGPT and developer APIs."
     },
     {
       "id": "anthropic",
@@ -27,7 +30,10 @@
       "enabled": true,
       "color": "#bc6037",
       "name_en": "Anthropic",
-      "pricing_provider": "Anthropic"
+      "pricing_provider": "Anthropic",
+      "official_url": "https://www.anthropic.com/",
+      "description_zh": "AI 安全与模型研发公司，推出 Claude 系列大模型与开发者 API。",
+      "description_en": "AI safety and research company developing the Claude model family and developer APIs."
     },
     {
       "id": "google",
@@ -41,7 +47,10 @@
       "enabled": true,
       "color": "#336eab",
       "name_en": "Google",
-      "pricing_provider": "Google"
+      "pricing_provider": "Google",
+      "official_url": "https://deepmind.google/",
+      "description_zh": "Google AI 与 DeepMind 研发团队，推出 Gemini 系列模型与开发者 AI 工具。",
+      "description_en": "Google and DeepMind AI teams building the Gemini model family and developer AI tools."
     },
     {
       "id": "deepseek",
@@ -55,7 +64,10 @@
       "enabled": true,
       "color": "#4b62ba",
       "name_en": "DeepSeek",
-      "pricing_provider": "DeepSeek"
+      "pricing_provider": "DeepSeek",
+      "official_url": "https://api-docs.deepseek.com/",
+      "description_zh": "开源与 API 大模型研发机构，推出 DeepSeek 系列对话与推理模型。",
+      "description_en": "AI lab developing DeepSeek open-weight and API chat and reasoning models."
     },
     {
       "id": "qwen",
@@ -69,7 +81,10 @@
       "enabled": true,
       "color": "#6a5a95",
       "name_en": "Qwen",
-      "pricing_provider": "Alibaba Cloud"
+      "pricing_provider": "Alibaba Cloud",
+      "official_url": "https://qwen.ai/",
+      "description_zh": "阿里巴巴通义千问模型品牌，涵盖开源与商用多模态、推理和编程模型。",
+      "description_en": "Alibaba’s Qwen model family spanning open-weight and commercial multimodal, reasoning and coding models."
     },
     {
       "id": "zhipu",
@@ -89,7 +104,10 @@
       "pricing_provider": "Z.AI",
       "pricing_product_ids": [
         "glm-coding-plan"
-      ]
+      ],
+      "official_url": "https://z.ai/",
+      "description_zh": "智谱 AI（Z.AI），研发 GLM 系列大模型并提供编程与 API 计费服务。",
+      "description_en": "Zhipu AI (Z.AI), developer of the GLM model family, APIs and coding subscription plans."
     },
     {
       "id": "moonshot",
@@ -111,7 +129,10 @@
       "pricing_product_ids": [
         "kimi-code",
         "kimi-membership"
-      ]
+      ],
+      "official_url": "https://www.kimi.com/",
+      "description_zh": "月之暗面（Moonshot AI），研发 Kimi 大模型、对话助手及 Kimi Code 编程工具。",
+      "description_en": "Moonshot AI, developer of Kimi foundation models, assistant products and Kimi Code."
     },
     {
       "id": "minimax",
@@ -132,7 +153,10 @@
       "pricing_product_ids": [
         "minimax-token-plan",
         "minimax-m-plan"
-      ]
+      ],
+      "official_url": "https://www.minimax.io/",
+      "description_zh": "MiniMax 研发文本、语音、视频等多模态大模型，并提供开放平台 API 与套餐。",
+      "description_en": "MiniMax develops text, audio and video foundation models alongside developer APIs and token plans."
     },
     {
       "id": "tencent",
@@ -145,7 +169,10 @@
       "kind": "vendor",
       "enabled": true,
       "color": "#3478a3",
-      "name_en": "Tencent"
+      "name_en": "Tencent",
+      "official_url": "https://hunyuan.tencent.com/",
+      "description_zh": "腾讯混元大模型团队，覆盖文本、多模态生成与行业应用研发。",
+      "description_en": "Tencent Hunyuan AI team developing foundation models for text, multimodal generation and applications."
     },
     {
       "id": "meituan",
@@ -158,7 +185,10 @@
       "kind": "vendor",
       "enabled": true,
       "color": "#bc872b",
-      "name_en": "Meituan"
+      "name_en": "Meituan",
+      "official_url": "https://tech.meituan.com/",
+      "description_zh": "美团技术与 AI 团队，公布自研模型、客服 Agent 与工程实践进展。",
+      "description_en": "Meituan engineering and AI teams sharing model releases, customer-service agents and technical updates."
     },
     {
       "id": "grok",
@@ -171,7 +201,10 @@
       "kind": "model_brand",
       "enabled": true,
       "color": "#404044",
-      "name_en": "Grok"
+      "name_en": "Grok",
+      "official_url": "https://x.ai/",
+      "description_zh": "xAI 旗下 Grok 模型系列，提供对话、多模态推理与开发者 API 服务。",
+      "description_en": "xAI’s Grok model family offering conversational, multimodal reasoning and developer API services."
     },
     {
       "id": "meta",
@@ -184,7 +217,10 @@
       "kind": "vendor",
       "enabled": true,
       "color": "#4866aa",
-      "name_en": "Meta"
+      "name_en": "Meta",
+      "official_url": "https://ai.meta.com/",
+      "description_zh": "Meta AI 研究与开源模型团队，研发 Llama 系列模型及多模态技术。",
+      "description_en": "Meta AI research and engineering team developing the Llama model family and multimodal systems."
     },
     {
       "id": "openrouter",
@@ -197,7 +233,10 @@
       "kind": "api_platform",
       "enabled": true,
       "color": "#476c91",
-      "name_en": "OpenRouter"
+      "name_en": "OpenRouter",
+      "official_url": "https://openrouter.ai/",
+      "description_zh": "统一大模型 API 聚合与路由平台，汇总多家模型厂商接口、可用性与按量计费。",
+      "description_en": "Unified LLM API routing platform aggregating models, availability status and usage-based billing across providers."
     },
     {
       "id": "siliconflow",
@@ -212,7 +251,10 @@
       "kind": "api_platform",
       "enabled": true,
       "color": "#7157a6",
-      "pricing_provider": "硅基流动 SiliconFlow"
+      "pricing_provider": "硅基流动 SiliconFlow",
+      "official_url": "https://siliconflow.cn/",
+      "description_zh": "硅基流动（SiliconFlow），提供开源与商业大模型推理 API 及算力服务的平台。",
+      "description_en": "SiliconFlow AI cloud and API platform hosting open-weight and commercial model inference services."
     },
     {
       "id": "b-ai",
@@ -231,7 +273,10 @@
       "pricing_provider": "B.AI",
       "pricing_product_ids": [
         "b-ai-plan"
-      ]
+      ],
+      "official_url": "https://b.ai/",
+      "description_zh": "B.AI（Bank of AI），面向开发者提供多模型 API 接入、Token 套餐与工具集成平台。",
+      "description_en": "B.AI (Bank of AI), a multi-model API and subscription platform for developers and AI workflows."
     },
     {
       "id": "worldrouter",
@@ -246,7 +291,10 @@
       "kind": "api_platform",
       "enabled": true,
       "color": "#b56a30",
-      "pricing_provider": "WorldRouter"
+      "pricing_provider": "WorldRouter",
+      "official_url": "https://router.worldclaw.ai/",
+      "description_zh": "WorldRouter 模型路由与 API 聚合平台，提供多厂商模型接入与按量计费。",
+      "description_en": "WorldRouter model routing and API platform providing unified access and billing across AI models."
     },
     {
       "id": "nvidia",
@@ -259,7 +307,10 @@
       "kind": "vendor",
       "enabled": true,
       "color": "#527d32",
-      "name_en": "NVIDIA"
+      "name_en": "NVIDIA",
+      "official_url": "https://blogs.nvidia.com/blog/category/generative-ai/",
+      "description_zh": "NVIDIA AI 计算与推理基础设施公司，发布 AI 芯片、软件栈及基础模型进展。",
+      "description_en": "NVIDIA AI computing company advancing GPU platforms, inference stacks and foundation model research."
     },
     {
       "id": "discovery-loop",
@@ -272,7 +323,10 @@
       "kind": "vendor",
       "enabled": true,
       "color": "#527d69",
-      "name_en": "Discovery Loop"
+      "name_en": "Discovery Loop",
+      "official_url": "https://www.discoveryloop.com/",
+      "description_zh": "由 Jeff Dean 等人联合创立的 AI 研究机构 Discovery Loop。",
+      "description_en": "Discovery Loop, an AI research organization co-founded by Jeff Dean."
     },
     {
       "id": "codex",
@@ -288,7 +342,10 @@
       "name_en": "Codex",
       "pricing_product_ids": [
         "codex"
-      ]
+      ],
+      "official_url": "https://github.com/openai/codex",
+      "description_zh": "OpenAI 推出的本地与云端编程 Agent，包含开源 Codex CLI、桌面端及代码协作能力。",
+      "description_en": "OpenAI’s coding agent ecosystem, including the open-source Codex CLI and software engineering workflows."
     },
     {
       "id": "claude-code",
@@ -304,7 +361,10 @@
       "name_en": "Claude Code",
       "pricing_product_ids": [
         "claude-code"
-      ]
+      ],
+      "official_url": "https://code.claude.com/",
+      "description_zh": "Anthropic 推出的终端与 IDE 编程 Agent，支持代码理解、编辑与自动化工作流。",
+      "description_en": "Anthropic’s terminal and IDE coding agent for codebase understanding, editing and automated workflows."
     },
     {
       "id": "cursor",
@@ -321,7 +381,10 @@
       "pricing_product_ids": [
         "cursor",
         "cursor-x-subscription"
-      ]
+      ],
+      "official_url": "https://cursor.com/",
+      "description_zh": "集成多模型对话、自动补全与 Agent 编程能力的 AI 代码编辑器。",
+      "description_en": "AI code editor integrating multi-model chat, inline editing and autonomous coding agent workflows."
     },
     {
       "id": "gemini-cli",
@@ -337,7 +400,10 @@
       "name_en": "Gemini CLI",
       "pricing_product_ids": [
         "gemini-cli"
-      ]
+      ],
+      "official_url": "https://github.com/google-gemini/gemini-cli",
+      "description_zh": "Google 开源的终端 AI Agent 工具，在命令行中接入 Gemini 模型执行编程与系统任务。",
+      "description_en": "Google’s open-source terminal AI agent connecting Gemini models to local coding and command-line workflows."
     },
     {
       "id": "deepseek-harness",
@@ -350,7 +416,10 @@
       "kind": "application",
       "enabled": true,
       "color": "#6a5a95",
-      "name_en": "DeepSeek Harness"
+      "name_en": "DeepSeek Harness",
+      "official_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description_zh": "DeepSeek 开源的终端编程与任务执行 Agent 工具（DeepSeek Harness）。",
+      "description_en": "DeepSeek’s open-source terminal agent harness for coding and automated task execution."
     },
     {
       "id": "hermes",
@@ -363,7 +432,10 @@
       "kind": "application",
       "enabled": true,
       "color": "#317d73",
-      "name_en": "Hermes Agent"
+      "name_en": "Hermes Agent",
+      "official_url": "https://github.com/NousResearch/hermes-agent",
+      "description_zh": "Nous Research 开源的 Hermes Agent 工具，支持多模型终端推理与工具调用。",
+      "description_en": "Open-source Hermes Agent by Nous Research supporting multi-model reasoning and tool execution."
     },
     {
       "id": "opencode",
@@ -381,7 +453,10 @@
         "opencode",
         "opencode-go"
       ],
-      "pricing_provider": "OpenCode"
+      "pricing_provider": "OpenCode",
+      "official_url": "https://opencode.ai/",
+      "description_zh": "开源终端与桌面 AI 编程 Agent，支持多家模型接口与本地代码库操作。",
+      "description_en": "Open-source terminal and desktop AI coding agent supporting multiple model providers and local workflows."
     },
     {
       "id": "copilot",
@@ -397,7 +472,10 @@
       "name_en": "GitHub Copilot",
       "pricing_product_ids": [
         "github-copilot"
-      ]
+      ],
+      "official_url": "https://github.com/features/copilot",
+      "description_zh": "GitHub Copilot 编程助手与 CLI Agent，支持代码补全、代码审查与多模型开发工作流。",
+      "description_en": "GitHub Copilot coding assistant and CLI agent for code generation, review and multi-model developer workflows."
     },
     {
       "id": "qoder",
@@ -410,7 +488,10 @@
       "kind": "application",
       "enabled": true,
       "color": "#3478a3",
-      "name_en": "Qoder"
+      "name_en": "Qoder",
+      "official_url": "https://docs.qoder.com/release-notes/qoder",
+      "description_zh": "面向软件工程的 AI 编程 Agent 与 IDE 产品，支持自主任务规划与代码修改。",
+      "description_en": "AI coding agent and IDE designed for autonomous software engineering tasks and codebase editing."
     },
     {
       "id": "pi",
@@ -426,7 +507,10 @@
       "name_en": "Pi Agent Harness",
       "pricing_product_ids": [
         "pi"
-      ]
+      ],
+      "official_url": "https://pi.dev/",
+      "description_zh": "轻量可扩展的开源编程 Agent 工具（Pi Agent Harness），支持自定义工具与多模型接入。",
+      "description_en": "Lightweight extensible coding agent harness (Pi) supporting custom tools and multiple model providers."
     },
     {
       "id": "trae",
@@ -439,7 +523,10 @@
       "kind": "application",
       "enabled": true,
       "color": "#404044",
-      "name_en": "TRAE"
+      "name_en": "TRAE",
+      "official_url": "https://docs.trae.cn/ide_changelog",
+      "description_zh": "字节跳动旗下 AI 原生 IDE 与编程 Agent（TRAE），支持智能体编程与上下文工程。",
+      "description_en": "TRAE AI-native IDE and coding agent with integrated multi-step engineering and context workflows."
     },
     {
       "id": "zcode",
@@ -452,7 +539,10 @@
       "kind": "application",
       "enabled": true,
       "color": "#4866aa",
-      "name_en": "ZCode"
+      "name_en": "ZCode",
+      "official_url": "https://zcode.z.ai/",
+      "description_zh": "Z.AI（智谱）推出的 AI 编程 Agent 工具，结合 GLM 模型与套餐提供代码生成与任务执行。",
+      "description_en": "AI coding agent from Z.AI integrating GLM models and coding plans for automated software tasks."
     },
     {
       "id": "minimax-code",
@@ -465,7 +555,10 @@
       "kind": "application",
       "enabled": true,
       "color": "#175f4a",
-      "name_en": "MiniMax Code"
+      "name_en": "MiniMax Code",
+      "official_url": "https://github.com/MiniMax-AI/minimax-code",
+      "description_zh": "MiniMax 推出的编程 Agent CLI 工具，面向代码生成、调试与工程协作。",
+      "description_en": "MiniMax’s coding agent CLI designed for code generation, debugging and engineering workflows."
     },
     {
       "id": "deeptutor",
@@ -479,7 +572,10 @@
       "kind": "application",
       "enabled": true,
       "color": "#527d69",
-      "name_en": "DeepTutor"
+      "name_en": "DeepTutor",
+      "official_url": "https://github.com/HKUDS/DeepTutor",
+      "description_zh": "HKUDS 开源的多智能体教学与科研辅助 Agent 系统（DeepTutor）。",
+      "description_en": "Open-source multi-agent tutoring and research assistant system (DeepTutor) from HKUDS."
     },
     {
       "id": "devin",
@@ -497,7 +593,10 @@
       "color": "#946b35",
       "pricing_product_ids": [
         "devin"
-      ]
+      ],
+      "official_url": "https://devin.ai/",
+      "description_zh": "Cognition 旗下自主软件工程 Agent Devin 与 Windsurf AI IDE 产品线。",
+      "description_en": "Cognition’s autonomous software engineering agent Devin alongside the Windsurf AI IDE product line."
     },
     {
       "id": "cline",
@@ -512,7 +611,10 @@
       "color": "#bc6037",
       "pricing_product_ids": [
         "cline"
-      ]
+      ],
+      "official_url": "https://cline.bot/",
+      "description_zh": "开源自主编程 Agent 扩展与 SDK，支持浏览器操作、终端执行与多模型配置。",
+      "description_en": "Open-source autonomous coding agent extension and SDK with browser, terminal and multi-model support."
     },
     {
       "id": "aider",
@@ -527,7 +629,10 @@
       "color": "#317d73",
       "pricing_product_ids": [
         "aider"
-      ]
+      ],
+      "official_url": "https://aider.chat/",
+      "description_zh": "开源命令行结对编程 Agent 工具，支持基于 Git 工作流与主流大模型协作编辑代码。",
+      "description_en": "Open-source command-line AI pair programming tool working directly with local Git repositories and LLMs."
     },
     {
       "id": "kilo",
@@ -546,7 +651,10 @@
       "pricing_product_ids": [
         "kilo-code",
         "kilo-pass"
-      ]
+      ],
+      "official_url": "https://kilo.ai/",
+      "description_zh": "Kilo Code 开源 AI 编程 Agent 与模型接入服务，支持多种模式与团队权限管控。",
+      "description_en": "Kilo Code open-source AI coding agent and model pass service with configurable modes and permissions."
     },
     {
       "id": "kiro",
@@ -564,7 +672,10 @@
       "color": "#6a5a95",
       "pricing_product_ids": [
         "kiro"
-      ]
+      ],
+      "official_url": "https://kiro.dev/",
+      "description_zh": "AWS 推出的规范驱动（Spec-driven）AI 编程 IDE 与 CLI Agent 工具。",
+      "description_en": "AWS’s spec-driven AI coding IDE and CLI agent built for structured software development."
     },
     {
       "id": "kimi-code",
@@ -579,7 +690,10 @@
       "category": "agent",
       "kind": "application",
       "enabled": true,
-      "color": "#946b35"
+      "color": "#946b35",
+      "official_url": "https://github.com/MoonshotAI/kimi-code",
+      "description_zh": "月之暗面推出的 Kimi Code CLI 与桌面端编程 Agent 工具。",
+      "description_en": "Moonshot AI’s Kimi Code CLI and desktop coding agent tool."
     },
     {
       "id": "mimo",
@@ -595,7 +709,10 @@
       "category": "model",
       "kind": "model_brand",
       "enabled": true,
-      "color": "#bc6037"
+      "color": "#bc6037",
+      "official_url": "https://github.com/XiaomiMiMo/MiMo-Code",
+      "description_zh": "小米 MiMo 模型品牌与相关开源推理、编程能力发布。",
+      "description_en": "Xiaomi’s MiMo foundation model family and associated open-source coding releases."
     },
     {
       "id": "antigravity",
@@ -625,7 +742,10 @@
           "https://antigravity.google/"
         ],
         "checked_at": "2026-10-18"
-      }
+      },
+      "official_url": "https://antigravity.google/",
+      "description_zh": "Google 推出的 Agent 开发平台，包含桌面应用、CLI、IDE 扩展与插件生态。",
+      "description_en": "Google’s agent development platform featuring a desktop app, CLI, IDE extensions and plugin ecosystem."
     },
     {
       "id": "mistral",
@@ -654,7 +774,10 @@
           "https://opencode.ai/v2/docs/console/models/"
         ],
         "checked_at": "2026-10-20"
-      }
+      },
+      "official_url": "https://mistral.ai/",
+      "description_zh": "法国 AI 模型公司 Mistral AI，研发多模态、编程与时间序列大模型及 API。",
+      "description_en": "Mistral AI develops open-weight and commercial multimodal, coding and time-series models and APIs."
     }
   ]
 }

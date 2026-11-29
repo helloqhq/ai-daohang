@@ -67,11 +67,19 @@ test('interface zone shifts dates, preset ranges and month routing together',()=
  assert.equal(relevantMonths(index,'2026-09-30','2026-09-30','America/Los_Angeles').length,1);
  assert.equal(relevantMonths(index,'2026-10-01','2026-10-02','America/Los_Angeles').length,0);
 });
-test('footer clock combines month-day and HH:mm per zone across midnight and DST',()=>{
- assert.equal(formatClock('2026-10-17T06:32:00Z','Asia/Shanghai'),'10-17 14:32');
- assert.equal(formatClock('2026-10-17T06:32:00Z','America/Los_Angeles'),'10-16 23:32');
- assert.equal(formatClock('2026-10-17T07:00:00Z','America/Los_Angeles'),'10-17 00:00');
- assert.equal(formatClock('2026-11-01T08:59:00Z','America/Los_Angeles'),'11-01 01:59');
- assert.equal(formatClock('2026-11-01T09:00:00Z','America/Los_Angeles'),'11-01 01:00');
- assert.equal(formatClock(null,'Asia/Shanghai'),'');
+ test('footer clock combines month-day and HH:mm per zone across midnight and DST',()=>{
+  assert.equal(formatClock('2026-10-17T06:32:00Z','Asia/Shanghai'),'10-17 14:32');
+  assert.equal(formatClock('2026-10-17T06:32:00Z','America/Los_Angeles'),'10-16 23:32');
+  assert.equal(formatClock('2026-10-17T07:00:00Z','America/Los_Angeles'),'10-17 00:00');
+  assert.equal(formatClock('2026-11-01T08:59:00Z','America/Los_Angeles'),'11-01 01:59');
+  assert.equal(formatClock('2026-11-01T09:00:00Z','America/Los_Angeles'),'11-01 01:00');
+  assert.equal(formatClock(null,'Asia/Shanghai'),'');
+ });
+test('date-only events never split timezone-shifted datetime date groups',()=>{
+  const mixed=[
+    event('pst-25-late','2026-11-26T07:26:16Z','openai'), // 2026-11-25 23h PST
+    event('date-26','2026-11-26','openai'),               // literal 2026-11-26
+    event('pst-25-early','2026-11-26T02:50:10Z','openai'),// 2026-11-25 18h PST
+  ];
+  assert.deepEqual(filterEvents(mixed,catalog,filters,'America/Los_Angeles').map(e=>e.id),['date-26','pst-25-late','pst-25-early']);
 });

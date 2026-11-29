@@ -40,6 +40,10 @@ class Pipeline:
             require(set(person.get('entity_ids',[])) <= set(entity_ids), '人物引用不存在的对象')
             require(official_url(person.get('verification_url')), '人物缺少身份核实依据')
         for item in [*self.entities,*self.people]:
+            if 'description_zh' in item or 'description_en' in item:
+                require(all(isinstance(item.get(key),str) and item[key].strip() for key in ('description_zh','description_en')), '关注对象或人物简介必须同时提供中英文')
+            if item.get('official_url') is not None:
+                require(official_url(item['official_url']), '关注对象或人物官方主页链接必须为 HTTPS')
             admission=item.get('admission')
             if admission is not None:
                 require(all(isinstance(admission.get(key),str) and admission[key].strip() for key in ('ai_relevance_zh','ai_relevance_en','influence_reason_zh','influence_reason_en')), '自动纳入缺少 AI 关联及影响力依据')

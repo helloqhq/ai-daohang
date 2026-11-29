@@ -64,7 +64,7 @@ export function filterEvents(events, catalog, filters, timeZone = 'Asia/Shanghai
       if (!haystack.includes(query)) return false;
     }
     return true;
-  }).sort((a,b) => (b.published_at || '').localeCompare(a.published_at || ''));
+  }).sort((a,b) => dateKey(b.published_at, timeZone).localeCompare(dateKey(a.published_at, timeZone)) || (b.published_at || '').localeCompare(a.published_at || ''));
 }
 export function relevantMonths(index, from, to, timeZone = 'Asia/Shanghai') {
   return index.months.filter(m => (!from || !m.max_date || dateKey(m.max_date,timeZone) >= from) && (!to || !m.min_date || dateKey(m.min_date,timeZone) <= to));

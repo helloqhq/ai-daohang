@@ -26,7 +26,7 @@
 
 新增人物写 `config/sources.json` 的 `people`，来源用 `person_id` 关联。核实人物与账号分别进行；`entity_ids` 是可证实的关联产品／研究对象，不因同名或谈及某公司就虚构任职关系。尚无法建立现有契约所需的相关对象关系时保留候选，不制造占位厂商。
 
-对象与人物提供 `name_en`、别名、身份依据和 `admission`：
+对象与人物提供 `name_en`、别名、双语简介（`description_zh` / `description_en`，用于专题页首屏及 SEO 描述）、官网入口（`official_url`，HTTPS，用于专题页直达与 JSON-LD `sameAs`）、身份依据和 `admission`：
 
 ```json
 {

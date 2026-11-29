@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {resolveLanguage,translate,eventContent,coverageNote,CLOCK_ZONES} from '../public/assets/i18n.js';
+import {resolveLanguage,pathLanguage,alternatePath,rootPrefixForPath,translate,eventContent,coverageNote,CLOCK_ZONES} from '../public/assets/i18n.js';
 import {filterEvents} from '../public/assets/model.js';
 
 test('explicit URL language wins over saved preference and browser languages',()=>{
@@ -56,4 +56,26 @@ test('footer clock label and zone follow the interface language',()=>{
   assert.deepEqual(CLOCK_ZONES,{zh:'Asia/Shanghai',en:'America/Los_Angeles'});
   assert.equal(translate('zh','timezone'),'北京时间 UTC+8');
   assert.equal(translate('en','timezone',{zone:'PDT'}),'Pacific Time PDT');
+});
+test('pathLanguage, alternatePath and rootPrefixForPath map bilingual MPA routes deterministically',()=>{
+  assert.equal(pathLanguage('/'),'zh');
+  assert.equal(pathLanguage('/pricing/'),'zh');
+  assert.equal(pathLanguage('/en'),'en');
+  assert.equal(pathLanguage('/en/'),'en');
+  assert.equal(pathLanguage('/en/events/foo/'),'en');
+  assert.equal(alternatePath('/','en'),'/en/');
+  assert.equal(alternatePath('/en/','zh'),'/');
+  assert.equal(alternatePath('/pricing/','en'),'/en/pricing/');
+  assert.equal(alternatePath('/en/pricing/','zh'),'/pricing/');
+  assert.equal(alternatePath('/events/item-1/','en'),'/en/events/item-1/');
+  assert.equal(alternatePath('/en/privacy.html','zh'),'/privacy.html');
+  assert.equal(alternatePath('/privacy.html','en'),'/en/privacy.html');
+  assert.equal(rootPrefixForPath('/'),'./');
+  assert.equal(rootPrefixForPath('/en/'),'../');
+  assert.equal(rootPrefixForPath('/pricing/'),'../');
+  assert.equal(rootPrefixForPath('/en/pricing/'),'../../');
+  assert.equal(rootPrefixForPath('/events/a/'),'../../');
+  assert.equal(rootPrefixForPath('/en/events/a/'),'../../../');
+  assert.equal(rootPrefixForPath('/privacy.html'),'./');
+  assert.equal(rootPrefixForPath('/en/privacy.html'),'../');
 });

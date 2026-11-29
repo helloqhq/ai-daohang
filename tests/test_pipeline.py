@@ -182,6 +182,14 @@ class PipelineTests(unittest.TestCase):
         with patch('collector.storage.write_json',side_effect=lambda path,value: (_ for _ in ()).throw(OSError('disk')) if Path(path).name=='state.json' else write_json(path,value)):
             with self.assertRaises(OSError):self.p.store.replace_snapshot({'index.json':{}},{'state.json':{}})
         self.assertFalse((self.root/'public/data').exists())
+    def test_entity_and_people_descriptions_and_official_urls_are_validated(self):
+        pipeline=Pipeline(self.root)
+        pipeline.validate_config()
+        pipeline.entities[0]['description_en']=''
+        with self.assertRaises(ValidationError):pipeline.validate_config()
+        pipeline=Pipeline(self.root)
+        pipeline.people[0]['official_url']='http://insecure.example.com/'
+        with self.assertRaises(ValidationError):pipeline.validate_config()
 
 class ExtractionTests(unittest.TestCase):
     def setUp(self):

@@ -1,5 +1,5 @@
 import {escape,safeURL} from './render.js';
-import {translate} from './i18n.js';
+import {rootPrefixForPath,translate} from './i18n.js';
 import {pricingStatus,validDate,validateOffers,matchingOffers,renderOffers,renderOfferPanels,OFFER_KINDS} from './pricing-offers.js';
 export {pricingStatus} from './pricing-offers.js';
 
@@ -89,10 +89,15 @@ export function renderPricing(plans,language='zh',now=new Date(),filters={offer:
   }).join('');
 }
 
-export function createPricingView(getLanguage) {
+export function createPricingView(getLanguage,options={}) {
   const $=id=>document.getElementById(id);
+  if(!$('pricing-list')) return {load(){},render(){}};
+  const basePrefix=options.basePrefix ?? rootPrefixForPath(location.pathname);
+  const params=new URLSearchParams(location.search);
+  const initialProvider=params.get('provider')||'';
+  const initialCategory=PRICING_CATEGORIES.includes(params.get('category'))?params.get('category'):'all';
   const defaults={category:'all',provider:'',currency:'',query:'',offer:'all',offerKind:'',includeUnavailable:false};
-  const filters={...defaults};
+  const filters={...defaults,provider:initialProvider,category:initialCategory};
   let data=null,loading=false,failed=false;
   const t=(key,values)=>translate(getLanguage(),key,values);
   function updateScrollHints() {
@@ -103,7 +108,9 @@ export function createPricingView(getLanguage) {
   new ResizeObserver(updateScrollHints).observe($('pricing-list'));
   function render() {
     if(!data) {
-      $('pricing-list').innerHTML=failed?`<div class="empty-state" role="alert"><h3>${t('pricingLoadError')}</h3><button type="button" data-pricing-retry>${t('pricingRetry')}</button></div>`:`<div class="loading-state">${t('pricingLoading')}</div>`;
+      if(!$('pricing-list').innerHTML.trim() || failed) {
+        $('pricing-list').innerHTML=failed?`<div class="empty-state" role="alert"><h3>${t('pricingLoadError')}</h3><button type="button" data-pricing-retry>${t('pricingRetry')}</button></div>`:`<div class="loading-state">${t('pricingLoading')}</div>`;
+      }
       return;
     }
     const now=new Date();
@@ -128,9 +135,9 @@ export function createPricingView(getLanguage) {
   }
   async function load() {
     if(data||loading) return;
-    loading=true;failed=false;$('pricing-list').setAttribute('aria-busy','true');render();
+    loading=true;failed=false;$('pricing-list').setAttribute('aria-busy','true');
     try {
-      const response=await fetch(new URL('data/pricing.json',document.baseURI),{cache:'no-cache'});
+      const response=await fetch(new URL(`${basePrefix}data/pricing.json`,location.href),{cache:'no-cache'});
       if(!response.ok) throw new Error('Pricing unavailable');
       data=validatePricing(await response.json());
     } catch {failed=true;}

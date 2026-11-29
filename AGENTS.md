@@ -5,16 +5,17 @@
 ## 常用命令（项目根目录执行）
 
 ```sh
-npm run dev            # python3 http.server，服务 public/，http://localhost:4173
+npm run dev            # 先构建 dist/，再由 python3 http.server 纯静态服务 dist/，http://localhost:4173
 npm test               # 先 python3 -m unittest discover -s tests，再 node --test tests/*.test.mjs
 npm run validate       # python3 scripts/collect.py validate（校验公开数据快照）
-npm run build          # python3 scripts/build.py：校验并复制 public/ → dist/，再渲染计费表/SEO 文件
+npm run build          # python3 scripts/build.py：校验并复制 public/ → dist/，生成双语静态多页、llms.txt 与分片 Sitemap
 npm run pricing:build  # node scripts/build-pricing.mjs public：改 pricing.json 后生成 pricing.xml
 npm run catalog:inspect # 检查来源、计费映射与待复核项；不联网
 ```
 
 - 单独跑测试：`python3 -m unittest tests.test_pipeline -v`、`node --test tests/model.test.mjs`。
-- CI（`.github/workflows/pages.yml`，push 到 `main` 触发）：`npm test` → `npm run build` → 部署 `dist/` → IndexNow 通知。**`dist/` 不提交**，构建产物以线上 Actions 为准。
+- CI（`.github/workflows/pages.yml`，push 到 `main` 触发）：`npm test` → `npm run build` → 部署 `dist/` → 数据级增量 IndexNow 通知。**`dist/` 不提交**，构建产物以线上 Actions 为准。
+- 路由约定：中文页面位于根路径（`/`、`/pricing/`、`/events/<id>/`、`/entities/<id>/`、`/people/<id>/`、`/archive/YYYY-MM/`），英文镜像位于 `/en/`；修改 `config/entities.json` 或 `config/sources.json` 中的 `description_zh/en`、`official_url` 后须运行 `refresh` 与 `validate` 同步到 `public/data/catalog.json`。
 
 ## 采集/数据流水线（scripts/collect.py）
 

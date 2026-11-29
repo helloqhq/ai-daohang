@@ -12,6 +12,33 @@ export function resolveLanguage(search, stored, browserLanguages = []) {
   return 'en';
 }
 
+export function pathLanguage(pathname = '/') {
+  return pathname === '/en' || pathname.startsWith('/en/') ? 'en' : 'zh';
+}
+
+export function alternatePath(pathname = '/', targetLanguage = 'zh') {
+  let clean = (pathname || '/').replace(/\/{2,}/g, '/');
+  if (!clean.startsWith('/')) clean = '/' + clean;
+  if (clean === '/index.html') clean = '/';
+  if (clean === '/en' || clean === '/en/index.html') clean = '/en/';
+  const base = clean === '/en/' ? '/' : clean.startsWith('/en/') ? clean.slice(3) : clean;
+  if (targetLanguage === 'en') {
+    return base === '/' ? '/en/' : `/en${base}`;
+  }
+  return base || '/';
+}
+
+export function rootPrefixForPath(pathname = '/') {
+  let clean = (pathname || '/').replace(/\/{2,}/g, '/');
+  if (!clean.startsWith('/')) clean = '/' + clean;
+  if (clean === '/') return './';
+  const trimmed = clean.slice(1);
+  const parts = trimmed.split('/');
+  // Directory paths end with '/'; file paths (e.g. /en/privacy.html) have one less folder depth.
+  const depth = clean.endsWith('/') ? parts.length - 1 : parts.length - 1;
+  return depth <= 0 ? './' : '../'.repeat(depth);
+}
+
 // Time zone per interface language: Chinese shows Beijing time, English shows US Pacific time.
 export const INTERFACE_ZONES = {zh:'Asia/Shanghai',en:'America/Los_Angeles'};
 export const CLOCK_ZONES = INTERFACE_ZONES;
@@ -310,6 +337,36 @@ export const messages = {
   retry: ['请刷新重试。', 'Please refresh and try again.'],
   chineseOnly: ['仅有中文内容', 'Available in Chinese'],
   noteUnavailable: ['请查看原始来源了解详情。', 'See the original source for details.'],
+  pricingSeoTitle: ['AI 模型 API、Token Plan 与 Agent 计费方案对照｜AI 简报', 'AI Model API, Token Plan & Agent Pricing | AI Brief'],
+  pricingDescription: ['核验汇总 OpenAI、Anthropic、Google、DeepSeek、Qwen、智谱、MiniMax、Cursor、Claude Code、Codex 等模型 API、Token Plan、聊天与 Agent 计费方案、免费额度及折扣渠道。', 'Verified pricing comparison for AI model APIs, token plans, chat and coding agent subscriptions, including free allowances and discounts across OpenAI, Anthropic, Google, DeepSeek, Cursor and Codex.'],
+  viewDetail: ['查看详情页', 'View full page'],
+  allUpdatesLink: ['全部最新动态', 'All latest updates'],
+  eventBreadcrumb: ['动态详情', 'Update'],
+  relatedEventsHeading: ['关联事件', 'Related updates'],
+  importanceReasonHeading: ['入选理由', 'Why it matters'],
+  entityBreadcrumb: ['关注对象', 'Entities'],
+  peopleBreadcrumb: ['AI 人物', 'People'],
+  archiveBreadcrumb: ['月度归档', 'Archive'],
+  archiveTitle: ['{month} AI 动态月度归档', '{month} AI Updates Archive'],
+  archiveDescription: ['{month} 期间收录的 {count} 条 AI 模型、编程 Agent、平台与负责人重要动态汇总，附中英文摘要与原始来源。', 'Complete archive of {count} curated AI model, coding agent, platform and leadership updates from {month} with bilingual summaries and sources.'],
+  entitySeoTitle: ['{name} 最新动态与更新汇总｜AI 简报', '{name} Updates & Releases | AI Brief'],
+  entityDescription: ['持续追踪 {name} 的最新模型发布、工具更新、官方公告与关联计费方案，已收录 {count} 条已核实动态。', 'Track {name} releases, model updates, product changes and pricing plans across {count} verified updates.'],
+  personSeoTitle: ['{name} 最新 AI 动态与观点｜AI 简报', '{name} AI Updates & Commentary | AI Brief'],
+  personDescription: ['跟踪 {name} 公开发布的 AI 一手预告、行业观点与产品进展，已收录 {count} 条核实动态。', 'Follow {name} first-hand AI previews, commentary and product updates across {count} verified posts.'],
+  officialSite: ['官方主页', 'Official website'],
+  relatedPricing: ['查看关联计费方案', 'View related pricing'],
+  noEntityUpdates: ['该对象暂未收录符合条件的已发布动态。', 'No published updates recorded for this entity yet.'],
+  monthlyArchive: ['月度归档', 'Monthly archive'],
+  prevMonth: ['上一月', 'Previous month'],
+  nextMonth: ['下一月', 'Next month'],
+  entityEventsCount: ['共 {count} 条已核实动态', '{count} verified updates'],
+  relatedObjectsLabel: ['关联对象', 'Related entities'],
+  verifiedSourcesLabel: ['已核实信源', 'Verified sources'],
+  categoryModelLabel: ['模型厂商 / 品牌', 'Model provider / brand'],
+  categoryAgentLabel: ['编程 Agent', 'Coding Agent'],
+  categoryPlatformLabel: ['API 平台', 'API Platform'],
+  categoryPersonLabel: ['AI 人物', 'AI Leader / Researcher'],
+  featuredEntities: ['热门专题', 'Topics'],
 };
 
 export function translate(language, key, values = {}) {

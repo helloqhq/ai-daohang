@@ -1,4 +1,4 @@
-import {LANGUAGE_STORAGE_KEY,translate} from './i18n.js';
+import {LANGUAGE_STORAGE_KEY,alternatePath,rootPrefixForPath,translate} from './i18n.js';
 import {syncAnalytics} from './analytics.js';
 
 export const CONSENT_STORAGE_KEY='ai-brief-storage-consent';
@@ -57,6 +57,8 @@ export function createPrivacyPreferences(storage=browserStorage(),now=()=>Date.n
 }
 
 export function initCookieControls(preferences,getLanguage) {
+  const rootPrefix=rootPrefixForPath(location.pathname);
+  const privacyHref=language=>`${rootPrefix}${language==='en'?'en/':''}privacy.html#browser-storage`;
   const container=document.createElement('div');
   container.innerHTML=`
     <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-title" hidden>
@@ -64,7 +66,7 @@ export function initCookieControls(preferences,getLanguage) {
         <div class="cookie-copy">
           <h2 id="cookie-title" data-i18n="cookieTitle"></h2>
           <p data-i18n="cookieIntro"></p>
-          <a class="cookie-policy" href="./privacy.html#browser-storage" data-legal-link data-i18n="cookiePolicy"></a>
+          <a class="cookie-policy" href="${privacyHref(getLanguage())}" data-legal-link data-i18n="cookiePolicy"></a>
         </div>
         <div class="cookie-actions">
           <button type="button" class="consent-button consent-primary" data-consent="all" data-i18n="cookieAcceptAll"></button>
@@ -87,7 +89,7 @@ export function initCookieControls(preferences,getLanguage) {
         <input type="checkbox" id="cookie-analytics" data-i18n-aria-label="cookieAnalytics">
       </label>
       <p class="cookie-tracking" data-i18n="cookieTracking"></p>
-      <a class="cookie-policy" href="./privacy.html#browser-storage" data-legal-link data-i18n="cookiePolicy"></a>
+      <a class="cookie-policy" href="${privacyHref(getLanguage())}" data-legal-link data-i18n="cookiePolicy"></a>
       <div class="cookie-dialog-actions">
         <button type="button" class="consent-button consent-primary" data-consent="all" data-i18n="cookieAcceptAll"></button>
         <button type="button" class="consent-button" data-consent="necessary" data-i18n="cookieNecessaryOnly"></button>
@@ -108,7 +110,10 @@ export function initCookieControls(preferences,getLanguage) {
     container.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=translate(language,el.dataset.i18n));
     container.querySelectorAll('[data-i18n-aria-label]').forEach(el=>el.setAttribute('aria-label',translate(language,el.dataset.i18nAriaLabel)));
     document.querySelectorAll('[data-legal-link]').forEach(link=>{
-      const url=new URL(link.href);url.searchParams.set('lang',language);link.href=url.href;
+      const url=new URL(link.href,location.href);
+      url.searchParams.delete('lang');
+      url.pathname=alternatePath(url.pathname,language);
+      link.href=url.href;
     });
     banner.hidden=Boolean(preferences.consent);
     document.body.style.setProperty('--cookie-space',banner.hidden?'0px':`${banner.offsetHeight}px`);

@@ -37,11 +37,11 @@
 
 ## 关注对象与信息源
 
-关注对象记录：`id`、`name`、`aliases`、`category`（模型或 Agent）、`kind`（厂商、模型品牌、应用或运行工具）、`enabled`，需要时附所属组织及模型系列关系。
+关注对象记录：`id`、`name`、`aliases`、`category`（模型或 Agent）、`kind`（厂商、模型品牌、应用或运行工具）、`enabled`，需要时附所属组织、模型系列关系，以及可选的双语简介 `description_zh`/`description_en` 与官方主页 `official_url`（用于专题页首屏简介及 JSON-LD `sameAs` 实体锚定）。
 
 `kind` 实际支持模型侧 vendor、model_brand、api_platform，Agent 侧 application、runtime、framework。四类网页筛选由这些对象及人物投影而来，不把网页分类直接写入 category。自动纳入对象／人物用可选 `admission` 保存双语 AI 关联、影响力理由、HTTPS 证据链接及核实日期；结构由配置校验检查，证据真实性仍由 agent 判断。
 
-负责人记录：`id`、`name`、`entity_ids`、身份核实链接和已经核实的账号入口。官网能核实身份不等于所有同名账号都属于该人。
+负责人记录：`id`、`name`、`entity_ids`、身份核实链接和已经核实的账号入口，以及可选的双语简介 `description_zh`/`description_en` 与官方主页 `official_url`。官网能核实身份不等于所有同名账号都属于该人。
 
 人物范围包含已核实且有重要 AI 一手信息的负责人、研究者和项目作者。配置校验检查人物 ID 唯一、人物与来源关联有效、子类型与类别匹配、来源平台有效及已核实来源的身份依据，避免自动扩充产生悬空引用。
 

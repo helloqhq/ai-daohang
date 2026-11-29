@@ -1,8 +1,24 @@
-import {resolveLanguage,translate} from './i18n.js';
+import {LANGUAGES,alternatePath,pathLanguage,translate} from './i18n.js';
 import {createPrivacyPreferences,initCookieControls} from './privacy.js';
 
 const preferences=createPrivacyPreferences();
-let language=resolveLanguage(location.search,preferences.language(),navigator.languages?.length?navigator.languages:[navigator.language]);
+const currentPathLang=pathLanguage(location.pathname);
+
+(function handleLegacyLangQuery() {
+  const url=new URL(location.href);
+  const requested=url.searchParams.get('lang');
+  if(LANGUAGES.includes(requested)) {
+    url.searchParams.delete('lang');
+    if(requested!==currentPathLang) {
+      url.pathname=alternatePath(url.pathname,requested);
+      location.replace(url.href);
+      return;
+    }
+    history.replaceState(null,'',url);
+  }
+})();
+
+let language=currentPathLang;
 const cookieControls=initCookieControls(preferences,()=>language);
 function applyLanguage() {
   const t=key=>translate(language,key);
@@ -17,9 +33,14 @@ function applyLanguage() {
   cookieControls.refresh();
 }
 document.querySelectorAll('[data-language]').forEach(button=>button.addEventListener('click',()=>{
-  language=button.dataset.language;
-  preferences.rememberLanguage(language);
-  const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url);
-  applyLanguage();
+  const next=button.dataset.language;
+  preferences.rememberLanguage(next);
+  const url=new URL(location.href);
+  url.searchParams.delete('lang');
+  const nextPath=alternatePath(url.pathname,next);
+  if(nextPath!==url.pathname || location.search.includes('lang=')) {
+    url.pathname=nextPath;
+    location.assign(url.href);
+  }
 }));
 applyLanguage();

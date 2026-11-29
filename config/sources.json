@@ -1574,7 +1574,10 @@
         "openai"
       ],
       "verification_url": "https://openai.com/our-structure/",
-      "name_en": "Sam Altman"
+      "name_en": "Sam Altman",
+      "official_url": "https://blog.samaltman.com/",
+      "description_zh": "OpenAI 联合创始人兼 CEO，在个人博客分享关于 AI 模型演进、算力与行业影响的观点。",
+      "description_en": "Co-founder and CEO of OpenAI, sharing essays on AI model progress, compute and industry direction."
     },
     {
       "id": "dario-amodei",
@@ -1583,7 +1586,10 @@
         "anthropic"
       ],
       "verification_url": "https://www.anthropic.com/company/leadership",
-      "name_en": "Dario Amodei"
+      "name_en": "Dario Amodei",
+      "official_url": "https://www.darioamodei.com/",
+      "description_zh": "Anthropic 联合创始人兼 CEO，发表关于 AI 安全、前沿能力与社会影响的深度文章。",
+      "description_en": "Co-founder and CEO of Anthropic, writing on AI safety, frontier capabilities and societal impact."
     },
     {
       "id": "elon-musk",
@@ -1593,7 +1599,10 @@
       ],
       "role": "Tesla 联合创始人、CEO",
       "verification_url": "https://www.tesla.com/elon-musk",
-      "name_en": "Elon Musk"
+      "name_en": "Elon Musk",
+      "official_url": "https://x.com/elonmusk",
+      "description_zh": "xAI、Tesla 与 SpaceX 负责人，经常在 X 发布 Grok 模型及 AI 基础设施的一手动态。",
+      "description_en": "Leader of xAI, Tesla and SpaceX, sharing first-hand updates on Grok models and AI infrastructure."
     },
     {
       "id": "mark-zuckerberg",
@@ -1603,7 +1612,10 @@
       ],
       "role": "Meta 创始人、CEO",
       "verification_url": "https://about.fb.com/news/2026/01/dina-powell-mccormick-joins-meta-as-president-and-vice-chairman/",
-      "name_en": "Mark Zuckerberg"
+      "name_en": "Mark Zuckerberg",
+      "official_url": "https://www.threads.com/@zuck",
+      "description_zh": "Meta 创始人兼 CEO，公布 Llama 开源模型、Meta AI 与计算基础设施进展。",
+      "description_en": "Founder and CEO of Meta, announcing updates on Llama open-weight models, Meta AI and AI infrastructure."
     },
     {
       "id": "jensen-huang",
@@ -1613,7 +1625,10 @@
       ],
       "role": "NVIDIA 创始人、总裁兼 CEO",
       "verification_url": "https://blogs.nvidia.com/blog/author/jen-hsun-huang/",
-      "name_en": "Jensen Huang"
+      "name_en": "Jensen Huang",
+      "official_url": "https://blogs.nvidia.com/blog/author/jen-hsun-huang/",
+      "description_zh": "NVIDIA 创始人、总裁兼 CEO，围绕 AI 算力架构、推理系统与产业落地发表署名文章与演讲。",
+      "description_en": "Founder, President and CEO of NVIDIA, sharing perspectives on AI computing architectures and deployment."
     },
     {
       "id": "demis-hassabis",
@@ -1623,7 +1638,10 @@
       ],
       "role": "Google DeepMind 主席、Alphabet 首席科学家",
       "verification_url": "https://blog.google/authors/demis-hassabis/",
-      "name_en": "Demis Hassabis"
+      "name_en": "Demis Hassabis",
+      "official_url": "https://x.com/demishassabis",
+      "description_zh": "Google DeepMind 联合创始人兼 CEO、Alphabet 首席科学家，分享 Gemini 与科学 AI 进展。",
+      "description_en": "Co-founder and CEO of Google DeepMind and Chief Scientist at Alphabet, sharing Gemini and AI for science updates."
     },
     {
       "id": "jeff-dean",
@@ -1633,7 +1651,10 @@
       ],
       "role": "Discovery Loop 联合创始人；前 Google 首席科学家",
       "verification_url": "https://www.discoveryloop.com/",
-      "name_en": "Jeff Dean"
+      "name_en": "Jeff Dean",
+      "official_url": "https://x.com/JeffDean",
+      "description_zh": "Discovery Loop 联合创始人、前 Google 首席科学家，关注机器学习系统、研究与前沿模型。",
+      "description_en": "Co-founder of Discovery Loop and former Google Chief Scientist, sharing insights on ML systems and research."
     },
     {
       "id": "thibault-sottiaux",
@@ -1650,7 +1671,10 @@
       ],
       "role": "OpenAI 技术团队成员，负责 Codex",
       "role_en": "Member of Technical Staff at OpenAI, leading Codex",
-      "verification_url": "https://forum.openai.com/public/events/codex-is-for-everyone-why-codex-matters-beyond-code-fa40puy7wi"
+      "verification_url": "https://forum.openai.com/public/events/codex-is-for-everyone-why-codex-matters-beyond-code-fa40puy7wi",
+      "official_url": "https://x.com/thsottiaux",
+      "description_zh": "OpenAI 技术团队成员及 Codex 负责人，常在 X 同步 Codex 更新、模型能力与服务状态。",
+      "description_en": "OpenAI Member of Technical Staff leading Codex, sharing product updates, capability notes and service status."
     }
   ]
 }

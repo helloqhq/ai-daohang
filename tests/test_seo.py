@@ -11,7 +11,7 @@ from unittest.mock import patch
 from urllib.error import URLError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from build_seo import NAMESPACE, build_sitemaps, page_inputs
+from build_seo import NAMESPACE, XHTML_NAMESPACE, build_sitemaps, page_inputs
 from indexnow import payload, submit
 
 
@@ -25,7 +25,26 @@ class SEOTests(unittest.TestCase):
         (public / 'assets').mkdir()
         (public / 'index.html').write_text('<link rel="canonical" href="https://go2-ai.com/">')
         (public / 'contact.html').write_text('<link rel="canonical" href="https://go2-ai.com/contact.html">')
-        (public / 'data/index.json').write_text('{}')
+        (public / 'data/index.json').write_text(json.dumps({
+            'snapshot_id': 's1',
+            'generated_at': '2026-10-03T08:00:00+00:00',
+            'months': [{'month': '2026-10', 'path': 'events/2026-10.json', 'count': 1}],
+            'event_locations': {'ev-1': '2026-10'},
+        }))
+        (public / 'data/catalog.json').write_text(json.dumps({
+            'entities': [{'id': 'openai', 'name': 'OpenAI', 'enabled': True}],
+            'people': [{'id': 'sam', 'name': 'Sam'}],
+            'sources': [{'id': 'sam-blog', 'person_id': 'sam', 'entity_ids': ['openai']}],
+        }))
+        (public / 'data/pricing.json').write_text('{"version":1,"checked_at":"2026-10-03","plans":[]}')
+        (public / 'data/events/2026-10.json').write_text(json.dumps({
+            'snapshot_id': 's1',
+            'events': [{
+                'id': 'ev-1', 'entity_ids': ['openai'],
+                'sources': [{'source_id': 'sam-blog'}],
+                'published_at': '2026-10-03T08:00:00Z',
+            }],
+        }))
         (public / 'indexnow-key.txt').write_text('12345678abcdef12')
         (public / 'sitemap.xml').write_text(f'<urlset xmlns="{NAMESPACE}"><url><loc>https://go2-ai.com/</loc><lastmod>2026-10-03</lastmod></url><url><loc>https://go2-ai.com/contact.html</loc><lastmod>2026-10-03</lastmod></url></urlset>')
         self.git('init', '-q')
@@ -60,31 +79,79 @@ class SEOTests(unittest.TestCase):
         self.assertEqual({datetime.fromisoformat(value) for value in first.values()},
                          {datetime.fromisoformat('2026-10-03T08:00:00+00:00')})
 
-    def test_data_changes_only_update_homepage_and_indexnow_list(self):
+    def test_sharded_sitemaps_include_hreflang_and_remove_manifest(self):
+        manifest = {
+            'generated_at': '2026-10-08T03:00:00+00:00',
+            'routes': [
+                {'shard': 'pages', 'zh_path': '/', 'en_path': '/en/', 'lastmod': '2026-10-08T03:00:00+00:00', 'git_inputs': []},
+                {'shard': 'pages', 'zh_path': '/contact.html', 'en_path': '/en/contact.html', 'lastmod': None, 'git_inputs': ['public/contact.html']},
+                {'shard': 'entities', 'zh_path': '/entities/openai/', 'en_path': '/en/entities/openai/', 'lastmod': '2026-10-07T00:00:00+00:00', 'git_inputs': []},
+                {'shard': 'events', 'zh_path': '/events/ev-1/', 'en_path': '/en/events/ev-1/', 'lastmod': '2026-10-06T00:00:00+00:00', 'git_inputs': []},
+            ],
+        }
+        (self.destination / '.ssg-manifest.json').write_text(json.dumps(manifest))
+        build_sitemaps(self.root, self.destination)
+        self.assertFalse((self.destination / '.ssg-manifest.json').exists())
+
+        idx = ET.parse(self.destination / 'sitemap_index.xml').getroot()
+        locs = [n.find(f'{{{NAMESPACE}}}loc').text for n in idx]
+        self.assertEqual(locs, [
+            'https://go2-ai.com/sitemap-pages.xml',
+            'https://go2-ai.com/sitemap-entities.xml',
+            'https://go2-ai.com/sitemap-events.xml',
+        ])
+        events_xml = ET.parse(self.destination / 'sitemap-events.xml').getroot()
+        self.assertEqual(len(events_xml), 2)
+        first_links = [l.attrib for l in events_xml[0].findall(f'{{{XHTML_NAMESPACE}}}link')]
+        self.assertEqual([d['hreflang'] for d in first_links], ['zh-CN', 'en', 'x-default'])
+        full_xml = ET.parse(self.destination / 'sitemap.xml').getroot()
+        self.assertEqual(len(full_xml), 8)
+
+    def test_event_data_diff_targets_only_changed_event_entities_person_and_archive(self):
         base = self.git('rev-parse', 'HEAD')
-        (self.root / 'public/data/events/2026-10.json').write_text('{"events":[]}')
+        (self.root / 'public/data/index.json').write_text(json.dumps({
+            'snapshot_id': 's2',
+            'generated_at': '2026-10-08T03:00:00+00:00',
+            'months': [{'month': '2026-10', 'path': 'events/2026-10.json', 'count': 2}],
+            'event_locations': {'ev-1': '2026-10', 'ev-2': '2026-10'},
+        }))
+        (self.root / 'public/data/events/2026-10.json').write_text(json.dumps({
+            'snapshot_id': 's2',
+            'events': [
+                {'id': 'ev-1', 'entity_ids': ['openai'], 'sources': [{'source_id': 'sam-blog'}], 'published_at': '2026-10-03T08:00:00Z'},
+                {'id': 'ev-2', 'entity_ids': ['openai'], 'sources': [], 'published_at': '2026-10-08T02:00:00Z'},
+            ],
+        }))
         self.commit('news', '2026-10-08T03:00:00+00:00')
-        dates = self.sitemap()
-        self.assertEqual(datetime.fromisoformat(dates['https://go2-ai.com/']),
-                         datetime.fromisoformat('2026-10-08T03:00:00+00:00'))
-        self.assertEqual(datetime.fromisoformat(dates['https://go2-ai.com/contact.html']),
-                         datetime.fromisoformat('2026-10-03T08:00:00+00:00'))
-        self.assertEqual(payload(self.root, base)['urlList'], ['https://go2-ai.com/'])
+        urls = payload(self.root, base)['urlList']
+        self.assertEqual(set(urls), {
+            'https://go2-ai.com/', 'https://go2-ai.com/en/',
+            'https://go2-ai.com/archive/2026-10/', 'https://go2-ai.com/en/archive/2026-10/',
+            'https://go2-ai.com/events/ev-2/', 'https://go2-ai.com/en/events/ev-2/',
+            'https://go2-ai.com/entities/openai/', 'https://go2-ai.com/en/entities/openai/',
+        })
+        self.assertNotIn('https://go2-ai.com/pricing/', urls)
+        self.assertNotIn('https://go2-ai.com/events/ev-1/', urls)
         self.assertEqual(payload(self.root, self.git('rev-parse', 'HEAD'))['urlList'], [])
 
-    def test_uncommitted_content_dates_and_shared_language_changes(self):
+    def test_pricing_and_template_changes_notify_expected_urls(self):
         base = self.git('rev-parse', 'HEAD')
-        source = self.root / 'public/assets/i18n.js'
-        source.write_text('updated translations')
-        os.utime(source, (1791428400, 1791428400))
-        self.assertEqual(len(set(self.sitemap().values())), 1)
-        self.assertTrue(all(value.startswith('2026-10-08') for value in self.sitemap().values()))
-        self.commit('translations', '2026-10-08T03:00:00+00:00')
-        self.assertEqual(len(payload(self.root, base)['urlList']), 2)
+        (self.root / 'public/data/pricing.json').write_text('{"version":1,"checked_at":"2026-10-09","plans":[]}')
+        self.commit('pricing', '2026-10-09T03:00:00+00:00')
+        self.assertEqual(set(payload(self.root, base)['urlList']),
+                         {'https://go2-ai.com/pricing/', 'https://go2-ai.com/en/pricing/'})
+
+        base2 = self.git('rev-parse', 'HEAD')
+        (self.root / 'public/assets/i18n.js').write_text('updated translations')
+        self.commit('translations', '2026-10-10T03:00:00+00:00')
+        full = payload(self.root, base2)['urlList']
+        self.assertIn('https://go2-ai.com/en/events/ev-1/', full)
+        self.assertIn('https://go2-ai.com/people/sam/', full)
 
     def test_only_canonical_pages_are_submitted_and_ownership_is_checked_first(self):
         data = payload(self.root, '0' * 40)
-        self.assertEqual(set(data['urlList']), set(page_inputs(self.root)))
+        self.assertIn('https://go2-ai.com/', data['urlList'])
+        self.assertIn('https://go2-ai.com/en/events/ev-1/', data['urlList'])
         self.assertTrue(all('?' not in url and '#' not in url for url in data['urlList']))
         with patch('indexnow.urlopen') as network:
             network.return_value.__enter__.return_value.read.return_value = b'wrong key'
@@ -109,7 +176,6 @@ class SEOTests(unittest.TestCase):
         verification.write_text(f'google-site-verification: {verification.name}')
         self.assertEqual(set(self.sitemap()),
                          {'https://go2-ai.com/', 'https://go2-ai.com/contact.html'})
-        self.assertEqual(set(payload(self.root)['urlList']), set(page_inputs(self.root)))
         verification.write_text('<html>accidental content page</html>')
         with self.assertRaisesRegex(ValueError, 'Missing canonical'):
             page_inputs(self.root)

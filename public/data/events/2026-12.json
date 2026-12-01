@@ -1,0 +1,819 @@
+{
+  "schema_version": "1.1",
+  "snapshot_id": "c6d78874b39f0bfb",
+  "events": [
+    {
+      "id": "elon-musk-spacex-nvidia-kyber-galaxy-20261201",
+      "entity_ids": [
+        "grok",
+        "nvidia"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "capability",
+        "availability"
+      ],
+      "title_zh": "Elon Musk 转发 SpaceXSI 与 NVIDIA 太空算力合作并称 Kyber Galaxy 性能显著高于标准 Vera Rubin 机架",
+      "summary_zh": "Elon Musk 在 X 连续转评 SpaceX Super Intelligence（@SpaceXSI）与 NVIDIA 合作建设大规模太空算力基础设施，以及双方联合推出的基于 NVIDIA Vera Rubin NVL72 架构的太空超算平台 Kyber Galaxy。Elon Musk 评论称地球相比太空极其渺小，并宣称 Kyber Galaxy 性能显著高于标准 Vera Rubin 机架（注：具体性能幅度与架构细则未在原帖披露，性能比较属本人公开表述）。",
+      "key_points_zh": [
+        "Elon Musk 转引 `@SpaceXSI` 声明，后者宣布与 NVIDIA 合作大规模布局太空算力基础设施。",
+        "他在另一条转帖中表示 SpaceX 与 NVIDIA 联合推出的太空超算平台 Kyber Galaxy（基于 Vera Rubin NVL72 架构）性能显著高于标准 Vera Rubin 机架。",
+        "本人帖子未提供具体实测基准数字，相关性能优劣描述按本人公开表述保留。"
+      ],
+      "importance_reason_zh": "负责人账户披露 SpaceX Super Intelligence 与 NVIDIA 在太空超算及 Vera Rubin 定制硬件上的合作方向与性能宣称。",
+      "title_en": "Elon Musk highlights SpaceXSI–NVIDIA space compute partnership and claims Kyber Galaxy outperforms standard Vera Rubin racks",
+      "summary_en": "Elon Musk posted on X quoting SpaceX Super Intelligence (@SpaceXSI) on partnering with NVIDIA for large-scale space-based compute and commenting on Kyber Galaxy, a space-qualified platform based on NVIDIA’s Vera Rubin NVL72 architecture. He stated that Kyber Galaxy’s performance is \"significantly higher\" than a standard Vera Rubin rack, without disclosing specific benchmark figures (attributed to his post).",
+      "key_points_en": [
+        "Quoted `@SpaceXSI` announcing a partnership with NVIDIA to lay the foundation for massive-scale space-based compute.",
+        "Stated in a separate post quoting `@XFreeze` that Kyber Galaxy—a jointly developed space computing platform based on NVIDIA’s Vera Rubin NVL72 architecture—delivers significantly higher performance than a standard Vera Rubin rack.",
+        "No concrete benchmark numbers were published in the posts; the performance claim is retained with first-party attribution."
+      ],
+      "importance_reason_en": "First-party account posts highlighting a major space-compute hardware partnership between SpaceX Super Intelligence and NVIDIA.",
+      "published_at": "2026-12-01T22:19:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:50+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "elon-musk-x",
+          "content_id": "https://x.com/elonmusk/status/2127769606098219479",
+          "url": "https://x.com/elonmusk/status/2127769606098219479",
+          "collected_at": "2026-12-01T15:40:50+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "elon-musk-x",
+          "content_id": "https://x.com/elonmusk/status/2127767663716040768",
+          "url": "https://x.com/elonmusk/status/2127767663716040768",
+          "collected_at": "2026-12-01T15:40:50+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "b-ai-ios-faq-api-credits-20261201",
+      "entity_ids": [
+        "b-ai"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "api",
+        "pricing",
+        "availability"
+      ],
+      "title_zh": "B.AI 发布新版 FAQ：上线 iOS TestFlight 测试版、明确 API 推理强度参数与积分规则",
+      "summary_zh": "B.AI 在 X 发布长文 FAQ，确认 B.AI iOS 测试版已通过 TestFlight 上线（支持 11 种语言与内置服务可用性检测），月度订阅方案正在升级中。文章同时明确不支持通过智能合约或中转地址间接充值 Credits、可通过 `/v1/messages` 请求体中的 `output_config.effort` 调节模型推理强度（如 `claude-opus-5.5` 设为 `max`），并说明邀请奖励 Coin 兑换为 Credits 后有效期为 30 天且优先扣除赠送积分。",
+      "key_points_zh": [
+        "B.AI iOS 测试版通过 TestFlight 上线，同步安卓端与网页端核心体验，支持 11 种语言并内置服务可用性检测。",
+        "月度订阅方案当前正在升级开发中；微信支付与支付宝选项展示受当前网络与地区可用性影响。",
+        "充值系统不支持智能合约或 EntryPoint 合约等间接转账，需通过普通钱包直接转账至指定地址。",
+        "支持推理强度配置的模型可通过 `/v1/messages` 请求参数 `output_config: { \"effort\": \"max\" }` 调节，示例给出 `claude-opus-5.5`。",
+        "邀请好友获赠的 Coin 兑换前不过期，兑换得到的 Credits 自发放起 30 天内有效，消费时优先扣除赠送积分。"
+      ],
+      "importance_reason_zh": "公布 iOS 客户端上线进展、推理强度 API 传参规范及充值与免费积分有效期等直接影响开发者与计费使用的规则。",
+      "title_en": "B.AI FAQ announces iOS TestFlight beta and details reasoning-effort API and credit rules",
+      "summary_en": "B.AI published an updated FAQ on X announcing that its iOS beta is now live via TestFlight (supporting 11 languages and a built-in Service Availability Check) and noting that monthly subscription plans are being updated. It also clarifies that smart-contract deposits are not supported for Credit top-ups, documents the `output_config.effort` parameter on `/v1/messages` (e.g., `claude-opus-5.5` with `max`), and states that redeemed referral Credits expire 30 days after issuance with bonus Credits deducted first.",
+      "key_points_en": [
+        "The B.AI iOS beta is live via TestFlight with 11-language support and a built-in Service Availability Check.",
+        "Monthly subscription plans are currently being updated; WeChat Pay and Alipay visibility depends on network and regional availability.",
+        "Credit top-ups require direct wallet transfers and do not automatically recognize smart-contract or EntryPoint intermediary deposits.",
+        "Reasoning effort can be configured on `/v1/messages` via `output_config: { \"effort\": \"max\" }` (illustrated with `claude-opus-5.5`).",
+        "Referral Coins do not expire prior to redemption, redeemed Credits remain valid for 30 days from issuance, and bonus Credits are consumed first."
+      ],
+      "importance_reason_en": "Clarifies iOS app availability, reasoning-effort API configuration, top-up constraints, and Credit expiration rules.",
+      "published_at": "2026-12-01T16:15:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:50+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2127678074108133880",
+          "url": "https://x.com/BAI_AGI/status/2127678074108133880",
+          "collected_at": "2026-12-01T15:40:50+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "worldrouter-dify-marketplace-20261201",
+      "entity_ids": [
+        "worldrouter"
+      ],
+      "kind": "update",
+      "topics": [
+        "compatibility",
+        "availability"
+      ],
+      "title_zh": "WorldRouter 插件上线 Dify Marketplace",
+      "summary_zh": "WorldRouter 宣布其插件现已上线 Dify Marketplace，开发者可在 Dify 工作区设置 Model Provider 中填入单一 WorldRouter API key，直接在 Chatflow、Workflow 与 Agent 中调用 Claude、GPT、Gemini、DeepSeek 与 GLM 等模型。",
+      "key_points_zh": [
+        "WorldRouter 插件已上架 `@dify_ai` Marketplace。",
+        "在 Dify 工作区的 Settings → Model Provider → WorldRouter 中配置 API key 后，即可在 Chatflow、Workflow 与 Agent 中选用多厂模型。"
+      ],
+      "importance_reason_zh": "打通低代码智能体平台 Dify 的官方插件分发与统一模型路由接入。",
+      "title_en": "WorldRouter plugin launches on the Dify Marketplace",
+      "summary_en": "WorldRouter announced its plugin is now available on the Dify Marketplace, letting teams connect a single WorldRouter API key under Settings → Model Provider → WorldRouter to use Claude, GPT, Gemini, DeepSeek, and GLM models inside Dify Chatflows, Workflows, and Agents.",
+      "key_points_en": [
+        "The WorldRouter plugin is now listed on the `@dify_ai` Marketplace.",
+        "After adding an API key under Settings → Model Provider → WorldRouter, teams can use supported models across Chatflows, Workflows, and Agents."
+      ],
+      "importance_reason_en": "Expands WorldRouter’s ecosystem reach with one-click plugin installation inside Dify.",
+      "published_at": "2026-12-01T15:55:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:50+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "worldrouter-x",
+          "content_id": "https://x.com/WorldClawAI/status/2127672992989950242",
+          "url": "https://x.com/WorldClawAI/status/2127672992989950242",
+          "collected_at": "2026-12-01T15:40:50+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "worldrouter-black-friday-last-day-20261201",
+      "entity_ids": [
+        "worldrouter"
+      ],
+      "kind": "update",
+      "topics": [
+        "pricing",
+        "availability"
+      ],
+      "title_zh": "WorldRouter 通告黑五充值返现活动于 12 月 1 日进入最后一天",
+      "summary_zh": "WorldRouter 官方账号在 X 转发其黑五活动帖并表示优惠将于今日（12 月 1 日）结束，提醒用户尽快完成充值（原日文帖曾标注 11 月 25 日至 12 月 2 日，此次最后一天提示以平台当前公告为准）。",
+      "key_points_zh": [
+        "WorldRouter 于 12 月 1 日发帖声明黑五充值优惠当日结束。",
+        "此前 11 月 27 日活动帖列出充值 $100/$500/$1,000 分别返还 $5/$30/$100 credits 并曾标至 12 月 2 日，本次公告明确今日为最后一天。"
+      ],
+      "importance_reason_zh": "明确的充值返现优惠截止提醒，影响计费目录活动有效期的及时核验。",
+      "title_en": "WorldRouter announces December 1 as the final day of its Black Friday offer",
+      "summary_en": "WorldRouter posted on X quoting its Black Friday top-up cashback campaign and stating that today (December 1) is the final day before the offer ends.",
+      "key_points_en": [
+        "WorldRouter announced on December 1 that the Black Friday top-up bonus offer ends today.",
+        "Clarifies the effective closing day relative to earlier campaign posts covering the $5/$30/$100 credit cashback tiers."
+      ],
+      "importance_reason_en": "Time-sensitive promotional deadline directly affecting WorldRouter billing offer status.",
+      "published_at": "2026-12-01T14:45:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:50+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "worldrouter-black-friday-credits-20261125"
+      ],
+      "sources": [
+        {
+          "source_id": "worldrouter-x",
+          "content_id": "https://x.com/WorldClawAI/status/2127655269979332810",
+          "url": "https://x.com/WorldClawAI/status/2127655269979332810",
+          "collected_at": "2026-12-01T15:40:50+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "tibo-global-reset-4pm-pst-20261201",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "preview",
+      "topics": [
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "Tibo 预告将于明日约 16:00 PST 进行全局额度重置",
+      "summary_zh": "Tibo 在 X 发帖表示“Global reset tomorrow around 4pm PST. We’re so back”。原帖未具体说明本次全局重置覆盖的产品、订阅档位或具体重置幅度，仅作为负责人对即将执行操作的一手预告。",
+      "key_points_zh": [
+        "Tibo 宣布将于太平洋标准时间次日约 16:00（4pm PST）进行全局重置。",
+        "原帖未明确说明适用订阅档位、覆盖范围或重置条件。"
+      ],
+      "importance_reason_zh": "OpenAI Codex/ChatGPT 负责人对即将执行的额度重置作出直接预告，受影响用户可留意重置窗口。",
+      "title_en": "Tibo announces upcoming global reset around 4:00 PM PST tomorrow",
+      "summary_en": "Tibo posted on X: \"Global reset tomorrow around 4pm PST. We’re so back.\" The post does not specify which products, subscription tiers, or allowance rules the global reset applies to.",
+      "key_points_en": [
+        "Tibo stated that a global reset is scheduled for tomorrow around 4:00 PM PST.",
+        "The post does not detail eligible plans, products, or reset mechanics."
+      ],
+      "importance_reason_en": "Direct advance notice of a scheduled usage reset from the responsible executive.",
+      "published_at": "2026-12-01T14:13:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:49+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "tibo-delayed-reset-live-20261126"
+      ],
+      "sources": [
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2127647342405054646",
+          "url": "https://x.com/thsottiaux/status/2127647342405054646",
+          "collected_at": "2026-12-01T15:40:49+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "tibo-codex-cloud-browser-desktop-20261201",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "feature",
+        "capability"
+      ],
+      "title_zh": "Tibo 称 2027 年将是 Codex Cloud 之年，并转引 Codex Cloud 新增浏览器与桌面环境",
+      "summary_zh": "Tibo 在 X 转引 `@OpenAIDevs` 关于 Codex Cloud 的更新并发表看法称，2027 年将是 Codex Cloud 之年，花 5 分钟完成配置的团队比纯本地开发明显更高效。其转引的 `@OpenAIDevs` 原帖提到，Codex 现可在 Codex Cloud 中使用浏览器与桌面环境来构建、测试功能或复现缺陷，支持通过私人预览链接试用或经 SSH 连接，并支持无仓库的 Default 环境或关联 GitHub/GitLab 仓库。",
+      "key_points_zh": [
+        "Tibo 认为 2027 年将是 Codex Cloud 之年，并表示花 5 分钟完成配置的团队效率明显高于本地开发（属个人判断）。",
+        "其转引的 `@OpenAIDevs` 信息显示，Codex 现可在 Codex Cloud 中使用浏览器与桌面环境来开发、测试及复现 Bug，支持私人预览链接体验与 SSH 连接。",
+        "环境支持无仓库的 Default 模式，也可关联 `@github` 或 `@gitlab` 仓库创建。"
+      ],
+      "importance_reason_zh": "负责人就云端开发代理趋势给出明确判断，并同步揭示 Codex Cloud 浏览器、桌面及 SSH 新能力。",
+      "title_en": "Tibo predicts 2027 will be the year of Codex Cloud as Codex Cloud adds browser and desktop support",
+      "summary_en": "Quoting `@OpenAIDevs` on X, Tibo stated that 2027 will be the year of Codex Cloud and that teams spending five minutes to set it up appear noticeably more productive than those developing locally. The quoted `@OpenAIDevs` post states that Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs, accessible via a private preview link or SSH with Default, GitHub, or GitLab environments.",
+      "key_points_en": [
+        "Tibo opined that 2027 will be the year of Codex Cloud and that teams setting it up in 5 minutes appear significantly more productive than local-only development.",
+        "The quoted `@OpenAIDevs` post notes Codex can now use a browser and desktop in Codex Cloud to build, test, and reproduce bugs, with private preview links and SSH access.",
+        "Environments can start in Default mode without a repo or connect to a `@github` or `@gitlab` repository."
+      ],
+      "importance_reason_en": "Combines an executive perspective on cloud coding workflows with new Codex Cloud browser, desktop, and SSH capabilities.",
+      "published_at": "2026-12-01T13:06:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:49+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2127630384460668973",
+          "url": "https://x.com/thsottiaux/status/2127630384460668973",
+          "collected_at": "2026-12-01T15:40:49+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-118-20261201",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot CLI 1.0.118 默认折叠工具调用记录并新增禁止派生子进程环境变量",
+      "summary_zh": "GitHub Copilot CLI 发布 1.0.118 正式版（整合 1.0.118-0 至 1.0.118-3 阶段改动）：默认启用精简记录视图，将单次连续工具调用折叠为一行（可通过 `Ctrl+O` 切换折叠/分组/详细视图或用 `/settings timelineExpansion` 配置）；新增 `COPILOT_ALLOW_PROCESS_SPAWN=0` 禁止运行时启动子进程及 SDK 排除会话自有扩展选项。版本还加快 PowerShell hooks 执行、支持 Assisted Permissions 跳过未改动 Git 文件删除与非默认分支非强推确认，并包含数十项 MCP OAuth、沙箱 CA 证书、代理、UTF-8 BOM 及终端输出修复。",
+      "key_points_zh": [
+        "默认展示精简记录视图（每组连续工具调用折叠为单行），可用 `Ctrl+O` 切换三种视图或通过 `/settings timelineExpansion` 固定模式。",
+        "新增 `COPILOT_ALLOW_PROCESS_SPAWN=0` 环境变量禁止启动包括 shell 与 Git 在内的子进程，SDK 会话支持排除会话自有扩展；`/after`、`/every`、`/loop` 在 Auto 模式下首条提示词前即可接受自然语言调度。",
+        "合并 MCP 服务器启动警告至摘要，加速含大量 cmdlet 的 PowerShell hooks；Assisted Permissions 支持跳过删除未修改 Git 跟踪文件及向符合条件非默认分支非强推的确认。",
+        "修复 `/sandbox policy` 自定义 CA 证书展示、Python 3.13+ 沙箱 HTTPS 校验、CLI 子命令遵循保存的代理设置、MCP OAuth 根路径尾斜杠匹配、`copilot mcp enable/disable` 并发保存、UTF-8 BOM 首行编辑及多进程会话修复丢历史等问题。"
+      ],
+      "importance_reason_zh": "改善交互记录可读性、代理/沙箱安全隔离与调度体验，并解决大量稳定性与跨平台兼容缺陷。",
+      "title_en": "GitHub Copilot CLI 1.0.118 adds concise transcript folding and child-process spawn lock",
+      "summary_en": "GitHub Copilot CLI 1.0.118 ships as a stable release rolling up 1.0.118-0 through 1.0.118-3: it defaults to a concise transcript that folds tool-call runs into one row (`Ctrl+O` cycles modes, configurable via `/settings timelineExpansion`), adds `COPILOT_ALLOW_PROCESS_SPAWN=0` to block child processes, and adds an SDK option to exclude session-owned extensions. It also summarizes MCP startup warnings, speeds up PowerShell hooks, streamlines Assisted Permissions, and delivers extensive sandbox, proxy, MCP OAuth, BOM, and terminal fixes.",
+      "key_points_en": [
+        "Defaults to a concise transcript folding consecutive tool calls into one row, with `Ctrl+O` and `/settings timelineExpansion` switching between collapsed, grouped, and detailed views.",
+        "Adds `COPILOT_ALLOW_PROCESS_SPAWN=0` to prevent launching child processes (including shell and Git), adds an SDK option to exclude session-owned extensions, and lets `/after`, `/every`, and `/loop` accept natural-language schedules before the first prompt.",
+        "Groups MCP server startup warnings, speeds up PowerShell hooks, and lets Assisted Permissions skip confirmation for deleting unchanged Git-tracked files or non-force pushes to eligible non-default branches.",
+        "Fixes sandbox CA path display, Python 3.13+ TLS verification through the credential proxy, CLI proxy adherence, MCP OAuth root-slash matching, concurrent `copilot mcp enable/disable`, UTF-8 BOM edits, and multi-process session repair history safety."
+      ],
+      "importance_reason_en": "Improves interactive transcript clarity, runtime process/sandbox controls, and dozens of cross-platform reliability bugs.",
+      "published_at": "2026-12-01T12:34:57Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-01T15:23:57+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "copilot-cli-1-0-117-20261126"
+      ],
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-3",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-3",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-2",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-2",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-1",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-1",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-0",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-0",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "mistral-voxtral-transcribe-3-20261201",
+      "entity_ids": [
+        "mistral"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability"
+      ],
+      "title_zh": "Mistral 发布语音转写模型 Voxtral Transcribe 3，支持 50 余种语言实时转写与说话人分离",
+      "summary_zh": "Mistral 官方发布技术介绍《Voxtral Transcribe 3: Under the hood.》，说明 Voxtral Transcribe 3 在语音转写与说话人分离（diarization）上达到领先表现（厂商宣称），支持超过 50 种语言的快速实时转写（注：当前材料仅含官方订阅简介）。",
+      "key_points_zh": [
+        "Mistral 发布 Voxtral Transcribe 3 语音转写技术更新，支持超过 50 种语言的实时转写。",
+        "官方称该模型在转写精度与说话人分离上达到 SOTA 水平（属厂商宣称，当前材料仅含官方订阅简介）。"
+      ],
+      "importance_reason_zh": "Mistral 更新主力多语言实时语音识别与说话人分离模型。",
+      "title_en": "Mistral details Voxtral Transcribe 3 with 50+ language realtime transcription and diarization",
+      "summary_en": "Mistral published \"Voxtral Transcribe 3: Under the hood.\", stating that Voxtral Transcribe 3 delivers state-of-the-art transcription and speaker diarization (vendor claim) with fast realtime support across more than 50 languages (based on official RSS summary only).",
+      "key_points_en": [
+        "Mistral highlights Voxtral Transcribe 3 with realtime transcription support across more than 50 languages.",
+        "Claims state-of-the-art transcription and diarization accuracy (vendor claim; summary-level feed text only)."
+      ],
+      "importance_reason_en": "Tracks Mistral’s latest multilingual realtime speech transcription and diarization release.",
+      "published_at": "2026-12-01T12:00:23+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "mistral-voxtral3-20261020"
+      ],
+      "sources": [
+        {
+          "source_id": "mistral-official",
+          "content_id": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+          "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-aerial-sense-physical-ai-20261201",
+      "entity_ids": [
+        "nvidia"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "capability"
+      ],
+      "title_zh": "NVIDIA 开源 5G/6G 无线感知套件 Aerial Sense 并启动 6G 超级计算测试床计划",
+      "summary_zh": "NVIDIA 宣布推出开源软件组合 **NVIDIA Aerial Sense**，无需专用雷达硬件即可从 5G 及未来 6G 无线信号中探测、追踪和定位物体，包含开发者工具、数据集与示例应用（采用 Neural MTI 技术，厂商估计其动目标检测精度较非加速方法最高提升 1.4 倍）。同步公布与 Booz Allen、T-Mobile/Nokia 及 Serve Robotics 在 AI-RAN 边缘运行 Cosmos 与 Nemotron 模型的试点，以及与美国东北大学合作建设基于 GB300 NVL72 的 6G 仿真测试床 Colosseum 2.0。",
+      "key_points_zh": [
+        "开源 NVIDIA Aerial Sense，提供从 5G/6G 通信信号提取目标感知的软件、工具、数据集和示例，厂商估计 Neural MTI 精度最高提升 1.4 倍。",
+        "Booz Allen 在 10 个实地站点试点 AI-RAN 同步运行 5G、感知与加速计算；Serve Robotics 与 Highway 9 Networks 在 Aerial RAN Computer 边缘节点运行 Cosmos 世界模型与 Nemotron 语音模型。",
+        "美国东北大学与 NVIDIA 计划共建基于 AI Aerial 软件与 GB300 NVL72 集群的 6G 超级计算测试床 Colosseum 2.0，可在两分钟内完成国家级无线网络数字孪生仿真。"
+      ],
+      "importance_reason_zh": "将物理 AI 与 Cosmos/Nemotron 边缘推理延伸至 5G/6G 无线感知和电信基站基础设施。",
+      "title_en": "NVIDIA open-sources Aerial Sense for 5G/6G physical AI sensing and plans Colosseum 2.0 6G testbed",
+      "summary_en": "NVIDIA announced **NVIDIA Aerial Sense**, an open-source portfolio of software, tools, datasets, and sample applications for object detection and tracking from 5G and future 6G signals without dedicated radar hardware (estimating up to 1.4× detection accuracy with Neural MTI). It also detailed AI-RAN edge deployments running Cosmos and Nemotron models and a planned AI-native 6G supercomputing testbed, Colosseum 2.0, with Northeastern University using GB300 NVL72 clusters.",
+      "key_points_en": [
+        "Open-sources NVIDIA Aerial Sense with software, datasets, and Neural MTI tools for 5G/6G joint communication and sensing (estimated up to 1.4× higher accuracy vs. non-accelerated baselines).",
+        "Highlights AI-RAN edge pilots with Booz Allen, T-Mobile/Nokia, Serve Robotics, and Highway 9 Networks running Cosmos and Nemotron models on NVIDIA Aerial RAN Computers.",
+        "Announces plans with Northeastern University for Colosseum 2.0, an AI-native 6G testbed combining AI Aerial software and GB300 NVL72 clusters."
+      ],
+      "importance_reason_en": "Extends open-source physical AI models and edge inference into 5G/6G wireless sensing and telecom infrastructure.",
+      "published_at": "2026-12-01T10:00:52+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-geonemo-open-toolkit-20261201",
+      "entity_ids": [
+        "nvidia"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "capability"
+      ],
+      "title_zh": "NVIDIA 开源地理空间智能体与基础模型工具包 GeoNeMo",
+      "summary_zh": "NVIDIA 发布全新开源工具包 **NVIDIA GeoNeMo**，用于构建地面与在轨卫星数据分析的地理空间基础模型与智能体，涵盖智能体技能与工具、cuGeo 与 cuRF GPU 加速空间/雷达处理库、参考设计及模型微调工具。AWS、Esri、Cesium、Planet Labs 等机构正在探索将 GeoNeMo 接入卫星监测、防灾与 3D 地理智能工作流。",
+      "key_points_zh": [
+        "开源 NVIDIA GeoNeMo 工具包，包含地理空间智能体 skills 与工具、cuGeo/cuRF 加速库、参考设计及专用微调工具。",
+        "支持地面与在轨边缘/云端协同分析卫星数据，应用于野火预测、农作物监测与灾害响应。",
+        "AWS、Esri、Cesium、Planet Labs、MITRE 及多所高校正在探索基于 GeoNeMo 的 GPU 加速地理智能体管线。"
+      ],
+      "importance_reason_zh": "为卫星遥感与 3D 地理空间 AI 提供开源智能体工具链与 GPU 加速算子库。",
+      "title_en": "NVIDIA open-sources GeoNeMo toolkit for geospatial foundation models and agents",
+      "summary_en": "NVIDIA launched **NVIDIA GeoNeMo**, a new open toolkit for building geospatial foundation models and AI agents across ground and orbital environments. It packages agent skills and tools, accelerated libraries including cuGeo and cuRF for spatial and radar processing, reference designs, and model-tuning utilities, with AWS, Esri, Cesium, MITRE, and Planet Labs exploring accelerated workflows.",
+      "key_points_en": [
+        "Open-sources NVIDIA GeoNeMo with agent skills and tools, cuGeo and cuRF acceleration libraries, a reference design, and model-tuning tools.",
+        "Targets faster satellite analysis across ground and orbital environments for wildfire simulation, crop monitoring, and disaster response.",
+        "AWS, Esri, Cesium, Planet Labs, MITRE, and university labs are exploring GeoNeMo-based geospatial agent pipelines."
+      ],
+      "importance_reason_en": "Provides an open agentic toolkit and GPU-accelerated geospatial primitives for satellite and Earth-observation AI.",
+      "published_at": "2026-12-01T10:00:47+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-codonfm-healthcare-agents-20261201",
+      "entity_ids": [
+        "nvidia"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "feature",
+        "capability"
+      ],
+      "title_zh": "NVIDIA 在 BioNeMo 上线开源基因设计模型 CodonFM 并公布医疗机器人与生物医学智能体合作",
+      "summary_zh": "NVIDIA 在 GTC Washington, D.C. 宣布通过 BioNeMo 推出全新开源模型 **NVIDIA CodonFM**，用于优化细胞靶向蛋白表达的基因序列指令；合作方 Ansa Biotechnologies 合成并验证了其设计序列可产生天然序列 2–4 倍的蛋白产量，Therna Biosciences 正结合 CodonFM 与 Nemotron 开发个体化 RNA 药物。同期 NVIDIA 宣布与 ARPA-H 合作推进自主介入医疗机器人，Verily Health 正采用 NVIDIA Agent Toolkit 开发 AI Research Assistant。",
+      "key_points_zh": [
+        "通过 NVIDIA BioNeMo 发布新开源模型 CodonFM，用于优化指导细胞合成靶向蛋白的基因指令；Ansa Biotechnologies 验证部分 AI 设计序列蛋白产量达天然对照 2–4 倍。",
+        "Therna Biosciences 结合 CodonFM 与 Nemotron 开源模型平台筛选罕见神经与肺部疾病 RNA 候选疗法。",
+        "与 ARPA-H 合作提供 NVIDIA Isaac for Healthcare、Newton 物理引擎与 Isaac Lab，支持自主卒中介入等医疗机器人强化学习仿真训练。",
+        "Verily Health 基于 NVIDIA Agent Toolkit 在 Verily Pre 平台开发 AI Research Assistant，辅助科研人员追踪病因与分析遗传变异。"
+      ],
+      "importance_reason_zh": "推出新开源生物设计模型 CodonFM 并展现医疗机器人仿真与科研智能体生态落地进展。",
+      "title_en": "NVIDIA releases open CodonFM model via BioNeMo alongside healthcare robotics and research agent partnerships",
+      "summary_en": "At GTC Washington, D.C., NVIDIA introduced **NVIDIA CodonFM**, a new open model in BioNeMo for optimizing genetic instructions for therapeutic protein production, with Ansa Biotechnologies validating 2–4× higher protein yields on challenging designed sequences and Therna Biosciences pairing CodonFM with Nemotron for RNA drug discovery. NVIDIA also announced a collaboration with ARPA-H using Isaac for Healthcare and disclosed that Verily Health is building an AI Research Assistant with the NVIDIA Agent Toolkit.",
+      "key_points_en": [
+        "Releases the open NVIDIA CodonFM model on BioNeMo; Ansa Biotechnologies validated 2–4× protein yield on synthesized designs.",
+        "Therna Biosciences pairs CodonFM with NVIDIA Nemotron open models to screen RNA therapeutic candidates for rare neurological and lung diseases.",
+        "Collaborates with ARPA-H on autonomous medical robotics using Isaac for Healthcare, the Newton physics engine, and Isaac Lab.",
+        "Verily Health is building an AI Research Assistant with the NVIDIA Agent Toolkit inside its Verily Pre governed health intelligence platform."
+      ],
+      "importance_reason_en": "Introduces a new open biological design model and demonstrates medical robotics and life-science agent deployments.",
+      "published_at": "2026-12-01T10:00:26+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-model-risk-bench-20261201",
+      "entity_ids": [
+        "nvidia"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "capability"
+      ],
+      "title_zh": "NVIDIA 联合微软与安全生态推出 Model Risk Bench 开源模型风险评估与缓解套件",
+      "summary_zh": "NVIDIA 宣布推出 **Model Risk Bench**，基于其与微软及 Open Secure AI Alliance 共同制定的共享风险分类与评估指南，涵盖网络安全、数据保护、内容安全、人机交互及偏见维度，并整合了基准评测与定向后训练缓解方案。Artificial Analysis 同步依据该分类推出独立安全排行榜 Safety Index，Reflection 开源 Iris Cyber Probe 与 Iris Content Guard，多家合作方亦贡献了多组安全评测集与 Nemotron 3/3.5 安全后训练成果。",
+      "key_points_zh": [
+        "Model Risk Bench 基于 NVIDIA 与微软共建的统一风险分类与评估指南，打通从弱点评测到定向后训练缓解的全流程。",
+        "Artificial Analysis 基于该体系推出独立安全榜单 Safety Index，同时测试恶意与合法请求以评估安全性与可用性平衡。",
+        "Reflection 发布 Iris Safety Evaluations 并开源推理期/后防护工具 Iris Cyber Probe 与 Iris Content Guard；ALICE、Fleet AI、Gray Swan、Hugging Face、Scale AI 等贡献越权工具调用、沙箱逃逸与陪伴交互等安全基准。",
+        "AfterQuery 与 Inflection AI 等披露了针对 Nemotron 3.5 Super VL 降低谄媚行为及 Nemotron 3 Super 安全对齐的后训练成果。"
+      ],
+      "importance_reason_zh": "建立了跨厂商与第三方的开放模型风险分类、安全基准及推理护栏生态基准体系。",
+      "title_en": "NVIDIA launches Model Risk Bench with Microsoft and ecosystem partners for model safety evaluation and mitigation",
+      "summary_en": "NVIDIA introduced **Model Risk Bench**, building on a joint risk taxonomy and evaluation guide developed with Microsoft and the Open Secure AI Alliance across cybersecurity, data protection, content, human-AI interaction, and bias. Alongside it, Artificial Analysis launched the independent Safety Index leaderboard, Reflection open-sourced Iris Cyber Probe and Iris Content Guard, and partners including ALICE, Fleet AI, Gray Swan, Hugging Face, and Scale AI contributed adversarial and agentic safety benchmarks as well as Nemotron post-training results.",
+      "key_points_en": [
+        "Model Risk Bench pairs NVIDIA and Microsoft’s shared risk taxonomy with evaluation benchmarks and targeted post-training mitigations.",
+        "Artificial Analysis launched its independent Safety Index aligned with the taxonomy, measuring both harmful-request resistance and legitimate-task utility.",
+        "Reflection open-sourced Iris Cyber Probe and Iris Content Guard; ALICE, Fleet AI, Gray Swan, Hugging Face, and Scale AI contributed benchmarks covering rogue tool calls, sandbox escapes, and AI companionship risks.",
+        "AfterQuery and Inflection AI shared post-training results reducing sycophancy on Nemotron 3.5 Super VL and improving safety scores on Nemotron 3 Super."
+      ],
+      "importance_reason_en": "Establishes an open cross-ecosystem taxonomy, evaluation suite, and runtime guardrail ecosystem for frontier and open-weight models.",
+      "published_at": "2026-12-01T10:00:04+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-local-ai-openshell-nemotron-4-20261201",
+      "entity_ids": [
+        "nvidia"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "feature",
+        "availability",
+        "compatibility"
+      ],
+      "title_zh": "NVIDIA 在 GTC D.C. 推出 Nemotron 4 Super、8B 决策模型并扩展 OpenShell 与 8 机 DGX Spark 集群",
+      "summary_zh": "NVIDIA 在 GTC Washington, D.C. 公布全栈本地 AI 更新：发布面向长程编程与企业知识智能体的下一代开源模型家族首个型号 **Nemotron 4 Super**（预计明年初上线）及 8B 路由决策模型 **Nemotron 3.5 Decision**（预计本月晚些时候发布）；OpenShell 开源安全沙箱运行时即将登陆 Perplexity Portable Computer Windows 测试版并已用于 ServiceNow Arc；NVIDIA Sync 现支持最多 8 台 DGX Spark 组成集群以本地运行 **Meta Muse Spark Open**（816B）并面向 RTX Spark 笔记本开放 Ubuntu 与 Omarchy 实验性 Linux 支持。公告同时提供 **Thinking Machines Inkling 2 Mini**（26.4B 循环 Transformer，3-bit 量化可在 16GB 显存运行）与 Muse Spark Open 的本地部署配方。",
+      "key_points_zh": [
+        "发布 NVIDIA Nemotron 4 家族首个模型 **Nemotron 4 Super**（预计明年初提供，面向长程编程与知识工作智能体）与 8B **Nemotron 3.5 Decision**（本月晚些时候发布，用于在 vLLM 上本地分类请求、选工具或升级交由人类/大模型处理）。",
+        "OpenShell 安全智能体沙箱将在本周通过 Perplexity Portable Computer Windows 测试版提供，并已被 ServiceNow Arc 桌面智能体结合 NeMo Switchyard 本地路由采用。",
+        "NVIDIA Sync 升级支持最多 8 台 DGX Spark 互联集群，可在本地运行 816B 参数的 Meta Muse Spark Open，8 节点预训练 896.5M 模型速度较单台提升逾 7 倍；RTX Spark 笔记本开放实验性 Ubuntu 与 Omarchy 支持。",
+        "同步给出 Thinking Machines 26.4B 循环 Transformer 模型 Inkling 2 Mini（3-bit 量化仅需 16GB 显存）及 NVIDIA PAIR 1.1（新增 vLLM 支持）的本地生态支持。"
+      ],
+      "importance_reason_zh": "一口气公布 Nemotron 4 Super 与 Nemotron 3.5 Decision 新模型、OpenShell 沙箱行业落地及本地集群化运行 816B 开源大模型的完整方案。",
+      "title_en": "NVIDIA unveils Nemotron 4 Super, 8B Decision model, and 8-node DGX Spark clusters with OpenShell at GTC D.C.",
+      "summary_en": "At GTC Washington, D.C., NVIDIA introduced **Nemotron 4 Super** (first model in the Nemotron 4 family for long-running coding and knowledge agents, expected early next year) and **Nemotron 3.5 Decision** (an 8B open decision model expected later this month). It also expanded the OpenShell agent sandbox runtime to Perplexity’s Portable Computer (Windows beta this week) and ServiceNow’s Arc desktop agent, enabled 8-system DGX Spark clusters via NVIDIA Sync to run 816B **Meta Muse Spark Open** locally, and launched experimental Ubuntu/Omarchy Linux support on RTX Spark laptops alongside vLLM recipes for Thinking Machines’ 26.4B Inkling 2 Mini.",
+      "key_points_en": [
+        "Announces **Nemotron 4 Super** (expected early next year for long-running coding and enterprise agents) and the 8B **Nemotron 3.5 Decision** model (scheduled for later this month via vLLM for routing, tool selection, and escalation).",
+        "OpenShell agent sandboxing is coming to Perplexity’s Portable Computer Windows beta this week and powers ServiceNow’s Arc desktop agent alongside NeMo Switchyard model routing.",
+        "NVIDIA Sync now supports clustering up to eight DGX Spark systems to locally serve 816B Meta Muse Spark Open (over 7x speedup on 896.5M-param pretraining), while RTX Spark laptops gain experimental Ubuntu and Omarchy Linux support.",
+        "Highlights vLLM/quantization recipes for Thinking Machines’ 26.4B looped-transformer Inkling 2 Mini (16GB VRAM at 3-bit) and NVIDIA PAIR 1.1 with vLLM support."
+      ],
+      "importance_reason_en": "Introduces the Nemotron 4 family, a lightweight agent-routing model, OpenShell security runtime adoption, and multi-node local serving for frontier-scale open models.",
+      "published_at": "2026-12-01T10:00:02+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "nvidia-rtx-spark-compact-desktops"
+      ],
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "demis-human-oversight-safety-standards-20261201",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "Demis Hassabis 强调 AI 加速演进下人类监督与动态安全标准不可或缺",
+      "summary_zh": "Demis Hassabis 在 X 转引英国政要声明并发表看法称，随着 AI 进展不断加速，人类监督以及动态的安全与安保标准对于在释放 AI 潜力的同时管控潜在风险至关重要，并表示期待与各国政府合作把握好这种平衡。",
+      "key_points_zh": [
+        "Demis Hassabis 指出在 AI 快速发展背景下，人类监督（human oversight）与动态安全安保标准对风险管控十分关键。",
+        "他表示期待与各国政府合作，在管控风险与释放 AI 潜力之间取得平衡。"
+      ],
+      "importance_reason_zh": "Google DeepMind 负责人就前沿 AI 安全治理与政企协作重申明确立场。",
+      "title_en": "Demis Hassabis stresses human oversight and dynamic safety standards as AI accelerates",
+      "summary_en": "Quoting a UK political statement on X, Demis Hassabis emphasized that as AI progress accelerates, human oversight and dynamic safety and security standards are critical to managing risks while unlocking AI’s potential, adding that he looks forward to working with governments on that balance.",
+      "key_points_en": [
+        "Demis Hassabis stated that human oversight and dynamic safety and security standards are critical as AI advances.",
+        "Expressed support for working with governments to balance risk management with unlocking AI’s potential."
+      ],
+      "importance_reason_en": "Direct statement from Google DeepMind’s CEO reiterating support for dynamic safety standards and government collaboration.",
+      "published_at": "2026-12-01T05:12:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:49+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "demis-hassabis-x",
+          "content_id": "https://x.com/demishassabis/status/2127511081652568507",
+          "url": "https://x.com/demishassabis/status/2127511081652568507",
+          "collected_at": "2026-12-01T15:40:49+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "tencent-hybiobench-20261201",
+      "entity_ids": [
+        "tencent"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "腾讯混元开源生命科学智能体基准 HyBioBench，并公布 7 款前沿模型科研通过率与成本对比",
+      "summary_zh": "腾讯混元与腾讯 AI for Life Sciences Lab 联合发布并开源真实生命科学研究智能体基准 **HyBioBench**（`Tencent-Hunyuan/HyBioBench`），包含来自实验室一线科研的 19 项任务（13 项端到端研究任务与 6 项专项任务，跨 5 大生物领域）。团队在统一 Claude Code 1M 上下文环境下对 7 款前沿模型共进行 665 次有效运行，结果显示端到端单次通过率 GPT-6 Astra（78.5%，中位单次运行成本 $51.6）与 GPT-6.1 Sol（72.3%，$12.5）居前，Qwen4-Max（56.9%，$3.57）、Hy4（50.8%，$2.50）与 DeepSeek V4.1 Flash 1017（36.9%，$0.63）位于更低预算的帕累托前沿。",
+      "key_points_zh": [
+        "HyBioBench 开源全部 19 项源自一线科研的生物任务（13 项端到端研究 + 6 项专项任务），覆盖微生物/基因组、单细胞空间组学、蛋白结构、临床遗传与药物小分子五大领域。",
+        "在统一 Claude Code 框架、1M 上下文与最高推理强度下各测 5 轮（共 665 次运行）：13 项端到端任务通过率依次为 GPT-6 Astra 78.5%、GPT-6.1 Sol 72.3%、Qwen4-Max 56.9%、Hy4 50.8%、Kimi K3.1 Pro 41.5%，DeepSeek V4.1 Flash 1017 与 GLM-5.3 并列 36.9%（报告基准数据）。",
+        "单次运行中位 API 成本对比显示：GPT-6 Astra $51.6、GPT-6.1 Sol $12.5，而 Qwen4-Max（$3.57）、Hy4（$2.50）与 DeepSeek V4.1 Flash 1017（$0.63）构成了低成本帕累托前沿。"
+      ],
+      "importance_reason_zh": "首个源于一线实验室真实科研流程的开源生命科学智能体基准，提供七款国内外旗舰模型的科研通过率与 API 成本对照基线。",
+      "title_en": "Tencent Hy open-sources HyBioBench for life-science AI agents with 7-model accuracy and cost benchmarks",
+      "summary_en": "Tencent Hy and the Tencent AI for Life Sciences Lab introduced and open-sourced **HyBioBench** (`Tencent-Hunyuan/HyBioBench`), a 19-task benchmark built from active laboratory research across five biological domains (13 End-to-End Research tasks and 6 Specialized Tasks). Evaluated over 665 runs in a unified 1M-context Claude Code harness, GPT-6 Astra (78.5%, $51.6 median cost) and GPT-6.1 Sol (72.3%, $12.5) led single-run pass rates, while Qwen4-Max (56.9%, $3.57), Hy4 (50.8%, $2.50), and DeepSeek V4.1 Flash 1017 (36.9%, $0.63) defined the lower-budget Pareto frontier.",
+      "key_points_en": [
+        "Open-sources HyBioBench with 19 real-world lab tasks (13 end-to-end research projects and 6 specialized tasks) across microbiology/genomics, spatial omics, protein interactions, clinical genetics, and small-molecule modeling.",
+        "Across 665 runs in a unified Claude Code harness at 1M context and max reasoning effort, reported pass rates were GPT-6 Astra (78.5%), GPT-6.1 Sol (72.3%), Qwen4-Max (56.9%), Hy4 (50.8%), Kimi K3.1 Pro (41.5%), and DeepSeek V4.1 Flash 1017 & GLM-5.3 (tied at 36.9%).",
+        "Median API cost per run highlighted steep trade-offs: $51.6 for GPT-6 Astra and $12.5 for GPT-6.1 Sol versus $3.57 for Qwen4-Max, $2.50 for Hy4, and $0.63 for DeepSeek V4.1 Flash 1017."
+      ],
+      "importance_reason_en": "Establishes an open real-world scientific agent benchmark comparing frontier model pass rates alongside per-run API costs.",
+      "published_at": "2026-12-01",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:29:02+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "sources": [
+        {
+          "source_id": "tencent-official",
+          "content_id": "https://hunyuan.tencent.com/research/hybiobench",
+          "url": "https://hunyuan.tencent.com/research/hybiobench",
+          "collected_at": "2026-12-01T15:29:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "qoder-0-6-1-20261201",
+      "entity_ids": [
+        "qoder"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Qoder 0.6.1 推出 QBot 云端团队与 Forge 多阶段研发流，并支持从 Cursor 一键导入",
+      "summary_zh": "Qoder 发布 0.6.1 重大更新：上线全天候在线的云端 AI 团队 **QBot**（在云端电脑执行任务并可主动跟进或委派已授权本地设备），推出可分阶段指定不同模型协同开发/测试/代码审查的 **Forge (Beta)**，打通编程与通用任务的统一工作区，并支持直接导入 Cursor 本地对话、定时任务、用户级 Skills、插件及 MCP 连接器。更新还重构按用途分组的设置页（记忆共享按账号默认关闭并可清理云端记忆），修复 Windows 与麒麟 ARM64 升级启动失败等问题。",
+      "key_points_zh": [
+        "推出 **QBot**：可在聊天中指派任务，在云端电脑持续运行、主动跟进或委派至已授权本地设备，并在同一对话返回结果。",
+        "推出 **Forge (Beta)**：按开发、测试、代码审查阶段编排不同模型的多智能体协作流，用户可在主任务中逐阶段对照验收标准决定是否采纳改动。",
+        "统一编程与通用任务工作区（支持向 Dock 固定快捷入口），新增 **Cursor 导入**（本地对话、定时任务、用户级 Skills、插件与 MCP 连接器）及默认回复风格设置。",
+        "设置项按用途重组；记忆共享按账号管理且默认关闭（关闭后可清除云端记忆并保留本地副本）；修复部分 Windows 与麒麟 ARM64 升级后无法启动、连续安装插件卡死及自动批准重复弹窗问题。"
+      ],
+      "importance_reason_zh": "引入云端常驻协作团队与多模型分阶段开发流程，并直接打通 Cursor 迁移入口。",
+      "title_en": "Qoder 0.6.1 launches QBot cloud companions, Forge multi-stage workflows, and Cursor import",
+      "summary_en": "Qoder 0.6.1 introduces **QBot** (an always-on cloud AI team that runs on a cloud computer, follows up proactively, or delegates to an authorized local device), **Forge (Beta)** for assigning models per development/testing/review stage with acceptance gates, a unified coding-and-general workspace, and direct import of Cursor local chats, scheduled tasks, user-level Skills, plugins, and MCP connectors. It also defaults per-account memory sharing to off and fixes Windows/Kylin ARM64 upgrade startup bugs.",
+      "key_points_en": [
+        "Launches **QBot**: always-online AI team members that execute tasks on cloud computers, follow up proactively, or delegate to authorized local devices within the same chat.",
+        "Launches **Forge (Beta)**: multi-agent workflows where users pick models per stage (development, testing, code review) and accept results against criteria.",
+        "Unifies coding and general tasks in one workspace and adds **Cursor import** for local chats, scheduled tasks, user-level Skills, plugins, and MCP connectors.",
+        "Reorganizes settings by purpose, keeps per-account memory sharing off by default with cloud-memory cleanup, and fixes post-upgrade startup issues on Windows and Kylin ARM64."
+      ],
+      "importance_reason_en": "Adds persistent cloud teammates, staged multi-model orchestration, and low-friction migration from Cursor.",
+      "published_at": "2026-12-01",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:29:03+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "qoder-0-5-21-20261127"
+      ],
+      "sources": [
+        {
+          "source_id": "qoder-official",
+          "content_id": "https://docs.qoder.com/release-notes/qoder#december-1-2026::0.6.1",
+          "url": "https://docs.qoder.com/release-notes/qoder#december-1-2026",
+          "collected_at": "2026-12-01T15:29:03+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "zcode-4-1-2-20261201",
+      "entity_ids": [
+        "zcode"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "ZCode 4.1.2 支持远程项目 Worktrees、多格式附件直览与 GLM-5.4/5.3-Flash 自动组合",
+      "summary_zh": "ZCode 发布 4.1.2 版本：远程项目现支持 worktrees 并在设置页集中管理，移动与 Web 远程控制也可正常打开 worktree 任务；主智能体使用 GLM-5.4 且内置子智能体设为默认时自动搭配 GLM-5.3-Flash；同项目会话可开启单进程共享 MCP；右侧栏新增 Search/Access 标签且可直接预览文本（上限升至 512 KB）、PDF（超 10 页按页按需读取）、视频与 Office 附件。更新还支持接管用户 Chrome/Edge 浏览器，并修复特殊字符卡死与数十项交互问题。",
+      "key_points_zh": [
+        "远程项目新增 worktrees 支持并在设置“Worktrees”页集中管理，移动与 Web 端远程控制现可正确打开 worktree 任务；文件树与 Changes 区域增加快捷提交推送 Git 菜单。",
+        "主智能体选用 GLM-5.4 且内置子智能体设为 Default 时自动组合 GLM-5.3-Flash；后台子智能体回复后可继续执行任务。",
+        "右侧栏新增 Search 与 Access 标签，支持直接预览文本（大文本上限升至 512 KB）、视频、Office 及超 10 页按页读取的 PDF；支持同项目会话共享单 MCP 进程及操控用户的 Chrome/Edge 浏览器。",
+        "新增西班牙语、巴西葡萄牙语等 5 种界面语言，取消对话批注 8 条上限，并修复特殊字符致会话冻结、`.ts` 文件误识别为视频、编辑重发选撤回及会话创建 API 思考强度参数等问题。"
+      ],
+      "importance_reason_zh": "补强远程 worktrees 协作、GLM-5.4 主从模型自动路由与多格式文档/浏览器操控能力。",
+      "title_en": "ZCode 4.1.2 adds remote project worktrees, right-panel attachment previews, and GLM-5.4/5.3-Flash pairing",
+      "summary_en": "ZCode 4.1.2 brings worktrees support to remote projects with centralized management, automatically pairs GLM-5.3-Flash when the main agent uses GLM-5.4 with default built-in sub-agents, and adds Search/Access tabs with in-panel previews for text (up to 512 KB), paginated 10+ page PDFs, videos, and Office attachments. It also adds single-process MCP sharing per project, Chrome/Edge browser control, five new UI languages, and dozens of bug fixes.",
+      "key_points_en": [
+        "Remote projects now support worktrees managed from Settings, with mobile/web remote control opening worktree tasks and quick commit/push menus in the file tree and Changes area.",
+        "Automatically pairs GLM-5.3-Flash for default built-in sub-agents when the main agent runs GLM-5.4, and lets background sub-agents continue tasks after replying.",
+        "Adds Search and Access tabs with previews for text (512 KB limit), video, Office, and on-demand paginated PDFs (>10 pages), alongside single-process MCP sharing and Chrome/Edge browser control.",
+        "Adds five UI languages, lifts the 8-annotation cap, and fixes special-character conversation freezes, `.ts` files opening as videos, and thinking-level options in the session creation API."
+      ],
+      "importance_reason_en": "Enhances remote worktree workflows, automatic GLM-5.4/5.3-Flash subagent pairing, and local document/browser tooling.",
+      "published_at": "2026-12-01",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:29:03+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "zcode-4-0-0-20261123"
+      ],
+      "sources": [
+        {
+          "source_id": "zcode-official",
+          "content_id": "https://zcode.z.ai/en/changelog::4.1.2",
+          "url": "https://zcode.z.ai/en/changelog",
+          "collected_at": "2026-12-01T15:29:03+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "siliconflow-xing4-1-preview-free-20261201",
+      "entity_ids": [
+        "siliconflow"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "SiliconFlow 上线中国电信开源 285B MoE 模型 Xing4.1-Preview：12 月 15 日前限时免费",
+      "summary_zh": "硅基流动宣布上线中电信人工智能科技开源的 **Xing4.1-Preview** 模型（总参数 285B、激活参数 17B、1M 上下文，采用 DSA 稀疏注意力、MLA 低秩压缩及国产算力框架训练）。即日起至 2026 年 12 月 15 日，开发者可在硅基流动免费调用该模型；12 月 16 日至 12 月 20 日享限时 2 折优惠，并支持接入 OpenCode、Claude Code、Hermes、DeepSeek Harness 等工具。",
+      "key_points_zh": [
+        "模型规格：285B 总参数 / 17B 激活参数 MoE 架构，支持 1M 上下文，结合 DSA 稀疏注意力与 MLA 低秩压缩，在全国产算力与框架上完成训练。",
+        "官方引述评测成绩：SuperCLUE 智能体评测 96.2 分（第三名），代码场景评测 73.3 分（第三名）（属平台引述评测，非本站独立实测）。",
+        "限时计费权益：即日起至 2026-12-15 免费调用 Xing4.1-Preview；2026-12-16 至 2026-12-20 享限时 2 折优惠，支持国内外站接入主流开发工具。"
+      ],
+      "importance_reason_zh": "新上架支持 1M 上下文的 285B 开源 MoE 模型并提供半月免费调用期及后续两折窗口，直接关联计费与免费模型渠道。",
+      "title_en": "SiliconFlow launches China Telecom’s open 285B MoE Xing4.1-Preview with free access through December 15",
+      "summary_en": "SiliconFlow launched **Xing4.1-Preview**, an open-weight 285B-total / 17B-active MoE model with a 1M context window developed by China Telecom AI using DSA sparse attention and MLA on domestic compute and frameworks. Developers can call it for free on SiliconFlow through December 15, 2026, followed by an 80% discount (20% of standard price) from December 16 to December 20, with integration across tools such as OpenCode, Claude Code, Hermes, and DeepSeek Harness.",
+      "key_points_en": [
+        "Specs: 285B total / 17B active MoE architecture with 1M context, DSA sparse attention, and MLA trained on domestic compute and frameworks.",
+        "Cited scores: 96.2 on SuperCLUE agent evaluation and 73.3 on coding benchmarks (platform-reported figures, not independently verified).",
+        "Promotional pricing: free API access from launch through December 15, 2026, followed by an 80% discount (20% price) from December 16 to December 20."
+      ],
+      "importance_reason_en": "Adds a 1M-context open-weight 285B MoE endpoint with an explicit free period and follow-up discount window.",
+      "published_at": "2026-12-01",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:29:03+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "siliconflow-xing4-0-29b-retirement-20261123"
+      ],
+      "sources": [
+        {
+          "source_id": "siliconflow-news",
+          "content_id": "https://siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
+          "url": "https://siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
+          "collected_at": "2026-12-01T15:29:03+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    }
+  ]
+}

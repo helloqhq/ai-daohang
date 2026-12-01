@@ -710,18 +710,18 @@
         "complete_window": false
       },
       "adapter": "rss",
-      "feed_url": "https://rsshub.liumingye.cn/youtube/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
-      "feed_provider": "rsshub",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+      "feed_provider": "native",
       "name_en": "OpenAI YouTube",
       "offline_conversion": true,
-      "feed_checked_at": "2026-11-16",
-      "feed_verified_at": "2026-11-16",
-      "subscription_note": "2026-11-16 复核：YouTube 原生 RSS 在本网络持续超时，改用 RSSHub 路由，实测返回 30 条带标题、日期与原始链接的视频条目；离线转换仍按需补充公开视频简介（partial_text），不含字幕，完整时间窗未确认。",
-      "subscription_note_en": "Checked on November 16, 2026: the native YouTube feed kept timing out from this network, so the source uses an RSSHub route that returned 30 dated video entries with titles and original links. Offline conversion still supplies public video descriptions (partial_text) on demand; captions and a complete window remain unconfirmed.",
+      "feed_checked_at": "2026-12-01",
+      "feed_verified_at": "2026-12-01",
+      "subscription_note": "2026-12-01 复核：原 RSSHub 实例返回 HTTP 403，测试 YouTube 原生 Atom 订阅已恢复可用（实测返回 15 条带标题、发布时间与原始链接的视频条目），切回原生订阅；离线转换仍按需补充公开视频简介（partial_text），不含字幕，完整时间窗未确认。",
+      "subscription_note_en": "Checked on December 1, 2026: the previous RSSHub instance returned HTTP 403, while the native YouTube Atom feed was verified working (returning 15 dated video entries with titles and original links), so the source switched back to native. Offline conversion still supplies public video descriptions (partial_text) on demand; captions and a complete window remain unconfirmed.",
       "maintenance": {
-        "checked_at": "2026-11-16",
-        "reason_zh": "原生 YouTube 订阅在本网络不可达；改用可用的 RSSHub 实例恢复标题、日期与链接，历史与完整覆盖语义不变。",
-        "reason_en": "The native YouTube feed is unreachable from this network. A working RSSHub instance restores titles, dates and links; history and complete-window semantics are unchanged."
+        "checked_at": "2026-12-01",
+        "reason_zh": "原 RSSHub 实例被拦截返回 HTTP 403；实测 YouTube 原生 Atom 订阅可用并切回原生地址。",
+        "reason_en": "The previous RSSHub instance returned HTTP 403. Verified the native YouTube Atom feed works and switched back to it."
       }
     },
     {

@@ -20,7 +20,7 @@
     <outline text="MiniMax Code CLI Releases" title="MiniMax Code CLI Releases" type="rss" xmlUrl="https://github.com/MiniMax-AI/minimax-code/releases.atom" htmlUrl="https://github.com/MiniMax-AI/minimax-code/releases" category="github" />
     <outline text="Claude Code 发布订阅" title="Claude Code 发布订阅" type="rss" xmlUrl="https://code.claude.com/docs/en/changelog/rss.xml" htmlUrl="https://code.claude.com/docs/en/changelog" category="web" />
     <outline text="Sam Altman 个人博客" title="Sam Altman 个人博客" type="rss" xmlUrl="https://blog.samaltman.com/posts.atom" htmlUrl="https://blog.samaltman.com/posts.atom" category="web" />
-    <outline text="OpenAI YouTube" title="OpenAI YouTube" type="rss" xmlUrl="https://rsshub.liumingye.cn/youtube/channel/UCXZCJLdBC09xxGZ6gcdrc6A" htmlUrl="https://www.youtube.com/OpenAI" category="youtube" />
+    <outline text="OpenAI YouTube" title="OpenAI YouTube" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A" htmlUrl="https://www.youtube.com/OpenAI" category="youtube" />
     <outline text="OpenRouter 官方博客" title="OpenRouter 官方博客" type="rss" xmlUrl="https://openrouter.ai/blog/feed.xml" htmlUrl="https://openrouter.ai/blog/all/" category="web" />
     <outline text="DeepTutor Releases" title="DeepTutor Releases" type="rss" xmlUrl="https://github.com/HKUDS/DeepTutor/releases.atom" htmlUrl="https://github.com/HKUDS/DeepTutor/releases" category="github" />
     <outline text="扎克伯格 Mark Zuckerberg · Threads" title="扎克伯格 Mark Zuckerberg · Threads" type="rss" xmlUrl="https://rsshub.liumingye.cn/threads/zuck" htmlUrl="https://www.threads.com/@zuck" category="threads" />

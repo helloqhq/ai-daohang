@@ -1,14 +1,21 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "841802ab4c263ee2",
-  "generated_at": "2026-11-29T08:20:03+00:00",
+  "snapshot_id": "c6d78874b39f0bfb",
+  "generated_at": "2026-12-01T15:51:05+00:00",
   "months": [
+    {
+      "month": "2026-12",
+      "path": "events/2026-12.json",
+      "count": 18,
+      "min_date": "2026-12-01",
+      "max_date": "2026-12-01T22:19:00+08:00"
+    },
     {
       "month": "2026-11",
       "path": "events/2026-11.json",
-      "count": 284,
+      "count": 309,
       "min_date": "2026-11-02",
-      "max_date": "2026-11-27T14:19:03.609Z"
+      "max_date": "2026-11-30T22:36:33+00:00"
     },
     {
       "month": "2026-10",
@@ -26,10 +33,53 @@
     }
   ],
   "event_locations": {
+    "elon-musk-spacex-nvidia-kyber-galaxy-20261201": "2026-12",
+    "b-ai-ios-faq-api-credits-20261201": "2026-12",
+    "worldrouter-dify-marketplace-20261201": "2026-12",
+    "worldrouter-black-friday-last-day-20261201": "2026-12",
+    "tibo-global-reset-4pm-pst-20261201": "2026-12",
+    "tibo-codex-cloud-browser-desktop-20261201": "2026-12",
+    "copilot-cli-1-0-118-20261201": "2026-12",
+    "mistral-voxtral-transcribe-3-20261201": "2026-12",
+    "nvidia-aerial-sense-physical-ai-20261201": "2026-12",
+    "nvidia-geonemo-open-toolkit-20261201": "2026-12",
+    "nvidia-codonfm-healthcare-agents-20261201": "2026-12",
+    "nvidia-model-risk-bench-20261201": "2026-12",
+    "nvidia-local-ai-openshell-nemotron-4-20261201": "2026-12",
+    "demis-human-oversight-safety-standards-20261201": "2026-12",
+    "tencent-hybiobench-20261201": "2026-12",
+    "qoder-0-6-1-20261201": "2026-12",
+    "zcode-4-1-2-20261201": "2026-12",
+    "siliconflow-xing4-1-preview-free-20261201": "2026-12",
+    "claude-code-2-1-333-20261130": "2026-11",
+    "copilot-claude-opus-4-8-fast-deprecated-20261130": "2026-11",
+    "copilot-jetbrains-automation-20261130": "2026-11",
+    "gemini-cli-nightly-20261130": "2026-11",
+    "b-ai-weekly-report-20261130": "2026-11",
+    "worldrouter-fabric-provider-20261130": "2026-11",
+    "mistral-multimodal-embed-clipstral-20261130": "2026-11",
+    "openai-safety-standards-control-20261130": "2026-11",
+    "kiro-crew-0-14-shared-20261130": "2026-11",
+    "kiro-enterprise-management-ga-20261130": "2026-11",
+    "kiro-memory-across-devices-20261130": "2026-11",
+    "dario-pace-the-frontier-part-2-20261130": "2026-11",
+    "devin-2026-11-30": "2026-11",
+    "siliconflow-hy4-preview-retirement-20261130": "2026-11",
+    "google-ironwood-moe-8k-benchmark-20261130": "2026-11",
+    "opencode-2-4-3-20261129": "2026-11",
+    "hermes-v0235-canary-20261129": "2026-11",
+    "demis-hall-monitor-ai-swarm-20261129": "2026-11",
+    "deepseek-harness-0-2-3-alpha3-20261128": "2026-11",
+    "hermes-v0235": "2026-11",
+    "pi-1-7-0-20261127": "2026-11",
+    "mimo-code-0-1-18-20261127": "2026-11",
     "zcode-weekend-glm53-flash-300m-20261127": "2026-11",
     "kilo-7-8-40": "2026-11",
     "qoder-0-5-21-20261127": "2026-11",
     "siliconflow-api-key-one-time-display-20261127": "2026-11",
+    "kiro-gpt-6-luna-enterprise-preview-20261127": "2026-11",
+    "kiro-cli-3-7-1-20261127": "2026-11",
+    "devin-2026-11-27": "2026-11",
     "cline-model-catalog-20261126": "2026-11",
     "cline-sdk-0-2-2-20261126": "2026-11",
     "tibo-delayed-reset-live-20261126": "2026-11",
@@ -703,5 +753,5 @@
     "claude-code-v21286": "2026-09",
     "google-synthid-bio": "2026-09"
   },
-  "total_events": 676
+  "total_events": 719
 }

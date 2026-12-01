@@ -1,7 +1,1020 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "841802ab4c263ee2",
+  "snapshot_id": "c6d78874b39f0bfb",
   "events": [
+    {
+      "id": "claude-code-2-1-333-20261130",
+      "entity_ids": [
+        "claude-code"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "api",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Claude Code 2.1.333 支持 REVIEW.md 代码审查并大幅扩展插件 Mod API",
+      "summary_zh": "Claude Code 2.1.333 为 `/code-review` 加入对默认分支根目录 `REVIEW.md` 的支持、允许停止工作流中单个运行中的 agent，并在 Gateway 429 响应新增 `spend_limit_reached` 错误码。更新还重构内置功能（进度条、radio、spinner 等）为 `/plugin` 内置插件并新增大量 `mod` 扩展 API（OpenTelemetry 事件、文件与键值 CAS、流式模型/HTTP 调用、会话加载控制），同时调整压缩行为不再自动重附上传文件及限制 VS Code 深链接长度。",
+      "key_points_zh": [
+        "`/code-review` 现遵循仓库默认分支根目录的 `REVIEW.md`；支持停止工作流中单个运行中的 agent；Gateway 达到消费上限时在 429 返回 `spend_limit_reached`。",
+        "`/plugin` 新增 Built-in 标签分组列出内置插件及组织锁定状态，进度条、`/radio`、`/stickers` 与 spinner 等拆分为可关闭的内置插件。",
+        "为插件 Mod 新增大量 API 与事件，包括 `claude_code.plugin_event` OpenTelemetry 上报、`$.prompt.submit` 非阻塞插入、`$.fs`/`$.store` 乐观锁版本控制、`$.model.stream`、`$.http.stream` 及 `$.session.load`/`session.state` 生命周期接口。",
+        "调整：`--allowedTools` 与 `--tools` 要求单值逗号列表；会话压缩后不再自动重附上传文件、下载与工具结果；`vscode://anthropic.claude-code/open` 拒绝超过 5,000 字符的提示词；新增 `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1`。"
+      ],
+      "importance_reason_zh": "扩展团队代码审查规范、插件/Mod 编程能力及消费限额识别，并包含多项 CLI 与压缩行为变更。",
+      "title_en": "Claude Code 2.1.333 adds REVIEW.md code review and expands plugin mod APIs",
+      "summary_en": "Claude Code 2.1.333 adds root `REVIEW.md` support on the default branch for `/code-review`, lets Claude stop an individual running workflow agent, and adds `spend_limit_reached` to Gateway 429 errors. It moves features like `/radio` and the progress bar into built-in plugins under a new `/plugin` Built-in tab, expands mod APIs (OpenTelemetry events, CAS storage/files, streaming model/HTTP calls, and session load hooks), and changes compaction and VS Code link limits.",
+      "key_points_en": [
+        "`/code-review` now follows root `REVIEW.md` on the default branch; Claude can stop one running workflow agent independently; Gateway 429 responses include `error.details.error_code: spend_limit_reached`.",
+        "`/plugin` adds a Built-in tab showing grouped built-in plugins and org locks, while the terminal progress bar, `/radio`, `/stickers`, and spinner tips become toggleable built-in plugins.",
+        "Expands mod APIs with `claude_code.plugin_event` OpenTelemetry reporting, `$.prompt.submit` mid-turn injection, `ifVersion` compare-and-set on `$.fs`/`$.store`, `$.model.stream`, `$.http.stream`, and `$.session.load`/`session.state` hooks.",
+        "Changes: `--allowedTools`/`--tools` require single-value lists, compaction no longer re-attaches uploaded files/downloads/saved tool results, `vscode://anthropic.claude-code/open` rejects prompts over 5,000 characters, and `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` prevents concurrent parser retries."
+      ],
+      "importance_reason_en": "Adds repository-guided code review, major plugin/mod platform hooks, and spend-limit error codes alongside behavioral changes to compaction and CLI flags.",
+      "published_at": "2026-11-30T22:36:33+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:23:57+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "claude-code-2-1-332-20261125"
+      ],
+      "sources": [
+        {
+          "source_id": "claude-code-changelog",
+          "content_id": "https://code.claude.com/docs/en/changelog#2-1-333",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-333",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-claude-opus-4-8-fast-deprecated-20261130",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "compatibility"
+      ],
+      "title_zh": "GitHub Copilot 于 11 月 30 日正式下线 Claude Opus 4.8 (fast)",
+      "summary_zh": "GitHub 宣布自 2026 年 11 月 30 日起，在全线 Copilot 体验（Chat、行内编辑、Ask/Agent 模式与代码补全）中正式下线 Claude Opus 4.8 (fast)。该变更源于 Anthropic 终止对该模型的访问，模型选择器已移除该项，官方建议切换至最新 Claude Opus 模型。",
+      "key_points_zh": [
+        "自 2026-11-30 起，Claude Opus 4.8 (fast) 从 Copilot Chat、行内编辑、Ask/Agent 模式和代码补全中全部移除。",
+        "此举跟随 Anthropic 终止对该模型访问的决定，推荐替代为最新 Claude Opus 模型。",
+        "启用默认全局模型策略的 Enterprise 与 Business 客户将自动启用推荐替代模型；关闭全局默认者需在策略设置中手动启用。"
+      ],
+      "importance_reason_zh": "已生效的模型下线通知直接影响 Copilot 用户与企业工作流中的模型配置。",
+      "title_en": "GitHub Copilot deprecates Claude Opus 4.8 (fast) on November 30, 2026",
+      "summary_en": "GitHub deprecated Claude Opus 4.8 (fast) across all Copilot experiences—including Chat, inline edits, ask/agent modes, and code completions—effective November 30, 2026. Following Anthropic’s decision to end access to the model, it is removed from the picker with the latest Claude Opus model recommended as the replacement.",
+      "key_points_en": [
+        "Effective 2026-11-30, Claude Opus 4.8 (fast) is removed across Copilot Chat, inline edits, ask/agent modes, and code completions.",
+        "The change follows Anthropic ending model access, and GitHub recommends switching to the latest Claude Opus model.",
+        "Enterprise and Business customers using default model enablement get the alternative automatically; others must enable it in Copilot model policy settings."
+      ],
+      "importance_reason_en": "An active model deprecation that directly affects model availability in Copilot workflows and enterprise policies.",
+      "published_at": "2026-11-30T21:12:27+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "copilot-model-retirement-nov16-effective-20261116"
+      ],
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-jetbrains-automation-20261130",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot for JetBrains 推出 Automation 预览并正式支持内置 MCP",
+      "summary_zh": "GitHub Copilot for JetBrains 更新引入定期自动化任务（Automation 预览）、Copilot Agent 对 Microsoft Foundry 与 Azure OpenAI 模型及思考强度的配置支持，以及从 Copilot 应用直接跳转 IntelliJ IDEA 续接会话。同时内置 JetBrains MCP 集成在 2026.1+ 正式 GA，并终止对 JetBrains IDEs 2025.2 的支持。",
+      "key_points_zh": [
+        "新增 Automation（Preview），支持在 Copilot for JetBrains 中创建并定期运行自动化任务。",
+        "Copilot Agent 支持配置 Microsoft Foundry 与 Azure OpenAI 模型及思考强度，自定义 Agent 可按偏好列表顺位选用可用模型。",
+        "支持从 GitHub Copilot 应用直接在 IntelliJ IDEA 中继续会话；内置 JetBrains MCP 服务器集成在 JetBrains IDEs 2026.1 及以上版本正式 GA。",
+        "修复聊天历史误删、大会话恢复卡顿及 HTTPS 代理下登录受阻问题，并自本版本起不再支持 JetBrains IDEs 2025.2（需升级至 2025.3+）。"
+      ],
+      "importance_reason_zh": "为 JetBrains 带来定时自动化、Foundry/Azure 模型接入与 MCP GA，并包含最低 IDE 版本兼容门槛调整。",
+      "title_en": "GitHub Copilot for JetBrains adds Automation preview and GA built-in MCP",
+      "summary_en": "GitHub Copilot for JetBrains introduces scheduled Automation tasks in preview, Microsoft Foundry and Azure OpenAI model configuration with thinking effort in Copilot agent, and direct session handoff from the Copilot app into IntelliJ IDEA. Built-in JetBrains MCP server integration reaches GA in 2026.1+ IDEs, while support for JetBrains IDEs 2025.2 is dropped.",
+      "key_points_en": [
+        "Adds Automation (Preview) to create and run scheduled tasks directly inside Copilot for JetBrains.",
+        "Copilot agent supports configuring Microsoft Foundry and Azure OpenAI models with thinking effort; custom agents fall back down their preferred model list.",
+        "Sessions opened from the GitHub Copilot app continue directly in IntelliJ IDEA; built-in JetBrains MCP integration is now GA for JetBrains IDEs 2026.1 and later.",
+        "Fixes chat history deletion, stalled large-session resumes, and HTTPS proxy sign-in issues, while ending support for JetBrains IDEs 2025.2 (2025.3+ required)."
+      ],
+      "importance_reason_en": "Brings scheduled automation, Foundry/Azure model options, and GA MCP integration to JetBrains while raising the minimum supported IDE version.",
+      "published_at": "2026-11-30T19:59:59+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "copilot-jetbrains-controls-20261010"
+      ],
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "gemini-cli-nightly-20261130",
+      "entity_ids": [
+        "gemini-cli"
+      ],
+      "kind": "preview",
+      "topics": [
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Gemini CLI nightly 强化 Shell 包装策略校验与 MCP OAuth 源一致性",
+      "summary_zh": "Gemini CLI 11 月 30 日 nightly 预发布构建修复多项安全与跨平台兼容问题：检查命令替换中的 shell 包装器变体以防绕过策略、在 MCP OAuth 流程强制校验并展示端点源一致性、修复带前置环境变量的 hook 命令名规范化、补全扩展安装同意范围及 Windows `cmd.exe` IDE CLI 路径引号。",
+      "key_points_zh": [
+        "核心安全修复：检查 shell 包装器变体中的命令替换并纳入策略校验；在 MCP OAuth 流程强制校验源一致性并展示端点 origin。",
+        "扩展安装与更新同意提示现覆盖全部扩展内容，带前置环境变量赋值的 hook 命令名称会被正确规范化。",
+        "修复 Windows `cmd.exe` 下 IDE CLI 命令路径引号问题。"
+      ],
+      "importance_reason_zh": "修复影响命令行策略安全、MCP OAuth 来源校验与扩展授权展示的关键问题（nightly 预发布）。",
+      "title_en": "Gemini CLI nightly hardens shell-wrapper policy checks and MCP OAuth origin validation",
+      "summary_en": "Gemini CLI’s November 30 nightly prerelease fixes security and cross-platform bugs: inspecting shell wrapper variants for command substitution and policy checks, enforcing origin consistency in MCP OAuth flows, normalizing hook command names with leading env vars, showing full extension contents in consent prompts, and quoting IDE CLI paths for Windows `cmd.exe`.",
+      "key_points_en": [
+        "Security fixes: inspects shell wrapper variants for command substitution and policy checks, and enforces and displays endpoint origin consistency during MCP OAuth.",
+        "Extension install/update consent covers all extension contents, and hook command names with leading environment variable assignments are normalized.",
+        "Quotes IDE CLI command paths properly on Windows `cmd.exe`."
+      ],
+      "importance_reason_en": "Addresses shell-policy bypasses, MCP OAuth origin enforcement, and extension consent completeness in nightly builds.",
+      "published_at": "2026-11-30T19:19:53Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-01T15:23:47+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "gemini-cli-0-72-0-preview-0-20261124"
+      ],
+      "sources": [
+        {
+          "source_id": "gemini-cli-releases",
+          "content_id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
+          "collected_at": "2026-12-01T15:23:47+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "b-ai-weekly-report-20261130",
+      "entity_ids": [
+        "b-ai",
+        "minimax"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "B.AI 周报汇总 MiniMax-H3-Image 双端八折及大额充值包上线，并公布国产模型周榜数据",
+      "summary_zh": "B.AI 在 X 发布 11 月 23 日至 29 日周报，汇总平台当周动态：MiniMax-H3-Image 与 Highspeed 继 API 后上线 Chat 端（双端均享 8 折优惠）、新增 $200/$500/$1,000 大额积分包及单笔最高 $1,000 自定义充值、针对 OpenAI 与 Anthropic 模型下线发布迁移指引，并披露 11 月 20–26 日平台国产模型周榜中 MiniMax Token 用量环比增 89.10% 升至第三，腾讯混元、Kimi 用量与小米 MiMo 新增用户显著增长。",
+      "key_points_zh": [
+        "MiniMax-H3-Image 系列实现 API 与 Chat 双端可用且均享 8 折优惠；充值新增 $200、$500、$1,000 大额积分包及单笔最高 $1,000 自定义充值。",
+        "公布 11 月 20–26 日平台国产模型品牌周榜：MiniMax 用量环比增长 89.10% 升至第三，腾讯混元和 Kimi 环比分别增长 227.66% 和 41.44%，小米 MiMo 新增用户环比增长 112.50%。",
+        "针对 OpenAI 与 Anthropic 官方模型下线安排发布替代方案与迁移指引，并发布多智能体协作科普教程。"
+      ],
+      "importance_reason_zh": "汇总平台双端接入、大额充值与模型迁移安排，并提供平台侧模型调用增速参考（来源自平台周报披露）。",
+      "title_en": "B.AI weekly report summarizes MiniMax-H3-Image discounts, large credit packages, and Chinese model rankings",
+      "summary_en": "B.AI’s November 23–29 weekly report on X recaps bringing MiniMax-H3-Image and Highspeed to Chat alongside API with a 20% discount, adding $200/$500/$1,000 credit packages and custom top-ups up to $1,000, and issuing migration guidance for OpenAI and Anthropic deprecations. It also reports Nov 20–26 platform leaderboard metrics showing MiniMax token usage up 89.10% WoW to Top 3, alongside WoW growth for Tencent Hunyuan, Kimi, and Xiaomi MiMo.",
+      "key_points_en": [
+        "MiniMax-H3-Image and Highspeed are live on both API and Chat with a 20% discount, while top-ups add $200/$500/$1,000 packages and custom amounts up to $1,000.",
+        "On B.AI’s Nov 20–26 Chinese Model Brand Token Leaderboard, MiniMax rose two spots to Top 3 (+89.10% WoW), Tencent Hunyuan and Kimi grew 227.66% and 41.44% WoW, and Xiaomi MiMo new users rose 112.50% WoW.",
+        "Published migration guidance for upcoming OpenAI and Anthropic deprecations alongside a multi-agent collaboration guide."
+      ],
+      "importance_reason_en": "Summarizes platform-wide billing, migration guidance, and reported token-usage trends across major Chinese models.",
+      "published_at": "2026-11-30T16:10:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:50+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "b-ai-credit-top-up-20261125",
+        "b-ai-minimax-h3-image-chat-20261125"
+      ],
+      "sources": [
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2127314261282263339",
+          "url": "https://x.com/BAI_AGI/status/2127314261282263339",
+          "collected_at": "2026-12-01T15:40:50+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "worldrouter-fabric-provider-20261130",
+      "entity_ids": [
+        "worldrouter"
+      ],
+      "kind": "update",
+      "topics": [
+        "compatibility",
+        "availability"
+      ],
+      "title_zh": "WorldRouter 成为开源 AI 框架 Fabric 内置提供商",
+      "summary_zh": "WorldRouter 在 X 宣布自 Fabric v1.4.579 起成为 Daniel Miessler 开源框架 Fabric 的内置提供商。用户可通过 `fabric --setup` 或环境变量 `WORLDROUTER_API_KEY` 配置后，在命令行工作流中直接调用 WorldRouter 聚合的模型。",
+      "key_points_zh": [
+        "自 Fabric v1.4.579 起，WorldRouter 作为内置模型提供商集成到 Fabric 命令行框架。",
+        "支持通过 `fabric --setup` 向导或设置 `WORLDROUTER_API_KEY` 环境变量使用统一密钥调用模型（如示例中的 `gpt-6-astra`）。"
+      ],
+      "importance_reason_zh": "扩展了 WorldRouter 在开源命令行 AI 工作流框架中的直接兼容接入能力。",
+      "title_en": "WorldRouter becomes a built-in provider in the Fabric framework",
+      "summary_en": "WorldRouter announced on X that it is now a built-in provider in Daniel Miessler’s open-source Fabric framework starting from v1.4.579. Users can configure WorldRouter via `fabric --setup` or `WORLDROUTER_API_KEY` to run CLI prompt workflows against WorldRouter-routed models.",
+      "key_points_en": [
+        "Starting in Fabric v1.4.579, WorldRouter is included as a built-in model provider.",
+        "Users can authenticate via `fabric --setup` or `WORLDROUTER_API_KEY` to execute Fabric patterns on models such as `gpt-6-astra`."
+      ],
+      "importance_reason_en": "Expands WorldRouter’s native ecosystem integration into a widely used open-source CLI prompt workflow tool.",
+      "published_at": "2026-11-30T14:49:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:50+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "sources": [
+        {
+          "source_id": "worldrouter-x",
+          "content_id": "https://x.com/WorldClawAI/status/2127293942156964059",
+          "url": "https://x.com/WorldClawAI/status/2127293942156964059",
+          "collected_at": "2026-12-01T15:40:50+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "mistral-multimodal-embed-clipstral-20261130",
+      "entity_ids": [
+        "mistral"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability"
+      ],
+      "title_zh": "Mistral 发布 1.2B 开源权重多模态嵌入模型 Clipstral",
+      "summary_zh": "Mistral 官方新闻订阅发布“Introducing Mistral Multimodal Embed”，推出名为 Clipstral 的 1.2B 参数开源权重多模态嵌入模型。根据官方订阅简介，该模型将图像、视频与多语言文本统一映射到同一嵌入空间，并支持快速灵活部署（注：当前材料仅含订阅简介）。",
+      "key_points_zh": [
+        "Mistral 推出开源权重多模态嵌入模型 Clipstral，参数规模为 1.2B。",
+        "支持将图像、视频与多语言文本统一处理，官方强调其快速、灵活的部署能力（当前仅获取官方 RSS 简介）。"
+      ],
+      "importance_reason_zh": "Mistral 新增 1.2B 开源多模态向量模型，覆盖图像、视频与多语言跨模态检索场景。",
+      "title_en": "Mistral introduces Clipstral, a 1.2B open-weight multimodal embedding model",
+      "summary_en": "Mistral announced Mistral Multimodal Embed, introducing Clipstral as a 1.2B-parameter open-weight multimodal embedding model. According to the official feed summary, it unifies images, videos, and multilingual text representations for fast, flexible deployment (note: based on the official feed summary only).",
+      "key_points_en": [
+        "Mistral introduces Clipstral, a 1.2B open-weight multimodal embedding model.",
+        "Unifies images, videos, and multilingual text with fast, flexible deployment (based on the official RSS summary)."
+      ],
+      "importance_reason_en": "Adds an open-weight 1.2B multimodal embedding model from Mistral covering image, video, and multilingual text retrieval.",
+      "published_at": "2026-11-30T12:00:18+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "sources": [
+        {
+          "source_id": "mistral-official",
+          "content_id": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "openai-safety-standards-control-20261130",
+      "entity_ids": [
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "OpenAI 发布“人类必须保持对未来的控制”共享安全标准倡议",
+      "summary_zh": "OpenAI 官方发布题为《People must remain in control of the future》的声明，提出建立共享 AI 安全标准的起点，以确保在 AI 能力持续提升的同时人类依然保持控制权并限制超级智能风险（注：当前材料仅含官方订阅与社媒简介，未获取全文细则）。",
+      "key_points_zh": [
+        "OpenAI 提出共享 AI 安全标准起点，旨在确保随着 AI 能力提升人类仍保持控制。",
+        "官方声明指出 AI 应扩展人类潜能而非削弱人类主导权，并据此对超级智能设置边界与两项原则（当前材料仅含简介，具体两项原则细则未取回）。"
+      ],
+      "importance_reason_zh": "OpenAI 就前沿与超级智能安全标准提出的最新公开治理立场文件。",
+      "title_en": "OpenAI proposes starting point for shared AI safety standards to keep humans in control",
+      "summary_en": "OpenAI published \"People must remain in control of the future,\" proposing a starting point for shared AI safety standards to ensure people retain control as AI becomes more capable and to place limits on superintelligence (note: based on official RSS summary only).",
+      "key_points_en": [
+        "OpenAI proposes a starting point for shared AI safety standards so people remain in control as AI capabilities grow.",
+        "States AI should expand human potential rather than diminish human agency and introduces two guiding principles for limits on superintelligence (summary-level text only)."
+      ],
+      "importance_reason_en": "Documents OpenAI’s latest public governance proposal on shared safety standards for advanced AI systems.",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:33:25+00:00",
+      "updated_at": "2026-12-01T23:48:58+08:00",
+      "related_event_ids": [
+        "openai-frontier-risk-20261118"
+      ],
+      "sources": [
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "collected_at": "2026-12-01T15:33:25+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-x",
+          "content_id": "https://x.com/OpenAI/status/2127474840118702200",
+          "url": "https://x.com/OpenAI/status/2127474840118702200",
+          "collected_at": "2026-12-01T15:40:49+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-crew-0-14-shared-20261130",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature"
+      ],
+      "title_zh": "Kiro Crew 0.14.0 推出团队共享的 Shared Kiro Crew",
+      "summary_zh": "Kiro Crew 0.14.0 新增 Shared Kiro Crew，允许团队成员共同在同一个 Kiro Crew 中协作。该 Crew 仍运行在团队自选机器上，Kiro 会为其分配独立身份、在 AWS 控制台展示连接状态、支持队友从桌面应用打开并记录各成员操作归因。",
+      "key_points_zh": [
+        "Kiro Crew 0.14.0 新增 Shared Kiro Crew，支持团队共享同一协作 Crew 实例。",
+        "Shared Kiro Crew 保留独立身份并在 AWS Console 显示连接，队友可直接从桌面应用接入，且系统记录每位成员的操作归因。"
+      ],
+      "importance_reason_zh": "将 Kiro Crew 从个人工作流扩展至带身份与操作审计的团队共享模式。",
+      "title_en": "Kiro Crew 0.14.0 introduces Shared Kiro Crew for teams",
+      "summary_en": "Kiro Crew 0.14.0 adds Shared Kiro Crew, enabling teams to collaborate inside a single shared Kiro Crew running on a chosen machine. Kiro assigns it a dedicated identity, surfaces its connection in the AWS Console, lets teammates open it from the desktop app, and tracks who did what.",
+      "key_points_en": [
+        "Kiro Crew 0.14.0 adds Shared Kiro Crew for team-wide shared operation on a chosen host machine.",
+        "Assigns a distinct identity, shows connection status in the AWS Console, allows desktop-app access for teammates, and records action attribution."
+      ],
+      "importance_reason_en": "Extends Kiro Crew from single-user sessions to team collaboration with AWS Console visibility and audit attribution.",
+      "published_at": "2026-11-30",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:23:59+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "kiro-crew-0-13"
+      ],
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/crew/0-14",
+          "url": "https://kiro.dev/changelog/crew/0-14",
+          "collected_at": "2026-12-01T15:23:59+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-enterprise-management-ga-20261130",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "Kiro Enterprise Management 正式 GA：AWS 控制台统一管控规则、模型与配额",
+      "summary_zh": "Kiro 宣布企业管理功能（Enterprise Management）正式 GA，现已在美东（弗吉尼亚北部）与欧洲（法兰克福）区域可用。管理员只需在 AWS 控制台 Controls 中编写单一策略，即可统一管控每位开发者在 Kiro IDE、CLI、Web 与 Crew LTS 中的行为规则（allow/deny/ask，拒绝优先）、默认模型、提示词日志、本地沙箱要求、credits 池用量限额及分发的 steering/Skills/Powers 文件。",
+      "key_points_zh": [
+        "Kiro Enterprise Management 正式 GA，支持美国东部（N. Virginia）和欧洲（Frankfurt）区域。",
+        "管理员在 AWS 控制台编写单条策略即可覆盖 Kiro IDE、CLI、Web 与 Crew LTS，包含 allow/deny/ask 规则（重叠时 deny 优先）。",
+        "支持统一设置默认模型、提示词日志、本地沙箱强制要求、credits 池用量上限，以及批量分发 steering 文件、Skills 与 Powers。"
+      ],
+      "importance_reason_zh": "企业级策略治理、沙箱强制与成本限额控制正式全面可用，覆盖 Kiro 全客户端矩阵。",
+      "title_en": "Kiro Enterprise Management reaches GA for unified AWS Console policy and cost governance",
+      "summary_en": "Kiro Enterprise Management is now generally available in US East (N. Virginia) and Europe (Frankfurt). Administrators can define a single policy in AWS Console Controls that applies across Kiro IDE, CLI, Web, and Crew LTS—governing allow/deny/ask rules (deny wins on overlap), default models, prompt logging, local sandbox mandates, credit pooling limits, and distributed steering files, Skills, and Powers.",
+      "key_points_en": [
+        "Generally available in US East (N. Virginia) and Europe (Frankfurt).",
+        "A single policy in AWS Console Controls governs Kiro IDE, CLI, Web, and Crew LTS with allow/deny/ask rules where deny always takes precedence.",
+        "Enforces default models, prompt logging, local sandbox requirements, credit pooling usage limits, and distribution of steering files, Skills, and Powers."
+      ],
+      "importance_reason_en": "Enterprise governance, security sandboxing, and credit-pool cost controls are now generally available across all Kiro surfaces.",
+      "published_at": "2026-11-30",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:23:59+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "kiro-enterprise-management-20261110"
+      ],
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/general/enterprise-management-generally-available",
+          "url": "https://kiro.dev/changelog/general/enterprise-management-generally-available",
+          "collected_at": "2026-12-01T15:23:59+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-memory-across-devices-20261130",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "Kiro 上线跨设备记忆同步并支持从 Claude Code 和 Codex 导入记忆",
+      "summary_zh": "Kiro 在 General、IDE、CLI（本地 V3 会话）与 Kiro Web 同步推出跨设备记忆功能。账号开启同步后，在任意设备增删的记忆会同步至所有登录 Kiro IDE、CLI 和 Web 的设备；支持从 Claude Code、Codex 等 AI 助手导入记忆或导出至文件，IDE 可查看单条记忆调用频次，Web 端 Agent Config 支持按类型与作用域检索及删除记忆（IAM Identity Center / 外部 IdP 需管理员先行授权）。",
+      "key_points_zh": [
+        "记忆跨 Kiro IDE、CLI（本地 V3 会话）与 Kiro Web 实时同步；使用 IAM Identity Center 或外部 IdP 的配置需先由管理员开启权限。",
+        "支持从 Claude Code 或 Codex 等 AI 助手导入记忆，以及将记忆导出为文件。",
+        "Kiro IDE 新增每条记忆的使用频次统计；Kiro Web 的 Agent Config > Memory 支持按类型与作用域搜索、过滤并删除在各端学到的记忆。"
+      ],
+      "importance_reason_zh": "打通多端上下文记忆同步并直接支持从 Claude Code 与 Codex 迁移记忆，降低切换成本。",
+      "title_en": "Kiro launches cross-device memory sync with Claude Code and Codex import",
+      "summary_en": "Kiro rolled out cross-device memory sync across Kiro IDE, CLI (local V3 sessions), and Kiro Web. Once enabled on an account (subject to admin approval for IAM Identity Center or external IdPs), memory additions and deletions sync across devices; users can also import memories from Claude Code or Codex, export to files, track usage counts in the IDE, and search or delete synced memories in Kiro Web.",
+      "key_points_en": [
+        "Syncs memories across Kiro IDE, CLI (local V3 sessions), and Kiro Web; IAM Identity Center and external IdP profiles require administrator opt-in.",
+        "Supports importing memories from other assistants such as Claude Code and Codex, as well as exporting memories to a file.",
+        "Kiro IDE displays how often each memory is used, while Kiro Web (Agent Config > Memory) adds search, filtering by type/scope, and deletion."
+      ],
+      "importance_reason_en": "Unifies persistent agent memory across Kiro surfaces while lowering migration friction from Claude Code and Codex.",
+      "published_at": "2026-11-30",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:23:59+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/general/memory-across-devices",
+          "url": "https://kiro.dev/changelog/general/memory-across-devices",
+          "collected_at": "2026-12-01T15:23:59+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/cli/memory-sync-in-kiro-cli",
+          "url": "https://kiro.dev/changelog/cli/memory-sync-in-kiro-cli",
+          "collected_at": "2026-12-01T15:23:59+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/ide/memory-sync-in-kiro-ide",
+          "url": "https://kiro.dev/changelog/ide/memory-sync-in-kiro-ide",
+          "collected_at": "2026-12-01T15:23:59+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/web/memories-in-kiro-web",
+          "url": "https://kiro.dev/changelog/web/memories-in-kiro-web",
+          "collected_at": "2026-12-01T15:23:59+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "dario-pace-the-frontier-part-2-20261130",
+      "entity_ids": [
+        "anthropic"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "capability",
+        "availability"
+      ],
+      "title_zh": "Dario Amodei 提出前沿 AI 五项立法原则并披露 Anthropic 推迟下一代模型预训练六周",
+      "summary_zh": "Anthropic CEO Dario Amodei 在个人博客发表《We Must Pace the Frontier, Part 2》，提出前沿 AI 立法应包含风险评估、强制测试审计、类员工权限的嵌入式评估员、防止全自动递归自我改进（full RSI）的 60–90 天等待期及按安全门禁阻断训练/发布的五项核心原则。他同时在文中披露 Anthropic 采取的自主试行措施：已将下一代前沿模型的预训练从 11 月至少推迟六周至明年 1 月以强化权重安保与对齐、试行前沿模型训练后 14 天不用于提升下代模型能力的等待期、近期暂停部分前沿模型公开上线直至改进误用分类器、修复逾 18,000 个内部安全漏洞并正增调逾百名能力研发人员转投安全与对齐工作。",
+      "key_points_zh": [
+        "提出前沿 AI 立法五项原则：覆盖内部训练/部署的风险评估、政府或授权机构强制测试与红队评估、赋予嵌入式评估员类员工访问权限、对显著增强能力的前沿模型设 60–90 天防 full RSI 等待期，以及未达安全要求时阻断训练或部署的步调控制；主张联邦立法作为安全下限而非限制州法且配套对华芯片出口管制。",
+        "披露 Anthropic 自愿行动：为提升权重安保与对齐标准，已将下一代前沿模型预训练至少推迟六周（由 11 月延至 1 月），若 1 月仍未达标将继续顺延。",
+        "开始试行 14 天内部防 RSI 等待期（仅禁止用于提升未来模型能力的研究，不限制安全/对齐评估），并近期因误用分类器未达标而推迟了部分前沿模型的公开发布及延迟全面内部部署。",
+        "披露安全与组织投入：已为敏感前沿模型启用高受限算力集群，内部发现并修复超过 18,000 个安全问题，正用 Claude 加速自研替换第三方依赖，此前已调动数十名且现正再调动逾 100 名 RL/预训练/推理骨干至对齐与安全团队。"
+      ],
+      "importance_reason_zh": "由 Anthropic 负责人亲自阐述前沿监管提案，并直接披露下代前沿模型预训练延期及内部安保改组等重大进展（随笔页面标注 `dateTime=\"2026-11-30\"`）。",
+      "title_en": "Dario Amodei outlines five frontier AI policy principles and discloses six-week pretraining delay at Anthropic",
+      "summary_en": "In \"We Must Pace the Frontier, Part 2,\" Anthropic CEO Dario Amodei proposes five principles for frontier AI legislation—internal/external risk assessments, mandatory testing and auditing, employee-like access for embedded evaluators, a 60–90 day speed limit against full recursive self-improvement (RSI), and blocking-based pacing. He also discloses unilateral steps Anthropic has taken: delaying pretraining of its next frontier model by at least six weeks from November to January to harden weight security and alignment, adopting a 14-day experimental RSI waiting period, pushing back some model launches over misuse classifiers, fixing 18,000+ internal security issues, and moving over 100 more capabilities staff to safety and alignment.",
+      "key_points_en": [
+        "Proposes five legislative pillars for frontier AI companies: training/deployment risk assessments, mandatory government/licensed red-teaming and blocking authority, employee-like embedded evaluators, 60–90 day waiting periods to slow full RSI, and capability-threshold blocking—paired with federal floor rules and chip export controls.",
+        "Discloses Anthropic proactively delayed pretraining of its next-generation frontier model by at least six weeks (from November to January) to raise weight-security and alignment standards, with further extension possible if goals are not met.",
+        "Adopts an experimental 14-day post-training waiting period before frontier models can be used to improve future model capabilities, and recently paused general releases of new frontier models to upgrade misuse classifiers.",
+        "Details internal hardening: highly restricted clusters for sensitive frontier weights, over 18,000 internal security issues fixed, ongoing replacement of third-party dependencies with Claude-built internal software, and shifting dozens plus 100+ additional RL, pretraining, and inference staff into alignment and security."
+      ],
+      "importance_reason_en": "Major policy and operational disclosure from Anthropic’s CEO detailing a pretraining delay for the next frontier model and significant internal security restructuring.",
+      "published_at": "2026-11-30",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:29:03+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "sources": [
+        {
+          "source_id": "dario-blog",
+          "content_id": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "collected_at": "2026-12-01T15:29:03+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "devin-2026-11-30",
+      "entity_ids": [
+        "devin"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "api",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Devin 强化 Bot 安全隔离、云端 IDE 企业禁用控制与网关推理字段透传",
+      "summary_zh": "Devin 11 月 30 日更新加强权限与安全可见性：当 Bot 可被外部人员访问时，Local Hands Smart 与 Bypass 将拒绝运行；组织及企业管理员可全局禁用嵌入式云端 IDE 和交互式云端终端；登录用户对公开仓库发起的 Devin Review 改按个人或所属企业模型策略与用量归属执行。同时重构 Bots 与 Security 页面、允许分析下钻按预算分组，并修复 OpenAI 兼容网关丢弃调用方回传 `reasoning_details`/`encrypted_content` 的问题。",
+      "key_points_zh": [
+        "安全性与权限：Bot 若可被外部人员访问则禁用 Local Hands Smart/Bypass；组织与企业管理员现可端到端禁用嵌入式云端 IDE 与交互式云端终端。",
+        "Devin Review 策略归属：已登录用户对公开仓库的评审按自身或所属企业模型策略与用量计入（匿名公开评审不变）。",
+        "管理与分析界面：Bots 设置拆分为 Teammates 与 Templates，All Bots 改为按文件夹分组的卡片画布（支持画布/列表/图库视图）；My Analytics 新增 Bots 用量标签且支持按预算树下钻；Security 概览加载失败时改为显示错误与重试而非误显全零统计。",
+        "OpenAI 兼容 AI 网关端点不再丢弃调用方回传的 `reasoning_details` 或 `encrypted_content`，可正常透传至模型。"
+      ],
+      "importance_reason_zh": "补强面向外部共享 Bot 与云端终端的企业安全控制，并修复推理网关字段透传与统计报错误导。",
+      "title_en": "Devin hardens Bot Local Hands access, adds cloud IDE disable control, and preserves gateway reasoning fields",
+      "summary_en": "Devin’s November 30 update blocks Local Hands Smart and Bypass when a Bot is reachable by outsiders, lets org and enterprise admins disable the embedded cloud IDE and terminal end-to-end, and routes signed-in Devin Reviews on public repos under the user’s or enterprise’s model policy. It also reorganizes Bots and Security views, adds budget drilldowns in Analytics, and fixes OpenAI-compatible AI gateway endpoints dropping `reasoning_details` and `encrypted_content`.",
+      "key_points_en": [
+        "Security controls: Local Hands Smart and Bypass refuse to run when any holding Bot is reachable by outsiders; org/enterprise admins can disable the cloud IDE and interactive terminal end-to-end.",
+        "Signed-in Devin Reviews on public repositories now run under the user’s or enterprise’s model policy and usage attribution instead of untracked internal traffic.",
+        "Bots settings split into Teammates and Templates while All Bots moves to a folder-grouped card canvas; My Analytics adds a Bots tab and budget tree drilldowns; Security overview shows a retry error on load failure instead of misleading zeros.",
+        "OpenAI-compatible AI gateway endpoints now pass caller-supplied `reasoning_details` or `encrypted_content` through to the model instead of dropping them."
+      ],
+      "importance_reason_en": "Adds key enterprise security guardrails around Bots and cloud terminals while fixing gateway reasoning pass-through and misleading zero-count failures.",
+      "published_at": "2026-11-30",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:29:03+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "devin-2026-11-27"
+      ],
+      "sources": [
+        {
+          "source_id": "devin-changelog",
+          "content_id": "https://docs.devin.ai/release-notes/overview#november-30-2026",
+          "url": "https://docs.devin.ai/release-notes/overview#november-30-2026",
+          "collected_at": "2026-12-01T15:29:03+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "siliconflow-hy4-preview-retirement-20261130",
+      "entity_ids": [
+        "siliconflow",
+        "tencent"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability"
+      ],
+      "title_zh": "SiliconFlow 宣布将于 12 月 7 日下线 tencent/Hy4-preview 模型",
+      "summary_zh": "硅基流动发布模型服务调整公告，宣布为优化资源配置，平台将于 2026 年 12 月 7 日（周一）正式下线 `tencent/Hy4-preview` 模型，建议仍在调用该模型的用户尽快切换至其他模型。",
+      "key_points_zh": [
+        "SiliconFlow 将于 2026-12-07（周一）下线 `tencent/Hy4-preview` 模型。",
+        "建议当前使用该模型的应用尽快迁移至模型广场中的其他可用模型。"
+      ],
+      "importance_reason_zh": "明确的 API 模型下线预告，影响依赖 `tencent/Hy4-preview` 的线上接口调用方。",
+      "title_en": "SiliconFlow to retire tencent/Hy4-preview model on December 7",
+      "summary_en": "SiliconFlow announced that it will retire the `tencent/Hy4-preview` model on Monday, December 7, 2026, to optimize resource allocation, advising active users to migrate to alternative models in its model catalog before that date.",
+      "key_points_en": [
+        "SiliconFlow will retire `tencent/Hy4-preview` on Monday, December 7, 2026.",
+        "Users relying on this model endpoint are advised to switch to another supported model before retirement."
+      ],
+      "importance_reason_en": "Advance API model retirement notice affecting callers currently using `tencent/Hy4-preview` on SiliconFlow.",
+      "published_at": "2026-11-30",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:29:03+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "related_event_ids": [
+        "siliconflow-model-deprecations-nov16"
+      ],
+      "sources": [
+        {
+          "source_id": "siliconflow-updates",
+          "content_id": "https://docs.siliconflow.cn/docs/release-notes/overview#模型服务调整tencenthy4-preview-模型将下线",
+          "url": "https://docs.siliconflow.cn/docs/release-notes/overview#模型服务调整tencenthy4-preview-模型将下线",
+          "collected_at": "2026-12-01T15:29:03+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-ironwood-moe-8k-benchmark-20261130",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability",
+        "feature"
+      ],
+      "title_zh": "Google 公布 Ironwood (TPU7x) 8,192 芯片规模 671B MoE 训练基准与 MaxText 配方",
+      "summary_zh": "Google 开发者博客发文详述使用 MaxText 与 JAX 在第七代 TPU Ironwood（单 pod 最高 9,216 芯片、1.2 TB/s 双向 ICI 带宽、4,614 TFLOP/s FP8 算力）上对 DeepSeek-V3 671B 预训练扩展至 8,192 颗芯片的 FSDP + EP 优化配方与基准结果。在固定 16,384 条 4K 序列全局批次与 3.6 对数困惑度目标下，2,048 芯片最终达到 56% EMFU，从 2,048 扩展至 4,096 与 8,192 芯片的收敛扩展效率分别为 96% 与 74%；单周内 FSDP + EP 优化将单芯片吞吐提升 1.56–1.82 倍，三规模配方已在 MaxText 开源。",
+      "key_points_zh": [
+        "在单 ICI 域内将 DeepSeek-V3 671B 预训练扩展至 2,048、4,096 与 8,192 颗 Ironwood 芯片（8,192 芯片单步耗时压缩至约 1.70 分钟完成基准训练），2,048 芯片最终 EMFU 达 56%，到 4,096 与 8,192 芯片的收敛扩展效率分别为 96% 与 74%。",
+        "采用重度 FSDP 搭配适度 EP（8–16）取代 TP/PP，并集成 MaxText GMM v2、Splash Attention 对角子块跳过、Ragged Gather/Gather-Reduce 内核与带回退的 dropless token 块划分。",
+        "FP8 量化（E4M3 前向、E5M2 反向及静态缩放）在 512 芯片消融中使单步耗时降低 31%（由 4.375 秒降至 3.015 秒），其中约 68% 收益来自量化集体通信而非矩阵乘本身。",
+        "2,048、4,096 与 8,192 芯片完整 MaxText 复现配置已公开于 `benchmarks/deepseek3_671b_tpu7x`；第 2 部分将于本月晚些时候介绍隐藏剩余 EP reduce-scatter 的 batch-split 调度。"
+      ],
+      "importance_reason_zh": "提供 8K 规模第七代 TPU 训练超大型 MoE 模型的实测性能基线、量化通信优化方法与开源复现配方。",
+      "title_en": "Google shares Ironwood (TPU7x) 8,192-chip MoE training benchmarks and open MaxText recipes",
+      "summary_en": "Google Developers Blog detailed FSDP + EP scaling benchmarks for pretraining DeepSeek-V3 671B with MaxText and JAX on up to 8,192 Ironwood (TPU7x) chips inside a single ICI domain (up to 9,216 chips/pod, 4,614 TFLOP/s FP8). With a fixed 16,384-sequence global batch, 2,048 chips reached 56% EMFU, convergence scaling efficiency hit 96% at 4,096 and 74% at 8,192 chips, FSDP + EP optimizations lifted chip throughput by 1.56–1.82× in one week, and full recipes are published in MaxText.",
+      "key_points_en": [
+        "Scaled DeepSeek-V3 671B pretraining within one ICI domain across 2,048, 4,096, and 8,192 Ironwood chips (1.70 minutes to target on 8,192 chips), achieving 56% final EMFU at 2,048 chips and 96%/74% convergence scaling efficiency to 4,096/8,192 chips.",
+        "Paired heavy FSDP with modest EP (8–16) instead of TP/PP, integrating MaxText GMM v2, diagonal Splash Attention sub-tile skipping, ragged gather/gather-reduce kernels, and token-chunked dropless fallback routing.",
+        "Static-scaled FP8 quantization (E4M3 forward, E5M2 backward) cut 512-chip step time by 31% (4.375 s to 3.015 s), with ~68% of the gain coming from quantized collectives rather than faster matmuls.",
+        "Reproducible configs for 2,048, 4,096, and 8,192 chips are open in MaxText at `benchmarks/deepseek3_671b_tpu7x`, with Part 2 scheduled later this month for the batch-split schedule."
+      ],
+      "importance_reason_en": "Delivers large-scale TPU7x MoE training benchmarks, quantized-collective insights, and reproducible open-source MaxText configurations.",
+      "published_at": "2026-11-30",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:49+00:00",
+      "updated_at": "2026-12-01T23:46:13+08:00",
+      "sources": [
+        {
+          "source_id": "google-developers-blog",
+          "content_id": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+          "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+          "collected_at": "2026-12-01T15:40:49+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "opencode-2-4-3-20261129",
+      "entity_ids": [
+        "opencode"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "OpenCode 2.4.3 正式推出 Desktop 自动化视图并增强 Code Mode 与 SDK 能力",
+      "summary_zh": "OpenCode 2.4.3 在 Desktop 端全面上线 Automations 视图以管理定时与事件驱动任务，新增 11 套主题并对全部 35 套非默认主题完成 WCAG 2.2 对比度校准，同时捆绑 OpenMono 为默认等宽字体。核心与扩展层新增实验性 Code Mode agent()/llm() 与原生 Windows machine worker、工具互调 context.tool.call 及 Workerd 休眠支持，并修复多类 MCP OAuth、ACP 与多端稳定性问题。",
+      "key_points_zh": [
+        "Desktop 在侧栏、标题栏和首页全面推出 Automations 视图，可查看各服务器的定时与事件触发自动化及对应唤醒会话，并直接暂停、恢复或删除。",
+        "Desktop 新增 Modus、Alabaster、VS Code 等 11 款内置主题、校准 35 款既有主题的 WCAG 2.2 对比度，并默认采用捆绑 Nerd Font 图标的 OpenMono 字体。",
+        "核心新增对实验性 Code Mode agent()/llm()（支持可选 JSON Schema 输出）、原生 Windows machine worker 及工具间调用 context.tool.call 的支持；请求体启用 gzip 压缩，Claude Agent 空闲子代理会自动停止。",
+        "OpenCodeWorkerd SDK 新增 fetch、password、cors、workspace、machine-link WebSocket 升级、Durable Object 休眠处理和 imageResizer 钩子。",
+        "修复 MCP OAuth 刷新作用域与连接池泄露、ACP 附件与工作树路径匹配、Copilot GPT/Google/Z.AI/腾讯/Muse/OpenAI Responses 提供商兼容问题，以及 opencode:// 深链接路径校验安全问题。"
+      ],
+      "importance_reason_zh": "Desktop 自动化管控、Code Mode 扩展与多项 MCP/ACP/提供商修复直接提升日常代理编排效率与安全稳定性。",
+      "title_en": "OpenCode 2.4.3 ships Desktop Automations view and expands Code Mode and SDK capabilities",
+      "summary_en": "OpenCode 2.4.3 brings the Automations view across Desktop to manage scheduled and event-driven tasks, adds 11 themes with WCAG 2.2 contrast calibration across 35 existing non-default themes, and bundles OpenMono as the default font. Core and SDK updates introduce experimental Code Mode agent()/llm() and native Windows machine workers, tool-to-tool invocation via context.tool.call, Workerd hibernation support, and broad MCP OAuth, ACP, and provider fixes.",
+      "key_points_en": [
+        "Desktop ships the Automations view across the sidebar, titlebar, and Home to inspect scheduled or event-driven automations across servers and pause, resume, or delete them.",
+        "Desktop adds 11 built-in themes including Modus, Alabaster, and VS Code, calibrates 35 existing non-default themes for WCAG 2.2 contrast, and adopts OpenMono with bundled Nerd Font icons as the default font.",
+        "Core adds experimental Code Mode agent()/llm() with optional JSON Schema output, native Windows machine worker support, and context.tool.call for tool-to-tool invocation; request bodies use gzip compression and idle Claude Agent subagents stop automatically.",
+        "OpenCodeWorkerd SDK exposes fetch, password, cors, workspace, machine-link WebSocket upgrades, Durable Object hibernation handlers, and an imageResizer hook.",
+        "Fixes MCP OAuth scope refresh and pooled connection leaks, ACP attachment and worktree matching, provider handling across Copilot GPT, Google, Z.AI, Tencent, Muse, and OpenAI Responses, plus security validation for opencode:// links."
+      ],
+      "importance_reason_en": "Desktop automation management, Code Mode extensions, and broad MCP/ACP/provider fixes directly improve agent orchestration reliability and security.",
+      "published_at": "2026-11-29T19:38:33Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-01T15:23:57+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "opencode-2-4-2-20261126"
+      ],
+      "sources": [
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "hermes-v0235-canary-20261129",
+      "entity_ids": [
+        "hermes"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Hermes Agent v0.23.5 canary 推进企微与微信插件化并新增 Linux AppImage 打包管线",
+      "summary_zh": "Hermes Agent 11 月 29 日两次 canary 预发布构建加入 Linux AppImage 发布规划与安装冒烟测试，将企业微信（wecom）与微信（weixin）从核心迁出为默认官方插件，并在插件目录新增 google-meet、teams-pipeline 以及多收件人版 OpenMail。同步修复循环定时器防重入、token 生命周期起点、路径隔离与多个左移核心插件的兼容问题。",
+      "key_points_zh": [
+        "新增 Linux AppImage 发布规划、准入门禁、R2 清理保护及诊断性安装聊天冒烟验证。",
+        "插件目录将 wecom 与 weixin 移出核心转为默认官方插件，同时新增 google-meet 与 teams-pipeline，并将 OpenMail 升级固定至 0.3.4。",
+        "修复左移核心插件的环境注册与宿主隔离、定时任务（Cron）状态判定、斜杠命令权限过滤以及循环队列比较并交换写入等问题。"
+      ],
+      "importance_reason_zh": "主流即时通讯接入转向插件架构并完善 Linux AppImage 分发机制，反映 v0.23.6 前的打包与解耦方向（属 canary 预发布）。",
+      "title_en": "Hermes Agent v0.23.5 canary moves WeCom/Weixin to plugins and adds Linux AppImage pipeline",
+      "summary_en": "Hermes Agent canary builds on November 29 introduce a Linux AppImage feed planner and install-and-chat smoke tests, extract wecom and weixin from core into default official plugins, and add google-meet, teams-pipeline, and multi-recipient OpenMail 0.3.4. Fixes address loop tick deduplication, token lifetime timing, and left-core plugin isolation.",
+      "key_points_en": [
+        "Adds a Linux AppImage feed planner, admission gate, R2 prune protection, and diagnostic install-and-chat bundle smoke tests.",
+        "Moves wecom and weixin out of core into default official plugins, adds google-meet and teams-pipeline to the catalog, and pins OpenMail 0.3.4.",
+        "Fixes left-core plugin home lookup and host isolation, cron preflight evidence handling, slash-command gating, and compare-and-set loop tick claims."
+      ],
+      "importance_reason_en": "Moving messaging integrations into plugins and formalizing Linux AppImage distribution marks the architectural direction ahead of v0.23.6 (canary preview).",
+      "published_at": "2026-11-29T17:34:01Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-01T15:23:57+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "hermes-v0235"
+      ],
+      "sources": [
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T161541Z-v0.23.5",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T161541Z-v0.23.5",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T064533Z-v0.23.5",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T064533Z-v0.23.5",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "demis-hall-monitor-ai-swarm-20261129",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "Demis Hassabis 认为“纠察型”AI 有助于监督 AI/SI 智能体群不越界",
+      "summary_zh": "Demis Hassabis 在 X 发帖回应 Elon Musk 提及的“KarenBench”与监督 AI 设想时表示，在 AI 或超级智能（AI/SI）智能体群（swarm）中加入“巡查员/纠察（hall monitor / prefect）”型 AI 很有价值，可用于跟踪并确保群内其他智能体安全运行而不越界。他在后续回复中进一步澄清该角色监督的是其他 AI/SI 智能体而非人类用户。",
+      "key_points_zh": [
+        "Demis Hassabis 认为“hall monitor”或“prefect”型 AI 可协助跟踪 AI/SI 智能体群并确保其保持在安全边界内。",
+        "他在补充回复中澄清，该机制面向监督智能体群中的其他 AI/SI 智能体，而非监控用户。",
+        "该表态为回应 Elon Musk 关于 AI/SI 监督测试的讨论，属于个人安全思路观点。"
+      ],
+      "importance_reason_zh": "Google DeepMind 负责人针对多智能体群安全监管提出的一手架构思路与观点。",
+      "title_en": "Demis Hassabis backs \"hall monitor\" AI to keep AI/SI swarms within bounds",
+      "summary_en": "Replying on X to Elon Musk’s discussion of \"KarenBench\" and oversight AI, Demis Hassabis said a \"hall monitor\" or \"prefect\"-style AI would be useful for tracking an AI/SI swarm and keeping it within safety bounds. He clarified in a follow-up reply that the monitor is intended to oversee other AI/SI agents in a swarm rather than users.",
+      "key_points_en": [
+        "Demis Hassabis said a \"hall monitor\" or \"prefect\"-type AI would help track an AI/SI swarm and keep it within bounds.",
+        "He clarified in a follow-up reply that it is meant to monitor other AI/SI agents in a swarm, not the user.",
+        "The remarks were made in response to Elon Musk and represent a personal safety perspective rather than a product announcement."
+      ],
+      "importance_reason_en": "First-party perspective from Google DeepMind’s leader on multi-agent swarm oversight and safety architecture.",
+      "published_at": "2026-11-29T06:17:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:40:49+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "sources": [
+        {
+          "source_id": "demis-hassabis-x",
+          "content_id": "https://x.com/demishassabis/status/2126802664591958209",
+          "url": "https://x.com/demishassabis/status/2126802664591958209",
+          "collected_at": "2026-12-01T15:40:49+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-harness-0-2-3-alpha3-20261128",
+      "entity_ids": [
+        "deepseek-harness"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "api",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "DeepSeek Harness v0.2.3-alpha.3 上线语音读写、Office 预览与 IM 插件并升级 React 19",
+      "summary_zh": "DeepSeek Harness 发布 v0.2.3-alpha.3 预发布版本，新增 DeepSeek 云端语音输入与实验性语音朗读、Office 桌面原生预览、IM 即时通讯及 Sidechat（/side）等插件，并在插件页引入连接器标签。同时将文件编辑切换为 apply_patch、Web 与桌面端升级至 React 19，工具扩展全面改为可组合 Native/PTC 注册表（需自定义插件迁移），并修复多项 MCP、权限与登录问题。",
+      "key_points_zh": [
+        "新增 DeepSeek 云端语音输入及实验性语音朗读、Office 原生预览（document_* 工具与 Poppler/LibreOffice 渲染）、IM 群/私聊触发插件及实验性 Sidechat（/side）分叉侧栏。",
+        "插件管理页新增连接器标签以管理官方连接器与自定义 MCP 服务器；支持对话中 @ 引用插件及按独立条目启停 MCP 服务器。",
+        "Web 与桌面端升级至 React 19，开放实验性 Web 插件 JS/样式隔离并将 ui-slots 等拆分作插件包；工具扩展改为可组合 Native/PTC 注册表，文件编辑切换为 apply_patch。",
+        "Computer Use 区分已安装与运行中应用并改进跨会话授权；文件系统新增 writeBytes，支持本地、沙箱与 SSH 写入。",
+        "修复远程 MCP 流式 HTTP 断流不可用、插件构建脚本拦截、DeepSeek 账号重登重置默认模型与 LiveShare 重连等数十项问题。"
+      ],
+      "importance_reason_zh": "带来语音、文档、IM 与连接器等多项实用插件，同时包含 React 19 与工具注册表等重要破坏性插件接口调整。",
+      "title_en": "DeepSeek Harness v0.2.3-alpha.3 adds voice, Office preview, and IM plugins and upgrades to React 19",
+      "summary_en": "DeepSeek Harness v0.2.3-alpha.3 introduces cloud voice input, experimental TTS read-aloud, native Office preview, IM messaging, and experimental Sidechat (/side) plugins, plus a Connectors tab for MCP servers. It switches file editing to apply_patch, upgrades Web and Desktop clients to React 19, replaces tool executors with composable Native/PTC registries, and fixes numerous MCP, permission, and sign-in issues.",
+      "key_points_en": [
+        "Adds DeepSeek cloud voice input, experimental speech synthesis read-aloud, native Office preview (document_* tools with Poppler/LibreOffice), IM agent triggers, and experimental Sidechat (/side).",
+        "Adds a Connectors tab on the Plugins page for official connectors and custom MCP servers, @-mention plugin references in chat, and per-plugin MCP server entries.",
+        "Upgrades Web and Desktop to React 19, adds opt-in JS/style isolation for web plugins, moves ui-slots/primitives/dockkit into plugin packages, and migrates tool extensibility to Native/PTC registries and apply_patch editing.",
+        "Improves Computer Use app state distinction and cross-session authorization, and adds writeBytes for local, sandbox, and SSH filesystems.",
+        "Fixes remote MCP streamable HTTP session recovery, blocked plugin build scripts, default model resets on DeepSeek re-login, and LiveShare reconnection."
+      ],
+      "importance_reason_en": "Adds major multimodal and messaging plugins while introducing breaking React 19 and Native/PTC tool-registry changes for plugin developers.",
+      "published_at": "2026-11-28T13:16:16Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-01T15:23:51+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "deepseek-harness-0-2-3-alpha1-20261122"
+      ],
+      "sources": [
+        {
+          "source_id": "deepseek-harness-releases",
+          "content_id": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+          "collected_at": "2026-12-01T15:23:51+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "hermes-v0235",
+      "entity_ids": [
+        "hermes"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Hermes Agent v0.23.5 稳定版汇总 338 项 PR：支持 OSC 7577 恢复与后台压缩",
+      "summary_zh": "Hermes Agent 发布 v0.23.5 维护稳定版（覆盖 CLI/安装包、Microsoft Store、Docker 与 Hermes Cloud），汇总自 v0.23.4 以来 338 个合并 PR。核心变化包括 CLI/TUI 支持 OSC 7577 程序恢复协议、空闲网关会话自动后台压缩、Solstice 提供商迁至无状态 Interactions API 以及多项插件 OAuth 与配置隔离修复。",
+      "key_points_zh": [
+        "CLI 与 TUI 支持 OSC 7577 程序恢复协议；read_file 支持负偏移尾部读取与列目录，search_files 优化全文命中提示。",
+        "各路由空闲网关聊天支持后台压缩；本地网关启动前增加受限的默认插件预检（覆盖 Desktop、Docker 与 CLI）。",
+        "Solstice 提供商迁移至无状态 Interactions API；插件支持固定 OAuth redirect URI，并新增 turn origin、cron 调度与网关静默辅助接口。",
+        "修复配置重命名、迁移或删除时的插件归属绑定问题，Desktop 安装包将随下一捆绑版本更新。"
+      ],
+      "importance_reason_zh": "打包 338 项 PR 的重要稳定版，改进会话恢复、上下文压缩与提供商 API 兼容性。",
+      "title_en": "Hermes Agent v0.23.5 stable rolls up 338 PRs with OSC 7577 resume and background compaction",
+      "summary_en": "Hermes Agent v0.23.5 ships a stable patch release for CLI, installers, Microsoft Store, Docker, and Hermes Cloud, rolling up 338 merged PRs since v0.23.4. Key changes include OSC 7577 program resume in CLI/TUI, background compaction for idle gateway chats, migrating the Solstice provider to the stateless Interactions API, and new plugin APIs and profile-binding fixes.",
+      "key_points_en": [
+        "CLI and TUI add support for the OSC 7577 program resume protocol; read_file supports negative offsets and directory listing, and search_files reports complete matches.",
+        "Idle gateway chats compact in the background across routes; Desktop, Docker, and CLI run a bounded default-plugins preflight before starting the local gateway.",
+        "Migrates the Solstice provider to the stateless Interactions API and adds plugin OAuth redirect URI pinning plus turn-origin, cron-scheduling, and gateway-silence APIs.",
+        "Fixes plugin profile binding across profile renames, moves, and removals; the standalone Desktop installer updates in the next bundled release."
+      ],
+      "importance_reason_en": "Major stable rollup improving terminal session recovery, background context compaction, and provider/plugin reliability.",
+      "published_at": "2026-11-28T03:20:13Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-01T15:23:57+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "hermes-v0234"
+      ],
+      "sources": [
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "pi-1-7-0-20261127",
+      "entity_ids": [
+        "pi"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Pi 1.7.0 支持 OSC 7577 终端会话恢复并移除安装遥测",
+      "summary_zh": "Pi 1.7.0 正式版新增基于 OSC 7577 协议的终端重启后原配置恢复（含新参数 `--agent-dir` 并重放工具/扩展限制标志），在 codemode 中加入 Radius 图像生成及 OpenRouter 比例尺寸参数，并支持 GitHub Copilot 在切换思考强度或工具时保持提示词缓存。同时移除安装与更新遥测，并更新 Cloudflare、ant-ling 与 Qwen Token Plan 的默认/替换模型。",
+      "key_points_zh": [
+        "通过 OSC 7577 协议与新增的 `--agent-dir` 参数，兼容终端重启后可按原配置、工具限制和系统提示词恢复 pi 会话。",
+        "codemode 新增 Radius 图像生成及内置模型目录，并在 `models.generateImages()` 第三参数支持 `{ aspectRatio, size }`。",
+        "支持 GitHub Copilot 在 Claude 5.x 与 GPT-6 上切换思考强度时保留提示词缓存，Claude 5.x 在工具变更时也保持缓存并支持预热。",
+        "破坏性变更：移除安装与更新遥测接口 `/api/report-install`、`enableInstallTelemetry` 设置及 `PI_TELEMETRY` 环境变量。",
+        "Cloudflare 默认模型切换为 `@cf/zai-org/glm-5.3`，ant-ling 默认切换为 `Ling-3.1-flash`，Qwen Token Plan Individual 以 `qwen4-max` 替代退役的 `qwen4-max-preview`。"
+      ],
+      "importance_reason_zh": "移除遥测属于破坏性变更，同时引入终端恢复、Copilot 缓存优化及多处上游退役模型替换。",
+      "title_en": "Pi 1.7.0 adds OSC 7577 terminal session resume and removes install telemetry",
+      "summary_en": "Pi 1.7.0 introduces terminal session resume over the OSC 7577 protocol with `--agent-dir` and preserved restriction flags, adds Radius image generation and OpenRouter sizing options in codemode, and preserves GitHub Copilot prompt caching across thinking-level and tool changes. It also removes install/update telemetry and updates default models across Cloudflare, ant-ling, and Qwen Token Plan.",
+      "key_points_en": [
+        "Supports resuming sessions after terminal restarts via OSC 7577 and `--agent-dir`, preserving original tool restrictions, extensions, and instructions.",
+        "Adds Radius image generation and built-in catalog entries to codemode, plus optional `{ aspectRatio, size }` parameters in `models.generateImages()`.",
+        "Preserves GitHub Copilot prompt caches on supported Claude 5.x and GPT-6 models when changing thinking levels, and supports cache warming on Copilot Claude models.",
+        "Breaking change: removes `/api/report-install` telemetry reporting, `enableInstallTelemetry` settings, and `PI_TELEMETRY`.",
+        "Updates defaults to `@cf/zai-org/glm-5.3` on Cloudflare, `Ling-3.1-flash` on ant-ling, and `qwen4-max` on Qwen Token Plan Individual."
+      ],
+      "importance_reason_en": "Removes telemetry in a breaking change while adding terminal resume, Copilot cache preservation, and model migration updates.",
+      "published_at": "2026-11-27T17:01:43Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-01T15:23:57+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "pi-v161"
+      ],
+      "sources": [
+        {
+          "source_id": "pi-releases",
+          "content_id": "https://github.com/earendil-works/pi/releases/tag/v1.7.0",
+          "url": "https://github.com/earendil-works/pi/releases/tag/v1.7.0",
+          "collected_at": "2026-12-01T15:23:57+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "mimo-code-0-1-18-20261127",
+      "entity_ids": [
+        "mimo"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "MiMo Code v0.1.18 支持 Skill 动态发现并拆分独立媒体读取工具",
+      "summary_zh": "小米 MiMo Code 发布 v0.1.18，Skill 现支持触发时动态扫描发现，新增或修改 skill 无需重启且新旧会话均能自动感知，`/` 命令列表不再等待 MCP 启动。版本还将媒体读取从通用 read 拆分为独立的 `read_image`、`read_audio`、`read_video` 工具并支持 MCP 标准表单 elicitation，同时修复多次 `--model` 参数报错、凭据丢失及无状态 OpenAI Responses 推理块拆分等问题。",
+      "key_points_zh": [
+        "Skill 支持动态发现与用户轮次增量下发，新增或编辑后无需重启即可在新旧会话生效，`/` 命令菜单不再被 MCP 连接阻塞。",
+        "将多媒体读取从通用 `read` 拆分为 `read_image`、`read_audio` 和 `read_video` 三个独立工具并在 TUI 中按类型标注。",
+        "新增 MCP 标准表单 elicitation 支持及调用关联记录；修复 MCP 统计计数、认证提示与代理/软链接下插件安装问题。",
+        "修复重复传入 `--model` 报错、`auth.json` 含非字符串元数据时丢失凭据，以及无状态 OpenAI Responses 请求中推理块被拆分等缺陷。"
+      ],
+      "importance_reason_zh": "改善 Skill 热更新体验与多模态工具清晰度，并修复影响凭据保留和推理兼容性的关键问题。",
+      "title_en": "MiMo Code v0.1.18 adds dynamic skill discovery and dedicated media-reading tools",
+      "summary_en": "MiMo Code v0.1.18 introduces dynamic skill discovery so additions and edits take effect in new and ongoing sessions without restarting, and stops `/` commands from waiting on MCP startup. It splits media reading into dedicated `read_image`, `read_audio`, and `read_video` tools, adds standard MCP form elicitation, and fixes `--model` crashes, `auth.json` credential loss, and split reasoning blocks on stateless OpenAI Responses requests.",
+      "key_points_en": [
+        "Skills are scanned dynamically and delivered as user-turn deltas without requiring restarts, and `/` commands no longer block on MCP server connections.",
+        "Media reading is split out of `read` into dedicated `read_image`, `read_audio`, and `read_video` tools labeled by kind in the TUI.",
+        "Adds standard MCP form elicitation with call association and fixes MCP direct-tool counting, auth hints, and proxy/symlink plugin installation.",
+        "Fixes crashes on repeated `--model` flags, dropped credentials when `auth.json` has non-string metadata, and split reasoning items on stateless OpenAI Responses requests."
+      ],
+      "importance_reason_en": "Improves live skill iteration and multimodal tool semantics while fixing credential preservation and OpenAI Responses compatibility bugs.",
+      "published_at": "2026-11-27T15:27:29Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-01T15:24:05+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "mimo-code-0-1-17-20261113"
+      ],
+      "sources": [
+        {
+          "source_id": "mimo-releases",
+          "content_id": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.18",
+          "url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.18",
+          "collected_at": "2026-12-01T15:24:05+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
     {
       "id": "zcode-weekend-glm53-flash-300m-20261127",
       "entity_ids": [
@@ -181,6 +1194,140 @@
           "content_id": "https://docs.siliconflow.cn/docs/release-notes/overview#账户安全api-key-仅在新建时展示一次不再回显明文",
           "url": "https://docs.siliconflow.cn/docs/release-notes/overview#账户安全api-key-仅在新建时展示一次不再回显明文",
           "collected_at": "2026-11-27T15:18:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-gpt-6-luna-enterprise-preview-20261127",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "preview",
+      "topics": [
+        "model_release",
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "Kiro Enterprise 开始预览推出 GPT 6 Luna",
+      "summary_zh": "Kiro 宣布向 Kiro Enterprise 组织旗下客户端预览推出 GPT 6 Luna。该模型具备 1M 上下文窗口，基础 credits 倍率为 0.2x，超过 272K tokens 的请求升至 0.4x，且推理仅在美国地理区域运行。",
+      "key_points_zh": [
+        "GPT 6 Luna 开始以 Preview 形式向 Kiro Enterprise 组织的客户端推出。",
+        "具备 1M 上下文窗口，基础 credits 倍率为 0.2x。",
+        "单次请求超过 272K tokens 时 credits 倍率升至 0.4x，且推理仅在美国地理区域运行。"
+      ],
+      "importance_reason_zh": "Kiro 企业级低倍率长上下文新模型预览，直接关系企业成本核算与数据地域合规。",
+      "title_en": "Kiro Enterprise begins Preview rollout of GPT 6 Luna",
+      "summary_en": "Kiro announced that GPT 6 Luna is beginning to roll out in Preview across clients for Kiro Enterprise organizations. It offers a 1M context window with a 0.2x credit multiplier that rises to 0.4x for requests exceeding 272K tokens, and inference runs only in the US geography.",
+      "key_points_en": [
+        "GPT 6 Luna is rolling out in Preview across clients for Kiro Enterprise organizations.",
+        "Features a 1M context window and a 0.2x base credit multiplier.",
+        "Requests over 272K tokens use a 0.4x credit multiplier, with inference restricted to the US geography."
+      ],
+      "importance_reason_en": "Introduces a low-cost 1M-context preview model for Kiro Enterprise with explicit credit tiers and US-only inference boundaries.",
+      "published_at": "2026-11-27",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:23:59+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "kiro-gpt-6-2-astra-enterprise-preview-20261125"
+      ],
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/models/gpt-6-luna-for-enterprise",
+          "url": "https://kiro.dev/changelog/models/gpt-6-luna-for-enterprise",
+          "collected_at": "2026-12-01T15:23:59+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-cli-3-7-1-20261127",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Kiro CLI 3.7.1 支持从共享 .agents/skills 目录加载 Skills",
+      "summary_zh": "Kiro CLI 3.7.1 在 3.7（Hooks 拦截提示词及通过 MCP 服务器使用 Skills）基础上补丁发布，支持从共享 `.agents/skills` 目录加载 skills，并修复主题、点击交互、MCP 登录与 skill 加载问题。",
+      "key_points_zh": [
+        "支持从共享 `.agents/skills` 目录加载 skills（对应 3.7 的 MCP Skills 与 Hooks 拦截提示词系列）。",
+        "修复主题显示、点击交互、MCP 登录与 skill 加载异常。"
+      ],
+      "importance_reason_zh": "对齐共享 `.agents/skills` 目录标准并修复 MCP 登录与 skill 加载问题，提升跨工具复用体验。",
+      "title_en": "Kiro CLI 3.7.1 loads skills from shared .agents/skills and fixes MCP sign-in",
+      "summary_en": "Kiro CLI 3.7.1 ships as a patch following 3.7 (blocking prompts from hooks and using skills from MCP servers), adding support for loading skills from the shared `.agents/skills` folder and fixing theme, click, MCP sign-in, and skill-loading issues.",
+      "key_points_en": [
+        "Loads skills from the shared `.agents/skills` directory in the 3.7 release series.",
+        "Fixes theme, click, MCP sign-in, and skill-loading issues."
+      ],
+      "importance_reason_en": "Aligns Kiro CLI with the shared `.agents/skills` convention while resolving MCP authentication and skill-loading bugs.",
+      "published_at": "2026-11-27",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:23:59+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "kiro-cli-3-6-20261124"
+      ],
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/cli/3-7#patch-3-7-1",
+          "url": "https://kiro.dev/changelog/cli/3-7#patch-3-7-1",
+          "collected_at": "2026-12-01T15:23:59+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "devin-2026-11-27",
+      "entity_ids": [
+        "devin"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "Devin 改进 Bots 记忆与群组互信，并重塑企业模型与机器配置界面",
+      "summary_zh": "Devin 11 月 27 日更新优化了 Bots 夜间记忆提炼规则（改用 Bot 专用记忆规则而非个人记忆规则）并支持通过群组共享开启 Bot-to-Bot 消息互通；Bots 侧栏增加紧凑视图、Apps 页重排为分组网格。管理与会话侧将模型可用性与安全配置改为可搜索列表，机器标签拆分为独立平台选项，并在个人 MCP 表单高亮引用密钥及支持 PR 按发起人评审语言生成。",
+      "key_points_zh": [
+        "Bots 夜间记忆提炼改用专用 Bot 记忆规则；向群组共享可开启群内 Bot-to-Bot 消息互通，Bots 侧栏新增紧凑视图与置顶/我的 Bot 分区。",
+        "企业模型可用性与安全配置页重设为可搜索列表，组织管理员可通过 Cmd+K 重新运行新手引导。",
+        "标准机器配置在设置页显示为 Auto，每个 `macos-*` / `linux-*` / `windows-*` 标签在会话菜单中作为独立平台提供。",
+        "Devin 发起的 PR 改用会话发起者配置的 Review 语言；个人 MCP 表单支持高亮包含连字符的已保存密钥引用。"
+      ],
+      "importance_reason_zh": "改善多 Bot 协作记忆隔离、大型组织模型策略检索及跨平台机器配置体验。",
+      "title_en": "Devin refines Bot memory and Bot-to-Bot messaging alongside searchable enterprise settings",
+      "summary_en": "Devin’s November 27 update switches Bots’ nightly memory refinement to Bot-specific rules, lets group shares enable Bot-to-Bot messaging, and adds a Compact Bots sidebar and ordered Apps grid. Enterprise model-availability and security profile pages become searchable lists, machine config labels appear as distinct platforms on session menus, Devin-opened PRs honor the starter’s Review language, and the personal MCP form highlights hyphenated secret references.",
+      "key_points_en": [
+        "Bots’ nightly memory refinement uses Bot-specific rules instead of personal-memory rules; group sharing can enable Bot-to-Bot messaging, and the Bots sidebar adds a Compact view.",
+        "Model availability and security profile pages become searchable settings lists, and org admins get a Cmd+K command to rerun onboarding.",
+        "Standard machines show as Auto on settings pages, and each `macos-*`, `linux-*`, or `windows-*` machine config label is offered as its own platform in session menus.",
+        "Devin-opened PRs use the session starter’s configured Review language, and personal MCP forms highlight saved secret references including hyphenated names."
+      ],
+      "importance_reason_en": "Improves multi-bot memory isolation, enterprise policy navigation, and cross-platform session machine selection.",
+      "published_at": "2026-11-27",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-01T15:29:03+00:00",
+      "updated_at": "2026-12-01T23:43:27+08:00",
+      "related_event_ids": [
+        "devin-2026-11-26"
+      ],
+      "sources": [
+        {
+          "source_id": "devin-changelog",
+          "content_id": "https://docs.devin.ai/release-notes/overview#november-27-2026",
+          "url": "https://docs.devin.ai/release-notes/overview#november-27-2026",
+          "collected_at": "2026-12-01T15:29:03+00:00",
           "material_scope": "full_text"
         }
       ]

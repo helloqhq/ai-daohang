@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "c6d78874b39f0bfb",
-  "generated_at": "2026-12-01T15:51:05+00:00",
+  "snapshot_id": "1a9a208767400175",
+  "generated_at": "2026-12-02T16:16:52+00:00",
   "months": [
     {
       "month": "2026-12",
       "path": "events/2026-12.json",
-      "count": 18,
+      "count": 40,
       "min_date": "2026-12-01",
-      "max_date": "2026-12-01T22:19:00+08:00"
+      "max_date": "2026-12-02T22:39:00+08:00"
     },
     {
       "month": "2026-11",
@@ -33,7 +33,28 @@
     }
   ],
   "event_locations": {
+    "openai-dots-global-rollout-20261202": "2026-12",
+    "worldrouter-moneyprinterturbo-provider-20261202": "2026-12",
+    "b-ai-november-ecosystem-report-20261202": "2026-12",
+    "discovery-loop-1-2b-seed-round-20261202": "2026-12",
+    "worldrouter-multi-route-groups-20261202": "2026-12",
+    "copilot-cli-1-0-119-20261202": "2026-12",
+    "tibo-global-reset-done-next-eod-20261202": "2026-12",
+    "mistral-content-authenticity-keyrings-textorca-20261202": "2026-12",
+    "gemini-cli-v0-72-0-20261202": "2026-12",
+    "hermes-v0-23-6-20261202": "2026-12",
+    "gemini-cli-v0-73-0-preview-2-20261202": "2026-12",
+    "codex-0-173-0-20261202": "2026-12",
+    "nvidia-nemotron-decision-dec15-bionemo-rfd4-20261202": "2026-12",
+    "nvidia-openshell-claude-managed-agents-20261202": "2026-12",
     "elon-musk-spacex-nvidia-kyber-galaxy-20261201": "2026-12",
+    "claude-code-2-1-334-20261202": "2026-12",
+    "nvidia-gtc-dc-vera-rtx-pro-groq-lpx-cerebras-20261202": "2026-12",
+    "copilot-targeted-org-model-rules-closing-20261202": "2026-12",
+    "nvidia-aws-vera-rubin-ec2-ga-amazon-ergo-20261202": "2026-12",
+    "google-cellgemma-open-model-20261202": "2026-12",
+    "google-antigravity-scientific-literature-20261202": "2026-12",
+    "openai-gpt-6-2-cyber-aws-20261202": "2026-12",
     "b-ai-ios-faq-api-credits-20261201": "2026-12",
     "worldrouter-dify-marketplace-20261201": "2026-12",
     "worldrouter-black-friday-last-day-20261201": "2026-12",
@@ -51,6 +72,7 @@
     "qoder-0-6-1-20261201": "2026-12",
     "zcode-4-1-2-20261201": "2026-12",
     "siliconflow-xing4-1-preview-free-20261201": "2026-12",
+    "kiro-amazon-ergo-preview-20261201": "2026-12",
     "claude-code-2-1-333-20261130": "2026-11",
     "copilot-claude-opus-4-8-fast-deprecated-20261130": "2026-11",
     "copilot-jetbrains-automation-20261130": "2026-11",
@@ -753,5 +775,5 @@
     "claude-code-v21286": "2026-09",
     "google-synthid-bio": "2026-09"
   },
-  "total_events": 719
+  "total_events": 741
 }

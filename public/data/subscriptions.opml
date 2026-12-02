@@ -37,5 +37,6 @@
     <outline text="Google Antigravity 官方博客" title="Google Antigravity 官方博客" type="rss" xmlUrl="https://antigravity.google/blog/rss.xml" htmlUrl="https://antigravity.google/blog" category="web" />
     <outline text="Mistral AI 官方新闻" title="Mistral AI 官方新闻" type="rss" xmlUrl="https://mistral.ai/news/rss" htmlUrl="https://mistral.ai/news/" category="web" />
     <outline text="NVIDIA AI 官方博客" title="NVIDIA AI 官方博客" type="rss" xmlUrl="https://blogs.nvidia.com/blog/category/generative-ai/feed/" htmlUrl="https://blogs.nvidia.com/blog/category/generative-ai/" category="web" />
+    <outline text="Discovery Loop 官方博客" title="Discovery Loop 官方博客" type="rss" xmlUrl="https://www.discoveryloop.com/blog/feed.xml" htmlUrl="https://www.discoveryloop.com/blog/" category="web" />
   </body>
 </opml>

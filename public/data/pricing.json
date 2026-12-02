@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "plans": [
     {
       "id": "gpt-6-astra",
@@ -3171,8 +3171,8 @@
       "note_zh": "月额度不结转；个人社交登录 / AWS Builder ID 可购买追加 credits，$0.04/个，未用完可结转并在购买后 12 个月过期。企业超额用量须管理员启用，按 $0.04/个月底结算。展示商业区域税前价。",
       "note_en": "Monthly included credits do not roll over. Individual social-login / AWS Builder ID users can buy add-on credits at $0.04 each; unused add-ons roll over and expire 12 months after purchase. Enterprise overages require administrator enablement and are billed at $0.04 per credit at month-end. Commercial-region prices are before tax.",
       "source_url": "https://kiro.dev/pricing/",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "checked_at": "2026-12-02",
+      "updated_at": "2026-12-02",
       "product_id": "kiro",
       "product_name": "Kiro",
       "tier_name": "Pro",
@@ -3199,16 +3199,18 @@
         "MiniMax M2.1",
         "Qwen3 Coder Next",
         "Grok 4.7",
-        "Kimi K3"
+        "Kimi K3",
+        "Amazon Ergo"
       ],
-      "models_note_zh": "按模型表收录；不同模型扣费倍率不同，可用性受地域限制，Fable 5.1 仅企业可用，不在个人档位中。 GPT-5.6 请求超过 272K tokens 后扣费倍率翻倍：Sol 8.8×、Terra 4.4×、Luna 1.2×；个人订阅使用 US 推理端点。 官方 10 月 14 日生命周期公告明确 Sonnet 4 已退役；模型总表仍保留旧行，本目录按退役公告移除，Sonnet 4.5 与其不同。 Kimi K3 为实验支持，1M 上下文、文本与图像输入、2.4× credits，仅 Pro / Pro+ / Pro Max / Power 的 US geography；10 月 15 日的模型公告称使用 US geography 内跨区域推理；本轮模型总表已可读取：US East (N. Virginia) 配置列为 US，Europe (Frankfurt) 列为不可用；地域条件按公告与模型表分别保留。IDE / CLI 需重启、Crew 需 kirocrew restart、Web 需刷新。 10 月 21 日 Sonnet 5.5、GPT-5.6 Terra / Luna 已转正式可用；Fable 5.1 同步在 us-east-1 的企业方案正式可用。GPT-5.6 Sol 仍属实验模型。US 推理端点不代表请求留在美国：GPT-5.6 表列 Global，可跨全球受支持商业区域处理；存储地域与推理路由分别约束。 Claude Haiku 5.5 支持 1M 上下文，100K 以内为 0.06× credits，超过 100K 为 0.3×。 Grok 4.7 为实验模型，500K 上下文，200K 以内 2.7×、超过 200K 5.4× credits，仅 US geography。Claude Fable 5.1 为企业正式可用、Fable 5.2 为企业预览，均需模型治理，不适用于个人档。",
-      "models_note_en": "Model table access; multipliers and regional restrictions apply. Enterprise-only Fable 5.1 is excluded from these individual tiers. GPT-5.6 requests over 272K tokens double the credit multiplier: Sol 8.8×, Terra 4.4× and Luna 1.2×; individual subscribers use the US inference endpoint. The October 14 lifecycle notice retires Sonnet 4. The overview table still has its old row; this catalog follows the retirement notice and removes it. Sonnet 4.5 is distinct. Kimi K3 has experimental support with 1M context, text/image input and a 2.4× credit multiplier, limited to Pro / Pro+ / Pro Max / Power in the US geography. The October 15 model announcement describes cross-region inference within the US geography. The model overview is readable in this check: its US East (N. Virginia) profile lists US, while Europe (Frankfurt) is unavailable. Regional conditions from the announcement and table are retained separately. Restart IDE / CLI, run kirocrew restart for Crew, or refresh Web. Sonnet 5.5 and GPT-5.6 Terra / Luna became generally available on October 21; Fable 5.1 became GA for Enterprise in us-east-1. GPT-5.6 Sol remains experimental. A US inference endpoint does not restrict processing to the US: GPT-5.6 is listed as Global and may process across supported commercial regions worldwide. Storage location and inference routing are separate. Claude Haiku 5.5 supports 1M context at 0.06× credits through 100K and 0.3× above 100K. Grok 4.7 is experimental with 500K context, 2.7× credits through 200K and 5.4× above 200K, limited to the US geography. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance and are unavailable on individual plans.",
+      "models_note_zh": "按模型表收录；不同模型扣费倍率不同，可用性受地域限制，Fable 5.1 仅企业可用，不在个人档位中。 GPT-5.6 请求超过 272K tokens 后扣费倍率翻倍：Sol 8.8×、Terra 4.4×、Luna 1.2×；个人订阅使用 US 推理端点。 官方 10 月 14 日生命周期公告明确 Sonnet 4 已退役；模型总表仍保留旧行，本目录按退役公告移除，Sonnet 4.5 与其不同。 Kimi K3 为实验支持，1M 上下文、文本与图像输入、2.4× credits，仅 Pro / Pro+ / Pro Max / Power 的 US geography；10 月 15 日的模型公告称使用 US geography 内跨区域推理；本轮模型总表已可读取：US East (N. Virginia) 配置列为 US，Europe (Frankfurt) 列为不可用；地域条件按公告与模型表分别保留。IDE / CLI 需重启、Crew 需 kirocrew restart、Web 需刷新。 10 月 21 日 Sonnet 5.5、GPT-5.6 Terra / Luna 已转正式可用；Fable 5.1 同步在 us-east-1 的企业方案正式可用。GPT-5.6 Sol 仍属实验模型。US 推理端点不代表请求留在美国：GPT-5.6 表列 Global，可跨全球受支持商业区域处理；存储地域与推理路由分别约束。 Claude Haiku 5.5 支持 1M 上下文，100K 以内为 0.06× credits，超过 100K 为 0.3×。 Grok 4.7 为实验模型，500K 上下文，200K 以内 2.7×、超过 200K 5.4× credits，仅 US geography。Claude Fable 5.1 为企业正式可用、Fable 5.2 为企业预览，均需模型治理，不适用于个人档。 2026-12-02 复核：新增 Amazon Ergo（Preview），支持 1M 上下文与 1.2× credits 倍率，仅 US geography，且对 GPT 6 Luna（0.2× / 超 272K 0.4×）与 GPT 6.2 Astra（7.2× / 超 272K 14.4×）维持 Kiro Enterprise 预览。",
+      "models_note_en": "Model table access; multipliers and regional restrictions apply. Enterprise-only Fable 5.1 is excluded from these individual tiers. GPT-5.6 requests over 272K tokens double the credit multiplier: Sol 8.8×, Terra 4.4× and Luna 1.2×; individual subscribers use the US inference endpoint. The October 14 lifecycle notice retires Sonnet 4. The overview table still has its old row; this catalog follows the retirement notice and removes it. Sonnet 4.5 is distinct. Kimi K3 has experimental support with 1M context, text/image input and a 2.4× credit multiplier, limited to Pro / Pro+ / Pro Max / Power in the US geography. The October 15 model announcement describes cross-region inference within the US geography. The model overview is readable in this check: its US East (N. Virginia) profile lists US, while Europe (Frankfurt) is unavailable. Regional conditions from the announcement and table are retained separately. Restart IDE / CLI, run kirocrew restart for Crew, or refresh Web. Sonnet 5.5 and GPT-5.6 Terra / Luna became generally available on October 21; Fable 5.1 became GA for Enterprise in us-east-1. GPT-5.6 Sol remains experimental. A US inference endpoint does not restrict processing to the US: GPT-5.6 is listed as Global and may process across supported commercial regions worldwide. Storage location and inference routing are separate. Claude Haiku 5.5 supports 1M context at 0.06× credits through 100K and 0.3× above 100K. Grok 4.7 is experimental with 500K context, 2.7× credits through 200K and 5.4× above 200K, limited to the US geography. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance and are unavailable on individual plans. Re-checked on 2026-12-02: added Amazon Ergo (Preview) with 1M context and a 1.2× credit multiplier in the US geography, while GPT 6 Luna (0.2× / 0.4× >272K) and GPT 6.2 Astra (7.2× / 14.4× >272K) remain Kiro Enterprise previews.",
       "models_source_urls": [
         "https://kiro.dev/docs/models/",
         "https://kiro.dev/changelog/models/claude-sonnet-4-end-of-life",
-        "https://kiro.dev/changelog/models/kimi-k3-now-available-in-kiro"
+        "https://kiro.dev/changelog/models/kimi-k3-now-available-in-kiro",
+        "https://kiro.dev/changelog/models/amazon-ergo-preview"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-02",
       "offers": [
         {
           "id": "first-upgrade-trial",
@@ -3238,10 +3240,11 @@
             "MiniMax M2.1",
             "Qwen3 Coder Next",
             "Grok 4.7",
-            "Kimi K3"
+            "Kimi K3",
+            "Amazon Ergo"
           ],
           "source_url": "https://kiro.dev/pricing/",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-12-02",
           "quota_zh": "首次升级当月剩余天数免费（费用与 credits 按秒折算），另赠 500 试用 credits，须在 12 个月内使用；试用 credits 在套餐 credits 用完后消耗。",
           "quota_en": "The rest of the first upgrade month is free (fees and credits prorated to the second), plus 500 trial credits usable within 12 months; trial credits are consumed after plan credits run out.",
           "conditions_zh": "仅适用于从 Kiro Free 首次升级到付费方案：首张账单于次月 1 日出具。直接选择 Pro+ / Pro Max / Power 时免费 Pro 月仍计入，只付所选方案按秒折算价与 Pro 折算价的差额。再次升级按常规折算，无免费月；退回免费档后未用完的试用 credits 保留，但只能用于免费档模型。官方说明 11 月 1 日前升级的用户保留 $20 折扣与未用完 credits。",
@@ -3269,8 +3272,8 @@
       "note_zh": "月额度不结转；个人社交登录 / AWS Builder ID 可购买追加 credits，$0.04/个，未用完可结转并在购买后 12 个月过期。企业超额用量须管理员启用，按 $0.04/个月底结算。展示商业区域税前价。",
       "note_en": "Monthly included credits do not roll over. Individual social-login / AWS Builder ID users can buy add-on credits at $0.04 each; unused add-ons roll over and expire 12 months after purchase. Enterprise overages require administrator enablement and are billed at $0.04 per credit at month-end. Commercial-region prices are before tax.",
       "source_url": "https://kiro.dev/pricing/",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "checked_at": "2026-12-02",
+      "updated_at": "2026-12-02",
       "product_id": "kiro",
       "product_name": "Kiro",
       "tier_name": "Pro+",
@@ -3297,16 +3300,18 @@
         "MiniMax M2.1",
         "Qwen3 Coder Next",
         "Grok 4.7",
-        "Kimi K3"
+        "Kimi K3",
+        "Amazon Ergo"
       ],
-      "models_note_zh": "按模型表收录；不同模型扣费倍率不同，可用性受地域限制，Fable 5.1 仅企业可用，不在个人档位中。 GPT-5.6 请求超过 272K tokens 后扣费倍率翻倍：Sol 8.8×、Terra 4.4×、Luna 1.2×；个人订阅使用 US 推理端点。 官方 10 月 14 日生命周期公告明确 Sonnet 4 已退役；模型总表仍保留旧行，本目录按退役公告移除，Sonnet 4.5 与其不同。 Kimi K3 为实验支持，1M 上下文、文本与图像输入、2.4× credits，仅 Pro / Pro+ / Pro Max / Power 的 US geography；10 月 15 日的模型公告称使用 US geography 内跨区域推理；本轮模型总表已可读取：US East (N. Virginia) 配置列为 US，Europe (Frankfurt) 列为不可用；地域条件按公告与模型表分别保留。IDE / CLI 需重启、Crew 需 kirocrew restart、Web 需刷新。 10 月 21 日 Sonnet 5.5、GPT-5.6 Terra / Luna 已转正式可用；Fable 5.1 同步在 us-east-1 的企业方案正式可用。GPT-5.6 Sol 仍属实验模型。US 推理端点不代表请求留在美国：GPT-5.6 表列 Global，可跨全球受支持商业区域处理；存储地域与推理路由分别约束。 Claude Haiku 5.5 支持 1M 上下文，100K 以内为 0.06× credits，超过 100K 为 0.3×。 Grok 4.7 为实验模型，500K 上下文，200K 以内 2.7×、超过 200K 5.4× credits，仅 US geography。Claude Fable 5.1 为企业正式可用、Fable 5.2 为企业预览，均需模型治理，不适用于个人档。",
-      "models_note_en": "Model table access; multipliers and regional restrictions apply. Enterprise-only Fable 5.1 is excluded from these individual tiers. GPT-5.6 requests over 272K tokens double the credit multiplier: Sol 8.8×, Terra 4.4× and Luna 1.2×; individual subscribers use the US inference endpoint. The October 14 lifecycle notice retires Sonnet 4. The overview table still has its old row; this catalog follows the retirement notice and removes it. Sonnet 4.5 is distinct. Kimi K3 has experimental support with 1M context, text/image input and a 2.4× credit multiplier, limited to Pro / Pro+ / Pro Max / Power in the US geography. The October 15 model announcement describes cross-region inference within the US geography. The model overview is readable in this check: its US East (N. Virginia) profile lists US, while Europe (Frankfurt) is unavailable. Regional conditions from the announcement and table are retained separately. Restart IDE / CLI, run kirocrew restart for Crew, or refresh Web. Sonnet 5.5 and GPT-5.6 Terra / Luna became generally available on October 21; Fable 5.1 became GA for Enterprise in us-east-1. GPT-5.6 Sol remains experimental. A US inference endpoint does not restrict processing to the US: GPT-5.6 is listed as Global and may process across supported commercial regions worldwide. Storage location and inference routing are separate. Claude Haiku 5.5 supports 1M context at 0.06× credits through 100K and 0.3× above 100K. Grok 4.7 is experimental with 500K context, 2.7× credits through 200K and 5.4× above 200K, limited to the US geography. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance and are unavailable on individual plans.",
+      "models_note_zh": "按模型表收录；不同模型扣费倍率不同，可用性受地域限制，Fable 5.1 仅企业可用，不在个人档位中。 GPT-5.6 请求超过 272K tokens 后扣费倍率翻倍：Sol 8.8×、Terra 4.4×、Luna 1.2×；个人订阅使用 US 推理端点。 官方 10 月 14 日生命周期公告明确 Sonnet 4 已退役；模型总表仍保留旧行，本目录按退役公告移除，Sonnet 4.5 与其不同。 Kimi K3 为实验支持，1M 上下文、文本与图像输入、2.4× credits，仅 Pro / Pro+ / Pro Max / Power 的 US geography；10 月 15 日的模型公告称使用 US geography 内跨区域推理；本轮模型总表已可读取：US East (N. Virginia) 配置列为 US，Europe (Frankfurt) 列为不可用；地域条件按公告与模型表分别保留。IDE / CLI 需重启、Crew 需 kirocrew restart、Web 需刷新。 10 月 21 日 Sonnet 5.5、GPT-5.6 Terra / Luna 已转正式可用；Fable 5.1 同步在 us-east-1 的企业方案正式可用。GPT-5.6 Sol 仍属实验模型。US 推理端点不代表请求留在美国：GPT-5.6 表列 Global，可跨全球受支持商业区域处理；存储地域与推理路由分别约束。 Claude Haiku 5.5 支持 1M 上下文，100K 以内为 0.06× credits，超过 100K 为 0.3×。 Grok 4.7 为实验模型，500K 上下文，200K 以内 2.7×、超过 200K 5.4× credits，仅 US geography。Claude Fable 5.1 为企业正式可用、Fable 5.2 为企业预览，均需模型治理，不适用于个人档。 2026-12-02 复核：新增 Amazon Ergo（Preview），支持 1M 上下文与 1.2× credits 倍率，仅 US geography，且对 GPT 6 Luna（0.2× / 超 272K 0.4×）与 GPT 6.2 Astra（7.2× / 超 272K 14.4×）维持 Kiro Enterprise 预览。",
+      "models_note_en": "Model table access; multipliers and regional restrictions apply. Enterprise-only Fable 5.1 is excluded from these individual tiers. GPT-5.6 requests over 272K tokens double the credit multiplier: Sol 8.8×, Terra 4.4× and Luna 1.2×; individual subscribers use the US inference endpoint. The October 14 lifecycle notice retires Sonnet 4. The overview table still has its old row; this catalog follows the retirement notice and removes it. Sonnet 4.5 is distinct. Kimi K3 has experimental support with 1M context, text/image input and a 2.4× credit multiplier, limited to Pro / Pro+ / Pro Max / Power in the US geography. The October 15 model announcement describes cross-region inference within the US geography. The model overview is readable in this check: its US East (N. Virginia) profile lists US, while Europe (Frankfurt) is unavailable. Regional conditions from the announcement and table are retained separately. Restart IDE / CLI, run kirocrew restart for Crew, or refresh Web. Sonnet 5.5 and GPT-5.6 Terra / Luna became generally available on October 21; Fable 5.1 became GA for Enterprise in us-east-1. GPT-5.6 Sol remains experimental. A US inference endpoint does not restrict processing to the US: GPT-5.6 is listed as Global and may process across supported commercial regions worldwide. Storage location and inference routing are separate. Claude Haiku 5.5 supports 1M context at 0.06× credits through 100K and 0.3× above 100K. Grok 4.7 is experimental with 500K context, 2.7× credits through 200K and 5.4× above 200K, limited to the US geography. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance and are unavailable on individual plans. Re-checked on 2026-12-02: added Amazon Ergo (Preview) with 1M context and a 1.2× credit multiplier in the US geography, while GPT 6 Luna (0.2× / 0.4× >272K) and GPT 6.2 Astra (7.2× / 14.4× >272K) remain Kiro Enterprise previews.",
       "models_source_urls": [
         "https://kiro.dev/docs/models/",
         "https://kiro.dev/changelog/models/claude-sonnet-4-end-of-life",
-        "https://kiro.dev/changelog/models/kimi-k3-now-available-in-kiro"
+        "https://kiro.dev/changelog/models/kimi-k3-now-available-in-kiro",
+        "https://kiro.dev/changelog/models/amazon-ergo-preview"
       ],
-      "models_checked_at": "2026-11-24"
+      "models_checked_at": "2026-12-02"
     },
     {
       "id": "kiro-pro-max",
@@ -3324,8 +3329,8 @@
       "note_zh": "月额度不结转；个人社交登录 / AWS Builder ID 可购买追加 credits，$0.04/个，未用完可结转并在购买后 12 个月过期。企业超额用量须管理员启用，按 $0.04/个月底结算。展示商业区域税前价。",
       "note_en": "Monthly included credits do not roll over. Individual social-login / AWS Builder ID users can buy add-on credits at $0.04 each; unused add-ons roll over and expire 12 months after purchase. Enterprise overages require administrator enablement and are billed at $0.04 per credit at month-end. Commercial-region prices are before tax.",
       "source_url": "https://kiro.dev/pricing/",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "checked_at": "2026-12-02",
+      "updated_at": "2026-12-02",
       "product_id": "kiro",
       "product_name": "Kiro",
       "tier_name": "Pro Max",
@@ -3352,16 +3357,18 @@
         "MiniMax M2.1",
         "Qwen3 Coder Next",
         "Grok 4.7",
-        "Kimi K3"
+        "Kimi K3",
+        "Amazon Ergo"
       ],
-      "models_note_zh": "按模型表收录；不同模型扣费倍率不同，可用性受地域限制，Fable 5.1 仅企业可用，不在个人档位中。 GPT-5.6 请求超过 272K tokens 后扣费倍率翻倍：Sol 8.8×、Terra 4.4×、Luna 1.2×；个人订阅使用 US 推理端点。 官方 10 月 14 日生命周期公告明确 Sonnet 4 已退役；模型总表仍保留旧行，本目录按退役公告移除，Sonnet 4.5 与其不同。 Kimi K3 为实验支持，1M 上下文、文本与图像输入、2.4× credits，仅 Pro / Pro+ / Pro Max / Power 的 US geography；10 月 15 日的模型公告称使用 US geography 内跨区域推理；本轮模型总表已可读取：US East (N. Virginia) 配置列为 US，Europe (Frankfurt) 列为不可用；地域条件按公告与模型表分别保留。IDE / CLI 需重启、Crew 需 kirocrew restart、Web 需刷新。 10 月 21 日 Sonnet 5.5、GPT-5.6 Terra / Luna 已转正式可用；Fable 5.1 同步在 us-east-1 的企业方案正式可用。GPT-5.6 Sol 仍属实验模型。US 推理端点不代表请求留在美国：GPT-5.6 表列 Global，可跨全球受支持商业区域处理；存储地域与推理路由分别约束。 Claude Haiku 5.5 支持 1M 上下文，100K 以内为 0.06× credits，超过 100K 为 0.3×。 Grok 4.7 为实验模型，500K 上下文，200K 以内 2.7×、超过 200K 5.4× credits，仅 US geography。Claude Fable 5.1 为企业正式可用、Fable 5.2 为企业预览，均需模型治理，不适用于个人档。",
-      "models_note_en": "Model table access; multipliers and regional restrictions apply. Enterprise-only Fable 5.1 is excluded from these individual tiers. GPT-5.6 requests over 272K tokens double the credit multiplier: Sol 8.8×, Terra 4.4× and Luna 1.2×; individual subscribers use the US inference endpoint. The October 14 lifecycle notice retires Sonnet 4. The overview table still has its old row; this catalog follows the retirement notice and removes it. Sonnet 4.5 is distinct. Kimi K3 has experimental support with 1M context, text/image input and a 2.4× credit multiplier, limited to Pro / Pro+ / Pro Max / Power in the US geography. The October 15 model announcement describes cross-region inference within the US geography. The model overview is readable in this check: its US East (N. Virginia) profile lists US, while Europe (Frankfurt) is unavailable. Regional conditions from the announcement and table are retained separately. Restart IDE / CLI, run kirocrew restart for Crew, or refresh Web. Sonnet 5.5 and GPT-5.6 Terra / Luna became generally available on October 21; Fable 5.1 became GA for Enterprise in us-east-1. GPT-5.6 Sol remains experimental. A US inference endpoint does not restrict processing to the US: GPT-5.6 is listed as Global and may process across supported commercial regions worldwide. Storage location and inference routing are separate. Claude Haiku 5.5 supports 1M context at 0.06× credits through 100K and 0.3× above 100K. Grok 4.7 is experimental with 500K context, 2.7× credits through 200K and 5.4× above 200K, limited to the US geography. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance and are unavailable on individual plans.",
+      "models_note_zh": "按模型表收录；不同模型扣费倍率不同，可用性受地域限制，Fable 5.1 仅企业可用，不在个人档位中。 GPT-5.6 请求超过 272K tokens 后扣费倍率翻倍：Sol 8.8×、Terra 4.4×、Luna 1.2×；个人订阅使用 US 推理端点。 官方 10 月 14 日生命周期公告明确 Sonnet 4 已退役；模型总表仍保留旧行，本目录按退役公告移除，Sonnet 4.5 与其不同。 Kimi K3 为实验支持，1M 上下文、文本与图像输入、2.4× credits，仅 Pro / Pro+ / Pro Max / Power 的 US geography；10 月 15 日的模型公告称使用 US geography 内跨区域推理；本轮模型总表已可读取：US East (N. Virginia) 配置列为 US，Europe (Frankfurt) 列为不可用；地域条件按公告与模型表分别保留。IDE / CLI 需重启、Crew 需 kirocrew restart、Web 需刷新。 10 月 21 日 Sonnet 5.5、GPT-5.6 Terra / Luna 已转正式可用；Fable 5.1 同步在 us-east-1 的企业方案正式可用。GPT-5.6 Sol 仍属实验模型。US 推理端点不代表请求留在美国：GPT-5.6 表列 Global，可跨全球受支持商业区域处理；存储地域与推理路由分别约束。 Claude Haiku 5.5 支持 1M 上下文，100K 以内为 0.06× credits，超过 100K 为 0.3×。 Grok 4.7 为实验模型，500K 上下文，200K 以内 2.7×、超过 200K 5.4× credits，仅 US geography。Claude Fable 5.1 为企业正式可用、Fable 5.2 为企业预览，均需模型治理，不适用于个人档。 2026-12-02 复核：新增 Amazon Ergo（Preview），支持 1M 上下文与 1.2× credits 倍率，仅 US geography，且对 GPT 6 Luna（0.2× / 超 272K 0.4×）与 GPT 6.2 Astra（7.2× / 超 272K 14.4×）维持 Kiro Enterprise 预览。",
+      "models_note_en": "Model table access; multipliers and regional restrictions apply. Enterprise-only Fable 5.1 is excluded from these individual tiers. GPT-5.6 requests over 272K tokens double the credit multiplier: Sol 8.8×, Terra 4.4× and Luna 1.2×; individual subscribers use the US inference endpoint. The October 14 lifecycle notice retires Sonnet 4. The overview table still has its old row; this catalog follows the retirement notice and removes it. Sonnet 4.5 is distinct. Kimi K3 has experimental support with 1M context, text/image input and a 2.4× credit multiplier, limited to Pro / Pro+ / Pro Max / Power in the US geography. The October 15 model announcement describes cross-region inference within the US geography. The model overview is readable in this check: its US East (N. Virginia) profile lists US, while Europe (Frankfurt) is unavailable. Regional conditions from the announcement and table are retained separately. Restart IDE / CLI, run kirocrew restart for Crew, or refresh Web. Sonnet 5.5 and GPT-5.6 Terra / Luna became generally available on October 21; Fable 5.1 became GA for Enterprise in us-east-1. GPT-5.6 Sol remains experimental. A US inference endpoint does not restrict processing to the US: GPT-5.6 is listed as Global and may process across supported commercial regions worldwide. Storage location and inference routing are separate. Claude Haiku 5.5 supports 1M context at 0.06× credits through 100K and 0.3× above 100K. Grok 4.7 is experimental with 500K context, 2.7× credits through 200K and 5.4× above 200K, limited to the US geography. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance and are unavailable on individual plans. Re-checked on 2026-12-02: added Amazon Ergo (Preview) with 1M context and a 1.2× credit multiplier in the US geography, while GPT 6 Luna (0.2× / 0.4× >272K) and GPT 6.2 Astra (7.2× / 14.4× >272K) remain Kiro Enterprise previews.",
       "models_source_urls": [
         "https://kiro.dev/docs/models/",
         "https://kiro.dev/changelog/models/claude-sonnet-4-end-of-life",
-        "https://kiro.dev/changelog/models/kimi-k3-now-available-in-kiro"
+        "https://kiro.dev/changelog/models/kimi-k3-now-available-in-kiro",
+        "https://kiro.dev/changelog/models/amazon-ergo-preview"
       ],
-      "models_checked_at": "2026-11-24"
+      "models_checked_at": "2026-12-02"
     },
     {
       "id": "kiro-power",
@@ -3379,8 +3386,8 @@
       "note_zh": "月额度不结转；个人社交登录 / AWS Builder ID 可购买追加 credits，$0.04/个，未用完可结转并在购买后 12 个月过期。企业超额用量须管理员启用，按 $0.04/个月底结算。展示商业区域税前价。",
       "note_en": "Monthly included credits do not roll over. Individual social-login / AWS Builder ID users can buy add-on credits at $0.04 each; unused add-ons roll over and expire 12 months after purchase. Enterprise overages require administrator enablement and are billed at $0.04 per credit at month-end. Commercial-region prices are before tax.",
       "source_url": "https://kiro.dev/pricing/",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "checked_at": "2026-12-02",
+      "updated_at": "2026-12-02",
       "product_id": "kiro",
       "product_name": "Kiro",
       "tier_name": "Power",
@@ -3407,16 +3414,18 @@
         "MiniMax M2.1",
         "Qwen3 Coder Next",
         "Grok 4.7",
-        "Kimi K3"
+        "Kimi K3",
+        "Amazon Ergo"
       ],
-      "models_note_zh": "按模型表收录；不同模型扣费倍率不同，可用性受地域限制，Fable 5.1 仅企业可用，不在个人档位中。 GPT-5.6 请求超过 272K tokens 后扣费倍率翻倍：Sol 8.8×、Terra 4.4×、Luna 1.2×；个人订阅使用 US 推理端点。 官方 10 月 14 日生命周期公告明确 Sonnet 4 已退役；模型总表仍保留旧行，本目录按退役公告移除，Sonnet 4.5 与其不同。 Kimi K3 为实验支持，1M 上下文、文本与图像输入、2.4× credits，仅 Pro / Pro+ / Pro Max / Power 的 US geography；10 月 15 日的模型公告称使用 US geography 内跨区域推理；本轮模型总表已可读取：US East (N. Virginia) 配置列为 US，Europe (Frankfurt) 列为不可用；地域条件按公告与模型表分别保留。IDE / CLI 需重启、Crew 需 kirocrew restart、Web 需刷新。 10 月 21 日 Sonnet 5.5、GPT-5.6 Terra / Luna 已转正式可用；Fable 5.1 同步在 us-east-1 的企业方案正式可用。GPT-5.6 Sol 仍属实验模型。US 推理端点不代表请求留在美国：GPT-5.6 表列 Global，可跨全球受支持商业区域处理；存储地域与推理路由分别约束。 Claude Haiku 5.5 支持 1M 上下文，100K 以内为 0.06× credits，超过 100K 为 0.3×。 Grok 4.7 为实验模型，500K 上下文，200K 以内 2.7×、超过 200K 5.4× credits，仅 US geography。Claude Fable 5.1 为企业正式可用、Fable 5.2 为企业预览，均需模型治理，不适用于个人档。",
-      "models_note_en": "Model table access; multipliers and regional restrictions apply. Enterprise-only Fable 5.1 is excluded from these individual tiers. GPT-5.6 requests over 272K tokens double the credit multiplier: Sol 8.8×, Terra 4.4× and Luna 1.2×; individual subscribers use the US inference endpoint. The October 14 lifecycle notice retires Sonnet 4. The overview table still has its old row; this catalog follows the retirement notice and removes it. Sonnet 4.5 is distinct. Kimi K3 has experimental support with 1M context, text/image input and a 2.4× credit multiplier, limited to Pro / Pro+ / Pro Max / Power in the US geography. The October 15 model announcement describes cross-region inference within the US geography. The model overview is readable in this check: its US East (N. Virginia) profile lists US, while Europe (Frankfurt) is unavailable. Regional conditions from the announcement and table are retained separately. Restart IDE / CLI, run kirocrew restart for Crew, or refresh Web. Sonnet 5.5 and GPT-5.6 Terra / Luna became generally available on October 21; Fable 5.1 became GA for Enterprise in us-east-1. GPT-5.6 Sol remains experimental. A US inference endpoint does not restrict processing to the US: GPT-5.6 is listed as Global and may process across supported commercial regions worldwide. Storage location and inference routing are separate. Claude Haiku 5.5 supports 1M context at 0.06× credits through 100K and 0.3× above 100K. Grok 4.7 is experimental with 500K context, 2.7× credits through 200K and 5.4× above 200K, limited to the US geography. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance and are unavailable on individual plans.",
+      "models_note_zh": "按模型表收录；不同模型扣费倍率不同，可用性受地域限制，Fable 5.1 仅企业可用，不在个人档位中。 GPT-5.6 请求超过 272K tokens 后扣费倍率翻倍：Sol 8.8×、Terra 4.4×、Luna 1.2×；个人订阅使用 US 推理端点。 官方 10 月 14 日生命周期公告明确 Sonnet 4 已退役；模型总表仍保留旧行，本目录按退役公告移除，Sonnet 4.5 与其不同。 Kimi K3 为实验支持，1M 上下文、文本与图像输入、2.4× credits，仅 Pro / Pro+ / Pro Max / Power 的 US geography；10 月 15 日的模型公告称使用 US geography 内跨区域推理；本轮模型总表已可读取：US East (N. Virginia) 配置列为 US，Europe (Frankfurt) 列为不可用；地域条件按公告与模型表分别保留。IDE / CLI 需重启、Crew 需 kirocrew restart、Web 需刷新。 10 月 21 日 Sonnet 5.5、GPT-5.6 Terra / Luna 已转正式可用；Fable 5.1 同步在 us-east-1 的企业方案正式可用。GPT-5.6 Sol 仍属实验模型。US 推理端点不代表请求留在美国：GPT-5.6 表列 Global，可跨全球受支持商业区域处理；存储地域与推理路由分别约束。 Claude Haiku 5.5 支持 1M 上下文，100K 以内为 0.06× credits，超过 100K 为 0.3×。 Grok 4.7 为实验模型，500K 上下文，200K 以内 2.7×、超过 200K 5.4× credits，仅 US geography。Claude Fable 5.1 为企业正式可用、Fable 5.2 为企业预览，均需模型治理，不适用于个人档。 2026-12-02 复核：新增 Amazon Ergo（Preview），支持 1M 上下文与 1.2× credits 倍率，仅 US geography，且对 GPT 6 Luna（0.2× / 超 272K 0.4×）与 GPT 6.2 Astra（7.2× / 超 272K 14.4×）维持 Kiro Enterprise 预览。",
+      "models_note_en": "Model table access; multipliers and regional restrictions apply. Enterprise-only Fable 5.1 is excluded from these individual tiers. GPT-5.6 requests over 272K tokens double the credit multiplier: Sol 8.8×, Terra 4.4× and Luna 1.2×; individual subscribers use the US inference endpoint. The October 14 lifecycle notice retires Sonnet 4. The overview table still has its old row; this catalog follows the retirement notice and removes it. Sonnet 4.5 is distinct. Kimi K3 has experimental support with 1M context, text/image input and a 2.4× credit multiplier, limited to Pro / Pro+ / Pro Max / Power in the US geography. The October 15 model announcement describes cross-region inference within the US geography. The model overview is readable in this check: its US East (N. Virginia) profile lists US, while Europe (Frankfurt) is unavailable. Regional conditions from the announcement and table are retained separately. Restart IDE / CLI, run kirocrew restart for Crew, or refresh Web. Sonnet 5.5 and GPT-5.6 Terra / Luna became generally available on October 21; Fable 5.1 became GA for Enterprise in us-east-1. GPT-5.6 Sol remains experimental. A US inference endpoint does not restrict processing to the US: GPT-5.6 is listed as Global and may process across supported commercial regions worldwide. Storage location and inference routing are separate. Claude Haiku 5.5 supports 1M context at 0.06× credits through 100K and 0.3× above 100K. Grok 4.7 is experimental with 500K context, 2.7× credits through 200K and 5.4× above 200K, limited to the US geography. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance and are unavailable on individual plans. Re-checked on 2026-12-02: added Amazon Ergo (Preview) with 1M context and a 1.2× credit multiplier in the US geography, while GPT 6 Luna (0.2× / 0.4× >272K) and GPT 6.2 Astra (7.2× / 14.4× >272K) remain Kiro Enterprise previews.",
       "models_source_urls": [
         "https://kiro.dev/docs/models/",
         "https://kiro.dev/changelog/models/claude-sonnet-4-end-of-life",
-        "https://kiro.dev/changelog/models/kimi-k3-now-available-in-kiro"
+        "https://kiro.dev/changelog/models/kimi-k3-now-available-in-kiro",
+        "https://kiro.dev/changelog/models/amazon-ergo-preview"
       ],
-      "models_checked_at": "2026-11-24"
+      "models_checked_at": "2026-12-02"
     },
     {
       "id": "kiro-teams",
@@ -3434,8 +3443,8 @@
       "note_zh": "包含 credits 在分配池成员间共享、按月重置且不结转；管理员可设阈值与用量限制。追加 credits 为 $0.04/个，由管理员购买并在购买后 12 个月过期；共享池不使用超额计费。商业区域展示税前价。",
       "note_en": "Included credits are shared among assigned pool members, reset monthly and do not roll over. Admins can set thresholds and usage limits. Add-on credits cost $0.04 each, are admin-purchased and expire 12 months after purchase. Pooling does not use overages. Commercial-region prices exclude tax.",
       "source_url": "https://kiro.dev/pricing/",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "checked_at": "2026-12-02",
+      "updated_at": "2026-12-02",
       "product_id": "kiro",
       "product_name": "Kiro",
       "tier_name": "Teams and enterprises",
@@ -3446,15 +3455,17 @@
         "Grok",
         "Open-weight models",
         "Claude Fable 5.1 (Enterprise)",
-        "Claude Fable 5.2 (Enterprise preview)"
+        "Claude Fable 5.2 (Enterprise preview)",
+        "GPT 6 Luna (Enterprise preview)",
+        "GPT 6.2 Astra (Enterprise preview)"
       ],
-      "models_note_zh": "官方定价页说明 Teams / enterprises 可选择前沿与开放权重模型并启用 Auto 路由，但未公布独立的 Teams 逐型号表；这里只列官方模型类别，不把个人档 23 项列表当作 Teams 逐项权益。Claude Fable 5.1 为企业正式可用，Fable 5.2 为企业预览，均需模型治理。实际模型、地域与组织策略以企业配置为准。",
-      "models_note_en": "The official pricing page says Teams/enterprises can select frontier and open-weight models with Auto routing, but it does not publish a separate Teams model-by-model table. This record lists official categories rather than inferring the 23-model individual catalog for Teams. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance. Actual model, region and organization access follow enterprise configuration.",
+      "models_note_zh": "官方定价页说明 Teams / enterprises 可选择前沿与开放权重模型并启用 Auto 路由，但未公布独立的 Teams 逐型号表；这里只列官方模型类别，不把个人档 23 项列表当作 Teams 逐项权益。Claude Fable 5.1 为企业正式可用，Fable 5.2 为企业预览，均需模型治理。实际模型、地域与组织策略以企业配置为准。 2026-12-02 复核：模型总表同时列出 GPT 6 Luna 与 GPT 6.2 Astra 的 Kiro Enterprise 预览及 Amazon Ergo（1.2×，US）。",
+      "models_note_en": "The official pricing page says Teams/enterprises can select frontier and open-weight models with Auto routing, but it does not publish a separate Teams model-by-model table. This record lists official categories rather than inferring the 23-model individual catalog for Teams. Claude Fable 5.1 is Enterprise GA and Fable 5.2 is an Enterprise preview; both require model governance. Actual model, region and organization access follow enterprise configuration. Re-checked on 2026-12-02: the model table also lists GPT 6 Luna and GPT 6.2 Astra as Kiro Enterprise previews alongside Amazon Ergo (1.2×, US).",
       "models_source_urls": [
         "https://kiro.dev/pricing/",
         "https://kiro.dev/docs/models/"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-02",
       "use_cases": [
         "chat",
         "agent"

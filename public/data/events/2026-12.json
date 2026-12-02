@@ -1,7 +1,680 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "c6d78874b39f0bfb",
+  "snapshot_id": "1a9a208767400175",
   "events": [
+    {
+      "id": "openai-dots-global-rollout-20261202",
+      "entity_ids": [
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "feature"
+      ],
+      "title_zh": "OpenAI 向全球 ChatGPT Plus、Pro、Business 和 Enterprise 用户开放 Dots 并推送新版移动端体验",
+      "summary_zh": "OpenAI 通过官方博客、X 与 YouTube 宣布，主动式个人助手功能 **Dots** 现已向全球 Plus、Pro、Business 和 Enterprise 套餐用户开放（明确包含欧盟、英国、冰岛、挪威、瑞士与列支敦士登）。同时，OpenAI 面向 Plus、Pro 和 Business 用户推出新版 ChatGPT 移动端界面，支持更快访问 Dots、将常用功能固定到底部标签栏，并通过新增的 More 标签页发现更多功能。",
+      "key_points_zh": [
+        "Dots 现已在全球范围向 ChatGPT Plus、Pro、Business 和 Enterprise 用户逐步推出，涵盖欧盟、英国、冰岛、挪威、瑞士与列支敦士登。",
+        "Dots 可作为主动式助手跨应用协助处理日常及工作任务（据官方介绍）。",
+        "同步面向 Plus、Pro 与 Business 推送新版移动端体验，支持将常用功能固定至底栏并新增 More 标签页。"
+      ],
+      "importance_reason_zh": "将此前受限的主动式助手 Dots 扩展至全球付费套餐及欧洲经济区/英国，并同步更新移动端交互架构。",
+      "title_en": "OpenAI rolls out Dots worldwide to ChatGPT Plus, Pro, Business, and Enterprise plans with updated mobile UI",
+      "summary_en": "OpenAI announced across its blog, X, and YouTube that **Dots**, its proactive assistant that handles everyday tasks across apps, is now rolling out worldwide to ChatGPT Plus, Pro, Business, and Enterprise plans—explicitly including the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. OpenAI is also rolling out a redesigned mobile experience for Plus, Pro, and Business users with faster access to Dots, customizable tab-bar pinning, and a new More tab.",
+      "key_points_en": [
+        "Dots is rolling out globally to Plus, Pro, Business, and Enterprise subscribers, including the EU, UK, Iceland, Norway, Switzerland, and Liechtenstein.",
+        "Positioned by OpenAI as a proactive assistant working across apps for home and work tasks.",
+        "Ships alongside a refreshed mobile experience for Plus, Pro, and Business users featuring tab-bar pinning and a new More tab."
+      ],
+      "importance_reason_en": "Brings OpenAI’s proactive assistant feature to global paid tiers including European markets alongside a mobile UI overhaul.",
+      "published_at": "2026-12-02T22:39:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T16:10:06+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai-x",
+          "content_id": "https://x.com/OpenAI/status/2128136924430991456",
+          "url": "https://x.com/OpenAI/status/2128136924430991456",
+          "collected_at": "2026-12-02T16:10:06+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "collected_at": "2026-12-02T15:43:00+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-youtube",
+          "content_id": "https://www.youtube.com/watch?v=p-44TsNnK6A",
+          "url": "https://www.youtube.com/watch?v=p-44TsNnK6A",
+          "collected_at": "2026-12-02T15:43:03+00:00",
+          "material_scope": "metadata_only"
+        }
+      ]
+    },
+    {
+      "id": "worldrouter-moneyprinterturbo-provider-20261202",
+      "entity_ids": [
+        "worldrouter"
+      ],
+      "kind": "update",
+      "topics": [
+        "compatibility",
+        "availability"
+      ],
+      "title_zh": "WorldRouter 成为开源视频生成工具 MoneyPrinterTurbo 内置 LLM 服务商",
+      "summary_zh": "WorldRouter 在 X 宣布现已集成成为开源短视频自动化项目 **MoneyPrinterTurbo** 的内置 LLM 服务商。用户只需在 `config.toml` 中将 `llm_provider` 设为 `worldrouter` 并填入 `worldrouter_api_key`，即可通过单一 API key 调用 WorldRouter 上的模型生成视频脚本与素材检索词（留空 base URL 与模型名时默认调用 DeepSeek V4 Flash）。",
+      "key_points_zh": [
+        "WorldRouter 现已作为内置 `llm_provider` 接入开源工具 MoneyPrinterTurbo。",
+        "在 `config.toml` 配置 `llm_provider = \"worldrouter\"` 与 `worldrouter_api_key` 后可留空 base URL 与模型名，默认使用 DeepSeek V4 Flash。"
+      ],
+      "importance_reason_zh": "WorldRouter 新增面向开源视频工作流工具 MoneyPrinterTurbo 的原生服务商集成。",
+      "title_en": "WorldRouter added as a built-in LLM provider in MoneyPrinterTurbo",
+      "summary_en": "WorldRouter announced on X that it is now a built-in LLM provider in the open-source video generator **MoneyPrinterTurbo**. By setting `llm_provider` to `worldrouter` and supplying `worldrouter_api_key` in `config.toml` (leaving base URL and model name empty defaults to DeepSeek V4 Flash), users can generate scripts and footage search terms with any WorldRouter-hosted model.",
+      "key_points_en": [
+        "MoneyPrinterTurbo now natively supports `worldrouter` as a built-in LLM provider.",
+        "Leaving base URL and model name blank in `config.toml` after adding `worldrouter_api_key` defaults to DeepSeek V4 Flash."
+      ],
+      "importance_reason_en": "Expands WorldRouter’s out-of-the-box integration into open-source AI video tooling.",
+      "published_at": "2026-12-02T17:12:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T16:10:08+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "sources": [
+        {
+          "source_id": "worldrouter-x",
+          "content_id": "https://x.com/WorldClawAI/status/2128054600414773618",
+          "url": "https://x.com/WorldClawAI/status/2128054600414773618",
+          "collected_at": "2026-12-02T16:10:08+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "b-ai-november-ecosystem-report-20261202",
+      "entity_ids": [
+        "b-ai"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "feature"
+      ],
+      "title_zh": "B.AI 发布 11 月生态月报，汇总旗舰模型矩阵上新与全端产品基建进展",
+      "summary_zh": "B.AI 在 X 发布 11 月生态月报摘要称，平台在 11 月陆续上线 GPT-6.2、Claude Fable 5.2、Qwen4-Max、Hy4 系列及 MiniMax-H3-Image 系列等旗舰模型，并回顾了 iOS 测试版上线、API 自动化充值与开发者工具及账号体系升级等产品进展（详细内容见其所引外部月报文章，当前材料为 X 推文摘要）。",
+      "key_points_zh": [
+        "汇总 11 月上线模型矩阵：GPT-6.2、Claude Fable 5.2、Qwen4-Max、Hy4 系列与 MiniMax-H3-Image 系列。",
+        "提及 iOS 测试版上线、API 自动化充值以及开发者工具与账号体系升级等基础设施进展。"
+      ],
+      "importance_reason_zh": "模型聚合平台 B.AI 官方汇总近一月主力模型上架与产品升级情况。",
+      "title_en": "B.AI shares November ecosystem report covering flagship model additions and client/API updates",
+      "summary_en": "B.AI posted a summary of its November ecosystem report on X, noting the platform added models including GPT-6.2, Claude Fable 5.2, Qwen4-Max, the Hy4 series, and the MiniMax-H3-Image series over November, alongside launching its iOS beta, automated API top-ups, and upgrades to developer tools and its account system.",
+      "key_points_en": [
+        "Summarizes November model additions on B.AI: GPT-6.2, Claude Fable 5.2, Qwen4-Max, Hy4 series, and MiniMax-H3-Image series.",
+        "Highlights iOS beta release, automated API top-ups, and upgrades to developer tooling and account infrastructure."
+      ],
+      "importance_reason_en": "Official monthly roundup of supported frontier models and platform infrastructure updates on B.AI.",
+      "published_at": "2026-12-02T15:27:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T16:10:08+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "related_event_ids": [
+        "b-ai-ios-faq-api-credits-20261201"
+      ],
+      "sources": [
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2128028361339650256",
+          "url": "https://x.com/BAI_AGI/status/2128028361339650256",
+          "collected_at": "2026-12-02T16:10:08+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "discovery-loop-1-2b-seed-round-20261202",
+      "entity_ids": [
+        "discovery-loop"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "capability"
+      ],
+      "title_zh": "Jeff Dean 联合创立的 Discovery Loop 完成 12 亿美元种子轮融资",
+      "summary_zh": "Discovery Loop 官方博客及联合创始人 Jeff Dean 在 X 宣布，公司已完成 12 亿美元超额认购种子轮融资，用于推进面向机器学习、科学与工程领域的自动化实验闭环 AI 系统。本轮由 Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 与 Google 参投，另有 Geoffrey Hinton、Yann LeCun、John Hennessy、Jennifer Doudna、Fei-Fei Li、Raquel Urtasun 与 Vint Cerf 等 200 余位个人投资者参与；Jeff Dean 表示公司自 8 月由其与 Oriol Vinyals、Quoc Le、Sanjay Ghemawat 创立以来，已扩编至 43 人团队。",
+      "key_points_zh": [
+        "Discovery Loop 完成 12 亿美元超额认购种子轮融资，用于加速机器学习、科学发现与工程实验的自动化研发。",
+        "本轮由 Radical Ventures 和 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital、Google 及逾 200 位科研与产业界个人投资者参投。",
+        "公司在 2026 年 8 月由 Jeff Dean、Oriol Vinyals、Quoc Le 与 Sanjay Ghemawat 创立，目前已新聘 39 名成员组成 43 人团队。"
+      ],
+      "importance_reason_zh": "由前 Google 核心研究团队创立的前沿科学智能体机构获得 12 亿美元种子轮融资并公布核心投资方与团队进展。",
+      "title_en": "Jeff Dean’s Discovery Loop closes $1.2 billion seed round",
+      "summary_en": "Discovery Loop and co-founder Jeff Dean announced an oversubscribed $1.2 billion seed round to advance AI systems that automate experimental loops across machine learning, science, and engineering. The round was led by Radical Ventures and Khosla Ventures, joined by Lightspeed, Kleiner Perkins, Doerr Capital, Google, and more than 200 individual investors including Geoffrey Hinton, Yann LeCun, John Hennessy, Jennifer Doudna, Fei-Fei Li, Raquel Urtasun, and Vint Cerf. Formed in August by Jeff Dean, Oriol Vinyals, Quoc Le, and Sanjay Ghemawat, the company has since hired 39 additional staff.",
+      "key_points_en": [
+        "Discovery Loop closed an oversubscribed $1.2B seed round to build AI systems automating research and engineering loops.",
+        "Led by Radical Ventures and Khosla Ventures, with participation from Lightspeed, Kleiner Perkins, Doerr Capital, Google, and over 200 individual investors.",
+        "Founded in August 2026 by Jeff Dean, Oriol Vinyals, Quoc Le, and Sanjay Ghemawat, the team has grown by 39 hires to 43 people."
+      ],
+      "importance_reason_en": "Major seed financing for a frontier AI-for-science organization led by former senior Google AI researchers.",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T16:10:42+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "sources": [
+        {
+          "source_id": "discovery-loop-blog",
+          "content_id": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "collected_at": "2026-12-02T16:10:42+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "jeff-dean-x",
+          "content_id": "https://x.com/JeffDean/status/2128148742809497633",
+          "url": "https://x.com/JeffDean/status/2128148742809497633",
+          "collected_at": "2026-12-02T16:10:07+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "worldrouter-multi-route-groups-20261202",
+      "entity_ids": [
+        "worldrouter"
+      ],
+      "kind": "update",
+      "topics": [
+        "api",
+        "pricing",
+        "availability"
+      ],
+      "title_zh": "WorldRouter 说明同模型多路由分组机制：不同渠道对应独立模型 ID",
+      "summary_zh": "WorldRouter 在 X 发文说明其“同模型不同路由分组”机制：平台为同一模型提供对应不同渠道分组的独立 model ID，低价分组在速度与稳定性上有所取舍以换取更低成本，高价分组则运行在更稳定的路由上，建议开发者结合真实负载对比 2–3 个分组的延迟与费用。",
+      "key_points_zh": [
+        "WorldRouter 对同一模型的不同价格/稳定性渠道分组分别分配独立 model ID。",
+        "低价分组以部分速度与稳定性换取成本节省，高价分组侧重路由稳定性，用户可根据实际负载对比挑选。"
+      ],
+      "importance_reason_zh": "明确 WorldRouter 平台按路由分组划分不同价格与稳定性的 API 选型规则。",
+      "title_en": "WorldRouter explains per-route model IDs balancing cost, speed, and stability",
+      "summary_en": "WorldRouter posted on X explaining its multi-route grouping for models: each pricing/stability tier carries a distinct model ID, where lower-priced groups trade some speed and stability for cost savings while higher-priced groups run on more stable routes. WorldRouter advises testing two or three groups on real workloads to balance cost and response time.",
+      "key_points_en": [
+        "Each route group for the same underlying model on WorldRouter uses its own distinct model ID.",
+        "Lower-priced groups trade speed and stability for lower cost, whereas higher-priced groups prioritize route stability."
+      ],
+      "importance_reason_en": "Documents how WorldRouter exposes route-level price/reliability tiers via separate model IDs.",
+      "published_at": "2026-12-02T14:16:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T16:10:08+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "sources": [
+        {
+          "source_id": "worldrouter-x",
+          "content_id": "https://x.com/WorldClawAI/status/2128010423203193116",
+          "url": "https://x.com/WorldClawAI/status/2128010423203193116",
+          "collected_at": "2026-12-02T16:10:08+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-119-20261202",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot CLI 1.0.119 支持会话中途切换工作目录及终端重启自动恢复",
+      "summary_zh": "GitHub Copilot CLI 发布 1.0.119 正式版（整合 1.0.119-0 至 1.0.119-4）：新增设置项开启 Change session directory 工具，允许智能体在会话中途切换至另一目录而无需重载项目配置；支持 Program Resume Protocol（OSC 7577）的终端重启时自动恢复本地会话；ACP 模式强制遵循 `--max-ai-credits` 上限；Assisted Permissions 可在会话文件仅由 Copilot 工具修改时跳过本地 Git 提交确认，并修复 Auto 选模跨端点报错、跨 Entra 租户 MCP 登录选号、Windows 沙箱 `pnpm 12`/`uv`/`dotnet` 构建及 `/move` 权限与 Git 状态保留等大量缺陷。",
+      "key_points_zh": [
+        "新增 Change session directory 设置项，使智能体可在会话中途将工具切换至其他已存在目录而无需重新加载项目配置；终端支持 OSC 7577 时重启可自动恢复已保存的本地 CLI 会话。",
+        "ACP 模式下严格遵循 `--max-ai-credits` 并在达到限额后停止发送模型请求；插件更新仅重装发生变更的插件并报告状态；按 Esc 关闭 `/settings` 无需等待 MCP 重连完成。",
+        "Assisted Permissions 不再自动批准命中企业 `permissions.ask` 规则的操作，且在仅含本会话 Copilot 工具改动的本地 Git 提交时可跳过确认。",
+        "修复 Auto 选模切换至不同 API 端点失败、跨 Microsoft Entra 租户登录 MCP 未提示选号、Windows 沙箱内 `pnpm 12`/`uv`/`dotnet` 卡顿、非 UTF-8 文件局部修改乱码、`/move` 误改 Unix 权限或丢弃进行中 Git 合并状态等问题。"
+      ],
+      "importance_reason_zh": "新增目录动态切换、终端会话恢复与 ACP 配额硬限制，并修复多项跨平台沙箱、企业鉴权与 Git 安全缺陷。",
+      "title_en": "GitHub Copilot CLI 1.0.119 adds mid-session directory switching and OSC 7577 terminal resume",
+      "summary_en": "GitHub Copilot CLI 1.0.119 (rolling up 1.0.119-0 through 1.0.119-4) adds a Settings toggle for the Change session directory tool to switch directories mid-session without reloading project config, automatically resumes local sessions on terminal restart via the Program Resume Protocol (OSC 7577), and enforces `--max-ai-credits` in ACP mode. It also streamlines plugin updates and Assisted Permissions while fixing Auto-model endpoint mismatches, cross-tenant Entra MCP auth, Windows sandbox tooling (`pnpm 12`, `uv`, `dotnet`), non-UTF-8 edits, and `/move` permission/Git-state preservation.",
+      "key_points_en": [
+        "Adds the Change session directory tool setting to move a session mid-flight without reloading project configuration, and auto-resumes saved local sessions when terminals supporting OSC 7577 restart.",
+        "Enforces `--max-ai-credits` in ACP mode to halt requests at the limit, avoids reinstalling unchanged plugins, and lets Esc close `/settings` without blocking on MCP reconnects.",
+        "Assisted Permissions strictly honors explicit enterprise `permissions.ask` rules while skipping prompts for eligible local commits containing only current-session Copilot file edits.",
+        "Fixes Auto-model cross-endpoint failures, cross-tenant Entra MCP account selection, Windows sandbox `pnpm 12`/`uv`/`dotnet` issues, non-UTF-8 edit corruption, and `/move` Unix permission widening or lost Git merge states."
+      ],
+      "importance_reason_en": "Introduces mid-session directory switching, automatic terminal resume, ACP credit enforcement, and extensive cross-platform reliability fixes.",
+      "published_at": "2026-12-02T12:49:47Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-02T15:43:02+00:00",
+      "updated_at": "2026-12-03T00:18:00+08:00",
+      "related_event_ids": [
+        "copilot-cli-1-0-118-20261201"
+      ],
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.119",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119",
+          "collected_at": "2026-12-02T15:43:02+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-4",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-4",
+          "collected_at": "2026-12-02T15:43:02+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-3",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-3",
+          "collected_at": "2026-12-02T15:43:02+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-2",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-2",
+          "collected_at": "2026-12-02T15:43:02+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-1",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-1",
+          "collected_at": "2026-12-02T15:43:02+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-0",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-0",
+          "collected_at": "2026-12-02T15:43:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "tibo-global-reset-done-next-eod-20261202",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "Tibo 通报本轮全局额度重置已完成传播，并预告明日 EOD 前将再次重置",
+      "summary_zh": "Tibo 在 X 转引前一日的全局重置预告帖表示，本轮全局重置传播耗时略长但已全部完成（\"Took a while longer to propagate, but all done\"），同时预告明日将再次执行重置，并将时间口径调整为当天结束前（by EOD）而非固定时刻以保留更大灵活性。原帖未指明所涉具体产品、订阅档位或重置细节。",
+      "key_points_zh": [
+        "Tibo 确认前次预告的全局重置虽传播耗时较长但现已全部完成。",
+        "预告明日将再次执行重置，仅承诺在当天结束前（by EOD）完成而不限定具体时间点，未说明适用产品或档位范围。"
+      ],
+      "importance_reason_zh": "OpenAI 负责人确认本轮额度重置完成并提前通报次日再次重置的时间窗口调整。",
+      "title_en": "Tibo confirms global reset propagation is complete and previews another reset by EOD tomorrow",
+      "summary_en": "Quoting his prior global-reset notice on X, Tibo stated that propagation took a while longer than expected but is now completely done, and added that another reset will happen tomorrow—scheduled flexibly by end of day (EOD) rather than at a fixed time. The post does not specify affected products, plans, or quota details.",
+      "key_points_en": [
+        "Tibo confirmed that the previously announced global reset has finished propagating.",
+        "Announced another reset for tomorrow \"by EOD\" without a fixed hour, leaving specific products and tiers unstated."
+      ],
+      "importance_reason_en": "First-party operational confirmation of reset completion and advance notice of the next reset window.",
+      "published_at": "2026-12-02T12:44:00+08:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T16:10:06+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "related_event_ids": [
+        "tibo-global-reset-4pm-pst-20261201"
+      ],
+      "sources": [
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2127987172976529572",
+          "url": "https://x.com/thsottiaux/status/2127987172976529572",
+          "collected_at": "2026-12-02T16:10:06+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "mistral-content-authenticity-keyrings-textorca-20261202",
+      "entity_ids": [
+        "mistral"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability",
+        "feature"
+      ],
+      "title_zh": "Mistral 公布生成式 AI 内容真实性检测工具及 Keyrings/TextOrca 水印研究",
+      "summary_zh": "Mistral 官方新闻订阅同日发布两篇生成式 AI 内容透明性与水印检测文章：《Content authenticity and detection tools for generative AI transparency》与《Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding》。注：当前官方 RSS 仅提供标题元数据（`metadata_only`），文中具体算法、评估指标与工具接入方式尚未从正文获取。",
+      "key_points_zh": [
+        "公布面向生成式 AI 透明度的内容真实性与检测工具方向更新（仅见官方订阅标题）。",
+        "介绍可在投机解码（speculative decoding）下运行的保多样性无失真水印 Keyrings 及更强检测器 TextOrca（仅见官方订阅标题）。"
+      ],
+      "importance_reason_zh": "Mistral 披露面向投机解码场景的无失真文本水印与内容真实性检测工作。",
+      "title_en": "Mistral publishes content authenticity tools and Keyrings/TextOrca watermarking research",
+      "summary_en": "Mistral’s official news feed published two entries on generative AI transparency and watermarking: \"Content authenticity and detection tools for generative AI transparency\" and \"Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding.\" Note: the official RSS currently supplies title metadata only (`metadata_only`), without full-text benchmarks or integration details.",
+      "key_points_en": [
+        "Announces content authenticity and detection tools for generative AI transparency (title-level metadata only).",
+        "Introduces Keyrings (a diversity-preserving, distortion-free watermark) and TextOrca (a stronger detector) designed to serve under speculative decoding (title-level metadata only)."
+      ],
+      "importance_reason_en": "Signals new Mistral research and tooling on generative AI watermarking under speculative decoding.",
+      "published_at": "2026-12-02T10:46:44+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:06+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "sources": [
+        {
+          "source_id": "mistral-official",
+          "content_id": "https://mistral.ai/news/keyrings-textorca-watermark/",
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+          "collected_at": "2026-12-02T15:43:06+00:00",
+          "material_scope": "metadata_only"
+        },
+        {
+          "source_id": "mistral-official",
+          "content_id": "https://mistral.ai/news/content-authenticity/",
+          "url": "https://mistral.ai/news/content-authenticity/",
+          "collected_at": "2026-12-02T15:43:06+00:00",
+          "material_scope": "metadata_only"
+        }
+      ]
+    },
+    {
+      "id": "gemini-cli-v0-72-0-20261202",
+      "entity_ids": [
+        "gemini-cli"
+      ],
+      "kind": "update",
+      "topics": [
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Gemini CLI 发布 v0.72.0：强化 A2A 服务器 Bearer 鉴权并修复会话恢复排序",
+      "summary_zh": "Google 发布 Gemini CLI v0.72.0 稳定版（含 v0.72.0-preview.1 补丁），在 `a2a-server` 强制执行 Bearer Token 鉴权与请求输入校验，修复会话恢复时改按“最近活跃”而非“最近启动”选择会话，并修复 `dir/**` 下嵌套 `.gitignore` 否定匹配及 Windows 下 `~` 与反斜杠主目录路径展开。",
+      "key_points_zh": [
+        "在 `a2a-server` 中强制执行 Bearer Token 身份校验与请求输入验证。",
+        "调整会话恢复逻辑为优先恢复最近活跃的会话而非最近启动的会话。",
+        "修复 `dir/**` 模式下嵌套 `.gitignore` 否定规则以及 Windows `~` 与反斜杠主目录路径解析问题。"
+      ],
+      "importance_reason_zh": "稳定版落地 A2A 服务器鉴权加固与会话恢复及跨平台路径匹配修复。",
+      "title_en": "Gemini CLI v0.72.0 enforces A2A server bearer auth and fixes recent-session resume ordering",
+      "summary_en": "Google released Gemini CLI v0.72.0 (incorporating v0.72.0-preview.1), enforcing bearer token authentication and input validation in `a2a-server`, resuming the most recently active session rather than the most recently started one, and fixing nested `.gitignore` negations under `dir/**` and Windows tilde/backslash home-path expansion.",
+      "key_points_en": [
+        "Enforces bearer token authentication and request input validation in `a2a-server`.",
+        "Resumes the most recently active session instead of the most recently started session.",
+        "Fixes nested `.gitignore` negations under `dir/**` patterns and Windows home-relative tilde/backslash path expansion."
+      ],
+      "importance_reason_en": "Brings A2A server authentication hardening and session/path fixes to the stable v0.72.0 release.",
+      "published_at": "2026-12-02T05:40:47Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-02T15:43:01+00:00",
+      "updated_at": "2026-12-03T00:18:00+08:00",
+      "related_event_ids": [
+        "gemini-cli-0-71-1-a2a-auth-20261124",
+        "gemini-cli-0-72-0-preview-0-20261124"
+      ],
+      "sources": [
+        {
+          "source_id": "gemini-cli-releases",
+          "content_id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+          "collected_at": "2026-12-02T15:43:01+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "hermes-v0-23-6-20261202",
+      "entity_ids": [
+        "hermes"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "availability"
+      ],
+      "title_zh": "Hermes Agent v0.23.6 将飞书、QQ Bot、钉钉与微信迁为插件并移除 ByteRover/RetainDB 记忆后端",
+      "summary_zh": "Nous Research 发布 Hermes Agent v0.23.6 稳定补丁版，汇总 v0.23.5 以来 586 个合并 PR（2,533 次提交）：将飞书（Feishu/Lark）、QQ Bot、钉钉（DingTalk）和微信（Weixin）从核心迁移为插件运行（已配置环境升级自动安装对应插件，飞书默认安装并保持空闲待配置），同时移除 ByteRover 与 RetainDB 记忆提供方。更新注明该窗口亦合入 cron Inbox（可在桌面/Web 原位续聊）、`/loop --forever`/`--later`、`/usage` 提示缓存冷热状态与剩余时间以及窗口套餐模型费率倍率显示，完整整理版发布说明将随 v0.24.0 推出。",
+      "key_points_zh": [
+        "飞书/Lark、QQ Bot、钉钉与微信从核心移出改以插件运行，现有使用者自动安装对应插件；移除 ByteRover 和 RetainDB 记忆后端。",
+        "汇总 v0.23.5 以来 586 个合并 PR 覆盖 CLI/安装器、Microsoft Store、Docker 与 Hermes Cloud（桌面安装包将在下次捆绑发布同步更新）。",
+        "官方注明窗口内已合入桌面/Web cron Inbox、`/loop --forever`/`--later`、提示缓存状态与计时显示、窗口套餐模型成本倍率及斜杠命令归并等特性（完整整理说明将随 v0.24.0 发布）。"
+      ],
+      "importance_reason_zh": "推进国内 IM 渠道插件化解耦与记忆后端清理，并汇总大量 CLI/调度/费用提示改进。",
+      "title_en": "Hermes Agent v0.23.6 moves Feishu, QQ Bot, DingTalk, and Weixin to plugins and drops ByteRover/RetainDB",
+      "summary_en": "Nous Research released Hermes Agent v0.23.6 as a stable rollup of 586 PRs since v0.23.5 across CLI, Microsoft Store, Docker, and Hermes Cloud. It moves Feishu/Lark, QQ Bot, DingTalk, and Weixin from core into plugins (automatically installed for existing setups) and removes the ByteRover and RetainDB memory providers, while noting that full curated release notes covering features like cron Inbox, `/loop --forever`/`--later`, prompt-cache status indicators, and window-plan cost multipliers will ship in v0.24.0.",
+      "key_points_en": [
+        "Moves Feishu/Lark, QQ Bot, DingTalk, and Weixin out of core into plugins (auto-installed for existing users) and removes ByteRover and RetainDB memory providers.",
+        "Rolls up 586 merged PRs (2,533 commits) into a stable release for CLI, Microsoft Store, Docker, and Hermes Cloud (standalone desktop installers update next bundled release).",
+        "Notes undocumented window additions—such as Desktop/Web cron Inbox, `/loop --forever`/`--later`, live/cold prompt-cache indicators in `/usage`, and cost multipliers in window-plan pickers—will receive full curated notes in v0.24.0."
+      ],
+      "importance_reason_en": "Modularizes major messaging integrations into plugins and ships a 586-PR stability rollup ahead of v0.24.0.",
+      "published_at": "2026-12-02T05:35:59Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-02T15:43:02+00:00",
+      "updated_at": "2026-12-03T00:18:00+08:00",
+      "related_event_ids": [
+        "hermes-v0235",
+        "hermes-v0235-canary-20261129"
+      ],
+      "sources": [
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+          "collected_at": "2026-12-02T15:43:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "gemini-cli-v0-73-0-preview-2-20261202",
+      "entity_ids": [
+        "gemini-cli"
+      ],
+      "kind": "preview",
+      "topics": [
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Gemini CLI v0.73.0-preview.2 实现 ACP 会话关闭能力并整合多项安全校验修复",
+      "summary_zh": "Gemini CLI 发布 v0.73.0-preview.2 预发布版及最新 nightly 构建，在 ACP 协议中实现 `session/close` 并对外声明该能力，统一支持 `GOOGLE_CLOUD_PROJECT_ID` 环境变量回退，并将此前 nightly 中的 shell 包装器策略检查、MCP OAuth 源一致性校验、完整扩展安装授权与 Windows `cmd.exe` IDE 路径引号修复带入 0.73 预览分支。",
+      "key_points_zh": [
+        "在 ACP 中实现 `session/close` 并声明能力支持；核心与 CLI 统一支持 `GOOGLE_CLOUD_PROJECT_ID` 回退配置。",
+        "将 shell 包装器命令替换策略检查、MCP OAuth 源一致性强制校验、完整扩展同意提示与 Windows `cmd.exe` 路径引号修复合入 0.73 预览通道。"
+      ],
+      "importance_reason_zh": "为即将到来的 0.73 系列补充 ACP 会话关闭能力及多项命令行与 OAuth 安全加固（预发布版）。",
+      "title_en": "Gemini CLI v0.73.0-preview.2 adds ACP session/close and folds in shell and OAuth hardening",
+      "summary_en": "Gemini CLI v0.73.0-preview.2 and the latest 0.73 nightly implement `session/close` with capability advertisement in ACP, consistently support the `GOOGLE_CLOUD_PROJECT_ID` fallback, and promote shell-wrapper policy checks, MCP OAuth origin enforcement, full extension-consent coverage, and Windows `cmd.exe` quoting fixes into the 0.73 preview channel.",
+      "key_points_en": [
+        "Implements and advertises ACP `session/close` while standardizing `GOOGLE_CLOUD_PROJECT_ID` fallback across core and CLI.",
+        "Brings shell-wrapper policy checks, MCP OAuth origin validation, complete extension consent prompts, and Windows `cmd.exe` path quoting into the 0.73 preview track."
+      ],
+      "importance_reason_en": "Brings ACP lifecycle closure and security/compatibility fixes into the v0.73 preview release line.",
+      "published_at": "2026-12-02T05:25:42Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-02T15:43:01+00:00",
+      "updated_at": "2026-12-03T00:18:00+08:00",
+      "related_event_ids": [
+        "gemini-cli-nightly-20261130"
+      ],
+      "sources": [
+        {
+          "source_id": "gemini-cli-releases",
+          "content_id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2",
+          "collected_at": "2026-12-02T15:43:01+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "gemini-cli-releases",
+          "content_id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261202.ge98c23e8a",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261202.ge98c23e8a",
+          "collected_at": "2026-12-02T15:43:01+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "codex-0-173-0-20261202",
+      "entity_ids": [
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Codex 0.173.0 默认启用 MCP 连接共享并支持 PreToolUse 钩子失败阻断与 Daemon 更新管控",
+      "summary_zh": "OpenAI Codex 发布 0.173.0 正式版：默认共享 MCP 连接并兼容首请求须为 `initialize` 的旧版地方 MCP 服务；支持同步命令与 MCP 工具 hooks 通过 `onFailure` 设阻断，在 `PreToolUse` 检查失败时阻止工具执行；新增 `features.daemon_updates = false` 供管理员在托管配置或 MDM 策略中禁用自动与手动 daemon 更新，并支持自动发现配置服务器发布的 OAuth 端点。版本同时优化自定义状态栏对齐、终端 Markdown 公式/流程图渲染、粘贴图片独立副本与 Cloud 线程概览实时刷新。",
+      "key_points_zh": [
+        "默认启用 MCP 连接共享并兼容要求首个请求为 `initialize` 的旧版地方服务；当省略 `config_server.oauth` 时自动发现配置服务器发布的 OAuth 端点。",
+        "同步命令及 MCP 工具钩子支持设置 `onFailure` 阻断策略，使失败的 `PreToolUse` 检查能拦截工具执行；管理员可在 `requirements.toml` 或本地 MDM 中配置 `features.daemon_updates = false` 禁用 daemon 更新。",
+        "新增状态栏左中右及铺满对齐、终端 Markdown 多行 Mermaid 箭头标签与 LaTeX 下括注/`\\widetilde` 渲染，并缩减 npm 安装包下载体积。",
+        "修复重载配置或切换账号后运行中线程未即时更新审批与 Guardian 策略、粘贴图片路径随原文件移动失效、Agents 概览不同步 Cloud 线程状态及 WebSocket 拒收原因未上报等问题。"
+      ],
+      "importance_reason_zh": "强化 MCP 共享兼容、PreToolUse 安全拦截与企业 MDM daemon 更新控制，并改善终端渲染与 Cloud 线程同步。",
+      "title_en": "Codex 0.173.0 enables MCP connection sharing by default and adds PreToolUse blocking hooks and daemon update locks",
+      "summary_en": "OpenAI Codex 0.173.0 enables MCP connection sharing by default (with support for legacy local servers requiring `initialize` first), allows synchronous command and MCP tool hooks to block execution on `PreToolUse` failure via `onFailure`, lets admins disable daemon updates via `features.daemon_updates = false`, and auto-discovers OAuth endpoints on config servers. It also adds custom status-line alignment, richer terminal Markdown math/Mermaid rendering, smaller npm tarballs, and fixes for Cloud thread sync, pasted image copies, Guardian policy reloads, and WebSocket rejection reporting.",
+      "key_points_en": [
+        "Shares MCP connections by default, supports older local servers expecting `initialize` first, and auto-discovers OAuth endpoints when `config_server.oauth` is omitted.",
+        "Synchronous command and MCP hooks can set `onFailure` to block tools on failed `PreToolUse` checks; administrators can disable daemon updates via `features.daemon_updates = false` in `requirements.toml` or MDM.",
+        "Adds custom status-line alignment, multiline Mermaid edge labels and LaTeX underbraces/`\\widetilde` in terminal Markdown, and smaller npm packages.",
+        "Fixes live Guardian/approval policy reloads on running threads, private copies for pasted image paths, Agents overview Cloud thread syncing, and WebSocket server rejection reporting."
+      ],
+      "importance_reason_en": "Improves MCP reliability, PreToolUse safety enforcement, and enterprise update controls in the stable Codex CLI/app release.",
+      "published_at": "2026-12-02T02:19:06Z",
+      "date_precision": "datetime",
+      "date_kind": "updated",
+      "first_collected_at": "2026-12-02T15:43:01+00:00",
+      "updated_at": "2026-12-03T00:18:00+08:00",
+      "related_event_ids": [
+        "codex-0-172-0-20261124"
+      ],
+      "sources": [
+        {
+          "source_id": "codex-releases",
+          "content_id": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+          "collected_at": "2026-12-02T15:43:01+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-nemotron-decision-dec15-bionemo-rfd4-20261202",
+      "entity_ids": [
+        "nvidia"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "availability"
+      ],
+      "title_zh": "NVIDIA 公布 Nemotron 3.5 Decision 定档 12 月 15 日，并重点推出 BioNeMo RFD4-Proteina 与 Kumo Transaction 模型",
+      "summary_zh": "NVIDIA 开源模型与软件副总裁 Kari Briski 在 GTC Washington, D.C. 专题演讲中进一步明确此前公布的开源智能体路由模型 **NVIDIA Nemotron 3.5 Decision** 将于 **2026 年 12 月 15 日** 上线，**Nemotron 4 Super** 将于 2027 年初发布；演讲同时重点展示了新款蛋白设计开源模型 **BioNeMo RFD4-Proteina**、面向结构化数据检索的新模型 **NVIDIA Kumo Transaction**，以及由 **NVIDIA Agent Toolkit** 驱动的五要素企业超级智能体架构（自进化 trace harness、安全运行时、领域模型、专家知识与加速工具）。",
+      "key_points_zh": [
+        "明确开源模型发布日程：8B 路由模型 **Nemotron 3.5 Decision** 将于 12 月 15 日上线；**Nemotron 4 Super** 预计 2027 年初发布。",
+        "重点介绍面向蛋白设计的新模型 **BioNeMo RFD4-Proteina** 及面向结构化企业数据的 **NVIDIA Kumo Transaction** 模型。",
+        "阐述 **NVIDIA Agent Toolkit** 优化企业智能体的五大组成部分（含从智能体执行轨迹中自学习的 harness）。"
+      ],
+      "importance_reason_zh": "公布 Nemotron 3.5 Decision 确切上线日期，并补充 BioNeMo RFD4-Proteina 与 Kumo Transaction 等新开源模型细节。",
+      "title_en": "NVIDIA sets December 15 release for Nemotron 3.5 Decision and highlights BioNeMo RFD4-Proteina and Kumo Transaction",
+      "summary_en": "During her GTC Washington, D.C. spotlight session, NVIDIA VP Kari Briski confirmed that the **NVIDIA Nemotron 3.5 Decision** model will become available on **December 15, 2026**, ahead of **Nemotron 4 Super** in early 2027. She also highlighted the new **BioNeMo RFD4-Proteina** protein-design model, the **NVIDIA Kumo Transaction** model for structured data, and how **NVIDIA Agent Toolkit** optimizes five layers of domain-customized enterprise agents.",
+      "key_points_en": [
+        "Confirms release timing: **Nemotron 3.5 Decision** arrives December 15, 2026, with **Nemotron 4 Super** launching in early 2027.",
+        "Highlights new open models **BioNeMo RFD4-Proteina** for protein design and **NVIDIA Kumo Transaction** for structured data.",
+        "Details **NVIDIA Agent Toolkit**’s five components, including a harness that learns from agent traces alongside domain models and OpenShell."
+      ],
+      "importance_reason_en": "Provides exact release date for Nemotron 3.5 Decision and introduces BioNeMo RFD4-Proteina and Kumo Transaction.",
+      "published_at": "2026-12-01T23:13:57+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:06+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "related_event_ids": [
+        "nvidia-local-ai-openshell-nemotron-4-20261201"
+      ],
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+          "collected_at": "2026-12-02T15:43:06+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-openshell-claude-managed-agents-20261202",
+      "entity_ids": [
+        "nvidia",
+        "anthropic"
+      ],
+      "kind": "update",
+      "topics": [
+        "compatibility",
+        "feature",
+        "capability"
+      ],
+      "title_zh": "NVIDIA OpenShell 集成自托管 Claude Managed Agents，CrowdStrike 评估 Groq 3 LPX 提速安全推理最高 20 倍",
+      "summary_zh": "NVIDIA 企业业务副总裁 Justin Boitano 在 GTC Washington, D.C. 宣布扩展智能体安全基础设施合作：Anthropic 与 NVIDIA 合作将已捐赠给 CNCF 的开源安全沙箱运行时 **OpenShell** 与自托管 **Claude Managed Agents** 集成，让受监管行业企业在保留 Claude 前沿能力的同时精细控制智能体的数据与系统访问权限。此外，NVIDIA 称安全厂商基于配备 128GB 片上 SRAM 的 **Groq 3 LPX** 机架可将智能体安全模型性能提升最高 20 倍；CrowdStrike 宣布正评估以 Groq 3 LPX 加速其 SafeMind 安全模型，并将 Falcon Guardian 集成至 OpenShell。",
+      "key_points_zh": [
+        "Anthropic 与 NVIDIA 演示 OpenShell（已捐赠 CNCF）与自托管 Claude Managed Agents 的集成方案，满足受监管行业的智能体权限隔离需求。",
+        "NVIDIA 公布配备 128GB 片上 SRAM 的 Groq 3 LPX 可将智能体安全防御模型推理速度较现有系统提升最高 20 倍（厂商宣称）。",
+        "CrowdStrike 宣布正在评估使用 Groq 3 LPX 加速 SafeMind 安全模型，并进一步将 Falcon Guardian 与 OpenShell 集成。"
+      ],
+      "importance_reason_zh": "打通 Anthropic 自托管 Claude 智能体与 OpenShell 运行时安全边界，并明确 Groq 3 LPX 在实时安全护栏中的落地伙伴。",
+      "title_en": "NVIDIA integrates OpenShell with self-hosted Claude Managed Agents; CrowdStrike evaluates Groq 3 LPX for 20x faster safety models",
+      "summary_en": "At GTC Washington, D.C., NVIDIA VP Justin Boitano shared that Anthropic and NVIDIA have integrated the CNCF-contributed **OpenShell** secure runtime with self-hosted **Claude Managed Agents** to give regulated enterprises granular control over agent permissions. NVIDIA also reported that its **Groq 3 LPX** rack architecture (with 128GB on-chip SRAM) can accelerate agent safety and security models by up to 20x, with CrowdStrike announcing it is evaluating Groq 3 LPX for its SafeMind models and integrating Falcon Guardian with OpenShell.",
+      "key_points_en": [
+        "Anthropic and NVIDIA demonstrated OpenShell (contributed to CNCF) integrated with self-hosted Claude Managed Agents for enterprise permission control.",
+        "NVIDIA states **Groq 3 LPX** with 128GB on-chip SRAM accelerates agent safety and security model inference by up to 20x over existing systems.",
+        "CrowdStrike is evaluating Groq 3 LPX for SafeMind security models and has integrated Falcon Guardian with OpenShell."
+      ],
+      "importance_reason_en": "Connects Anthropic’s self-hosted agent offering and CrowdStrike’s security stack with NVIDIA’s OpenShell and Groq 3 LPX runtime.",
+      "published_at": "2026-12-01T22:23:50+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:06+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "related_event_ids": [
+        "nvidia-gtc-dc-vera-rtx-pro-groq-lpx-cerebras-20261202",
+        "nvidia-local-ai-openshell-nemotron-4-20261201"
+      ],
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+          "collected_at": "2026-12-02T15:43:06+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
     {
       "id": "elon-musk-spacex-nvidia-kyber-galaxy-20261201",
       "entity_ids": [
@@ -47,6 +720,342 @@
           "content_id": "https://x.com/elonmusk/status/2127767663716040768",
           "url": "https://x.com/elonmusk/status/2127767663716040768",
           "collected_at": "2026-12-01T15:40:50+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-2-1-334-20261202",
+      "entity_ids": [
+        "claude-code"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "api",
+        "pricing",
+        "compatibility"
+      ],
+      "title_zh": "Claude Code 2.1.334 调整 1M 模型默认自动压缩窗口至 400K 并新增模型搜索与 Arm 桌面版支持",
+      "summary_zh": "Claude Code 发布 2.1.334：在 `/model` 超过 25 个模型时新增搜索框，Windows Arm 电脑新增 `/desktop` 与 `claude --desktop` 支持，`/config` 新增 Auto-compact window 配置项并将多数当前 1M 模型的默认自动压缩阈值调整为接近 400K（覆盖 `-p` 与 SDK 运行，第三方提供商或关闭遥测时立即生效）。更新还支持目录级 `REVIEW.md`、`__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__` 提示词分段缓存断点、`cacheWrite5m`/`cacheWrite1h`/`longPrompt` 定价字段、VS Code 会话改动汇总与 Mermaid 渲染，以及 Web 端 Git 提供商限制与单次/Cron 定时任务。",
+      "key_points_zh": [
+        "`/model` 在模型数超过 25 个时支持搜索框；Windows Arm 设备新增 `/desktop` 与 `claude --desktop`；`/config` 可查看并修改 `/autocompact` 窗口大小，多数 1M 模型默认自动压缩阈值调整至约 400K。",
+        "扩展开发与定价配置：`/code-review` 支持上级目录 `REVIEW.md`；Bedrock/Agent Platform/Foundry/Gateway 支持以 `__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__` 设独立缓存断点；`modelPricing` 与 `gateway pricing.overrides` 新增 5 分钟/1 小时缓存写入及 Haiku 5.5 长提示定价键；Mod 窗格支持 `placement: \"full\"` 全屏与自托管编排器 `--health-host 127.0.0.1`。",
+        "VS Code 扩展新外观新增会话改动行数统计与 Review Session Changes 命令、队列消息编辑/立即发送、Mermaid 图表渲染、选中文本引用追问（Quote / Side question）以及自动随消息附带当前打开文件路径。",
+        "Web 与 Slack 端：Team/Enterprise 所有者可限制可关联的 Git 提供商及账号，云端定时任务新增 One-time 与 Custom cron 频率，并移除未连接 Claude Tag 的旧版 Slack 应答。"
+      ],
+      "importance_reason_zh": "调整 1M 长上下文模型默认自动压缩阈值、新增系统提示词缓存断点及多项 IDE、Web 与定价扩展能力。",
+      "title_en": "Claude Code 2.1.334 sets default 400K auto-compact on 1M models and adds /model search and Windows Arm desktop",
+      "summary_en": "Claude Code 2.1.334 adjusts default per-model auto-compact windows to near 400K on most current 1M models (including `-p` and SDK runs), adds a search box to `/model` when listing >25 models, brings `/desktop` and `claude --desktop` to Windows Arm, and adds an Auto-compact window setting in `/config`. It also introduces folder-level `REVIEW.md` support, `__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__` cache breakpoints, `cacheWrite5m`/`cacheWrite1h`/`longPrompt` pricing keys, VS Code Mermaid/session-change review tools, and Web Git-provider restrictions and custom cron schedules.",
+      "key_points_en": [
+        "Adds `/model` search (>25 models), `/desktop` and `claude --desktop` on Windows Arm, `/config` Auto-compact window controls, and a ~400K default auto-compact window for most 1M models.",
+        "Adds parent-folder `REVIEW.md` support in `/code-review`, `__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__` cache breakpoints across Bedrock/Foundry/gateways, `cacheWrite5m`/`cacheWrite1h`/`longPrompt` pricing keys, fullscreen mod panes (`placement: \"full\"`), and `--health-host` for self-hosted runners.",
+        "VS Code’s new look adds session changed-line counters with Review Session Changes, queued-message edit/send controls, Mermaid diagram rendering, Quote/Side question actions, and automatic active-file attachment.",
+        "Claude Code on the web adds organization Git-provider allowlisting and one-time/custom cron schedules, while Claude Tag removes legacy unlinked Slack answers."
+      ],
+      "importance_reason_en": "Brings major context-compaction defaults for 1M models, cache-breakpoint controls, Windows Arm desktop support, and broad IDE/web enhancements.",
+      "published_at": "2026-12-01T22:18:52+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:02+00:00",
+      "updated_at": "2026-12-03T00:18:00+08:00",
+      "related_event_ids": [
+        "claude-code-2-1-333-20261130"
+      ],
+      "sources": [
+        {
+          "source_id": "claude-code-changelog",
+          "content_id": "https://code.claude.com/docs/en/changelog#2-1-334",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-334",
+          "collected_at": "2026-12-02T15:43:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtc-dc-vera-rtx-pro-groq-lpx-cerebras-20261202",
+      "entity_ids": [
+        "nvidia",
+        "grok"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "capability",
+        "availability"
+      ],
+      "title_zh": "NVIDIA 在 GTC D.C. 推出 Vera RTX PRO 服务器、Groq 3 LPX 机架、Cerebras 推理合作及太空计算平台",
+      "summary_zh": "NVIDIA 超大规模与高性能计算副总裁 Ian Buck 在 GTC Washington, D.C. 主题演讲中发布多项核心算力与推理基础设施：推出专为智能体工具与数据处理设计的 **NVIDIA Vera RTX PRO Server**（双 Vera CPU + 8 颗 Blackwell RTX GPU）、现已出货的 **NVIDIA Groq 3 LPX**（将智能体安全决策延迟从 1 秒压至 50 毫秒）、与 **Cerebras** 达成由 NVIDIA Dynamo 编排的分布式推理合作、交付周期缩短至最快 14 天的液冷 **DSX POD**（由 Foxconn 休斯顿工厂首批制造），以及携手 SpaceX 打造、拟于 2027 年发射入轨的 **NVIDIA Kyber Galaxy** 与 **NVIDIA Space Computing Platform** 和聚变仿真库 **cuPlasma**。",
+      "key_points_zh": [
+        "推出 **NVIDIA Vera RTX PRO Server**（配备 2 颗 Vera CPU 与 8 颗 Blackwell RTX GPU，面向智能体工具调用与数据加速）；**NVIDIA Groq 3 LPX** 现已出货，用于超低延迟智能体安全推理（将安全决策延迟从 1 秒降至 50 毫秒）。",
+        "宣布与 **Cerebras** 合作加速智能体推理，通过 **NVIDIA Dynamo** 软件在 Cerebras 与 NVIDIA 系统间协同拆分推理工作负载。",
+        "公布模块化 **DSX POD**（含 7 台液冷 Vera Rubin 机架，可在无水干冷下运行、借助 MaxLPS 节能约 30%，部署周期由 6 个月缩至最快 14 天，Foxconn 休斯顿园区首批投产）；披露 Vera Rubin 现已每月出货超 1,000 台机架。",
+        "正式发布 **NVIDIA Space Computing Platform**（结合与 SpaceX 联合改造、将于 2027 年发射的 **Kyber Galaxy** Vera Rubin NVL72 太空超算及 GeoNeMo/cuGeo/cuRF）以及面向 DOE Genesis 聚变研究的 **cuPlasma** 库。"
+      ],
+      "importance_reason_zh": "NVIDIA 集中发布面向智能体低延迟推理、工具执行与太空计算的新一代服务器、Groq 3 LPX 机架及跨架构推理合作。",
+      "title_en": "NVIDIA unveils Vera RTX PRO Server, shipping Groq 3 LPX, Cerebras inference partnership, and Space Computing Platform at GTC D.C.",
+      "summary_en": "At GTC Washington, D.C., NVIDIA VP Ian Buck unveiled the **NVIDIA Vera RTX PRO Server** (two Vera CPUs and eight Blackwell RTX GPUs for agent tools and data), **NVIDIA Groq 3 LPX** (now shipping, cutting agent security decisions from 1 second to 50 ms), a disaggregated agentic inference partnership with **Cerebras** using **NVIDIA Dynamo**, modular **DSX POD** containers (first built by Foxconn in Houston, cutting deployment to 14 days), and the **NVIDIA Space Computing Platform** pairing SpaceX-redesigned **Kyber Galaxy** Vera Rubin NVL72 orbital systems (launching 2027) with GeoNeMo and the new **cuPlasma** library.",
+      "key_points_en": [
+        "Introduces **NVIDIA Vera RTX PRO Server** (2 Vera CPUs + 8 Blackwell RTX GPUs for agent tools and data) and confirms **NVIDIA Groq 3 LPX** is shipping, reducing agent security decision latency from 1s to 50ms.",
+        "Announces a partnership with **Cerebras** where **NVIDIA Dynamo** splits agentic inference workloads across Cerebras and NVIDIA systems.",
+        "Details **DSX POD** (7 liquid-cooled Vera Rubin racks, dry-cooler capable, ~30% power savings via MaxLPS, 14-day deployment, first built by Foxconn in Houston) alongside Vera Rubin production exceeding 1,000 racks/month.",
+        "Unveils the **NVIDIA Space Computing Platform** (pairing the 2027-launching **Kyber Galaxy** orbital Vera Rubin NVL72 system redesigned with SpaceX with GeoNeMo/cuGeo/cuRF) and the **cuPlasma** library for fusion research."
+      ],
+      "importance_reason_en": "Major hardware, ultra-low-latency inference, and cross-vendor disaggregated serving announcements for agentic and orbital AI.",
+      "published_at": "2026-12-01T22:12:59+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:06+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "related_event_ids": [
+        "elon-musk-spacex-nvidia-kyber-galaxy-20261201"
+      ],
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+          "collected_at": "2026-12-02T15:43:06+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-targeted-org-model-rules-closing-20261202",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "compatibility"
+      ],
+      "title_zh": "GitHub Copilot 宣布终止定向组织模型规则预览，2027 年 1 月 12 日正式下线",
+      "summary_zh": "GitHub 宣布关闭 `github.com` 与 `GHE.com` 上 Copilot Business 和 Copilot Enterprise 的定向组织模型规则（targeted organization model rules）预览。自 2026 年 12 月 1 日起，尚未使用该功能的企业已无法新启用；2027 年 1 月 12 日将彻底移除该功能并自动把现有规则迁移为各组织独立的模型启用或禁用设置。已启用企业团队模式（enterprise teams mode）预览的客户当前规则已不生效且无需操作。",
+      "key_points_zh": [
+        "2026 年 12 月 1 日起，未启用定向组织模型规则的企业无法再开始使用该预览功能。",
+        "2027 年 1 月 12 日正式停止支持并移除全部规则，GitHub 将按既有规则把模型自动迁移为对应组织级 Enabled/Disabled 设置以保障访问不中断。",
+        "使用企业团队模式预览的企业其定向规则现已不生效，若在该日期前关闭团队模式可自行迁移旧规则。"
+      ],
+      "importance_reason_zh": "涉及 Copilot Business 与 Enterprise 组织级模型访问控制策略的正式下线与迁移时间表。",
+      "title_en": "GitHub Copilot ends preview of targeted organization model rules with January 12, 2027 removal",
+      "summary_en": "GitHub announced the shutdown of the targeted organization model rules preview for Copilot Business and Copilot Enterprise on `github.com` and `GHE.com`. As of December 1, 2026, enterprises not already using targeted rules can no longer adopt them; on January 12, 2027, GitHub will migrate remaining rules to per-organization settings and remove the feature.",
+      "key_points_en": [
+        "Effective December 1, 2026, enterprises not already using targeted model rules can no longer start using them.",
+        "On January 12, 2027, GitHub will migrate remaining rules into organization-level Enabled/Disabled model settings and delete all targeted rules.",
+        "Enterprises on the enterprise teams mode preview are unaffected unless they turn off teams mode before January 12, 2027."
+      ],
+      "importance_reason_en": "Establishes the deprecation and automatic migration timeline for enterprise Copilot model policy rules.",
+      "published_at": "2026-12-01T22:10:45+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:06+00:00",
+      "updated_at": "2026-12-03T00:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+          "collected_at": "2026-12-02T15:43:06+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-aws-vera-rubin-ec2-ga-amazon-ergo-20261202",
+      "entity_ids": [
+        "nvidia"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "model_release",
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "NVIDIA Vera Rubin 正式上线 Amazon EC2 P7 实例，AWS 同步发布开源模型 Amazon Ergo",
+      "summary_zh": "NVIDIA 与 AWS 在 re:Invent 联合宣布，搭载 **NVIDIA Vera Rubin** 平台（含 Vera Rubin NVL72）的 **Amazon EC2 P7-VeraRubin UltraServers** 与 **P7-Rubin 实例** 正式全面可用（GA），GPU 算力分别较上代 P6e-GB300 提升 2.3 倍、较 P6-B300 提升 2.6 倍。同时，AWS 宣布推出面向软件工程与智能体的新前沿开放权重模型 **Amazon Ergo**（首发支持 vLLM 与 SGLang，NVIDIA 实测其在 Vera Rubin 上高交互场景性能达 GB300 的 10 倍）；双方亦推进 NVIDIA Dynamo 接入 Amazon SageMaker HyperPod Inference，并将 AWS Cedar 策略语言整合进 NVIDIA OpenShell 沙箱。",
+      "key_points_zh": [
+        "**Amazon EC2 P7-VeraRubin UltraServers**（GPU 算力达 P6e-GB300 的 2.3x）与 **P7-Rubin 实例**（达 P6-B300 的 2.6x）现已全面可用，面向多万亿参数 MoE 与长上下文推理训练。",
+        "AWS 发布新前沿开放权重模型 **Amazon Ergo**，面向软件工程与智能体工作流，首发适配 vLLM 与 SGLang，NVIDIA 初测其在 Vera Rubin 上高交互性能较 GB300 提升 10 倍。",
+        "Amazon SageMaker HyperPod Inference 新增支持 NVIDIA Dynamo 实现分离式推理与 KV-cache 优化，Nemotron 3.5 Super VL 上线 SageMaker JumpStart；双方正推动将开源策略语言 Cedar 集成至 NVIDIA OpenShell。"
+      ],
+      "importance_reason_zh": "Vera Rubin 首次在公有云全面商用，并同步伴随 AWS 开源新模型 Amazon Ergo 与 Dynamo/OpenShell 云端深度集成。",
+      "title_en": "NVIDIA Vera Rubin reaches GA on Amazon EC2 P7 instances alongside AWS’s open-weight Amazon Ergo model",
+      "summary_en": "NVIDIA and AWS announced at re:Invent that **Amazon EC2 P7-VeraRubin UltraServers** (2.3x the GPU compute of P6e-GB300) and **P7-Rubin instances** (2.6x P6-B300) are now generally available. AWS also unveiled **Amazon Ergo**, a new frontier open-weight model for software engineering and agentic workloads supported at launch by vLLM and SGLang (with NVIDIA reporting 10x higher high-interactivity performance on Vera Rubin vs. GB300), while both companies integrated NVIDIA Dynamo with SageMaker HyperPod Inference and began integrating AWS’s Cedar policy language into NVIDIA OpenShell.",
+      "key_points_en": [
+        "**Amazon EC2 P7-VeraRubin UltraServers** (2.3x P6e-GB300 compute) and **P7-Rubin instances** (2.6x P6-B300 compute) are now GA for multitrillion-parameter MoE training and long-context inference.",
+        "AWS introduced **Amazon Ergo**, a frontier open-weight model for software engineering and agents supported at launch in vLLM and SGLang (NVIDIA reports 10x high-interactivity speedup on Vera Rubin over GB300).",
+        "Amazon SageMaker HyperPod Inference now supports NVIDIA Dynamo, Nemotron 3.5 Super VL is available on SageMaker JumpStart, and AWS and NVIDIA are integrating Cedar into OpenShell."
+      ],
+      "importance_reason_en": "Marks general cloud availability of Vera Rubin on AWS and introduces the open-weight Amazon Ergo model.",
+      "published_at": "2026-12-01T18:00:22+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:06+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "collected_at": "2026-12-02T15:43:06+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-cellgemma-open-model-20261202",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability",
+        "availability"
+      ],
+      "title_zh": "Google DeepMind 开源基于 Gemma 4 E4B 的细胞反应预测模型 CellGemma",
+      "summary_zh": "Google DeepMind 官方博客与 CEO Demis Hassabis 宣布以开放 Apache 许可推出下一代开源生物基础模型 **CellGemma**。该模型基于 **Gemma 4 E4B** 架构、在超过 5.64 亿个细胞状态上训练，体积仅为去年 27B 模型的六分之一，可在单张现代工作站 GPU 上本地运行大规模虚拟药物与基因扰动筛选。Google DeepMind 表示其在全部 32 项基因活性变化预测基准上超越群体均值，并在实验室概念验证中成功筛选出能提升甲状腺癌细胞表面 GPNMB 表达、使其对 CAR-T 免疫疗法重新敏感的候选药物。",
+      "key_points_zh": [
+        "CellGemma 基于 Gemma 4 E4B 构建、使用逾 5.64 亿个细胞状态训练，并以开放 Apache 许可向研究社区开源，可在单张工作站 GPU 本地运行。",
+        "模型内置约 2 万个完整人类基因专用词元及分子/蛋白网络生物上下文，支持同时预测小分子药物、细胞因子、CRISPR 基因扰动与真实患者肿瘤治疗反应。",
+        "据官方公布，CellGemma 体积仅为去年 27B 模型的 1/6，在全部 32 项基因活性变化预测基准上优于群体均值，并在 CAR-T 靶点 GPNMB 实验室验证中成功筛出增敏药物。"
+      ],
+      "importance_reason_zh": "Google DeepMind 将 Gemma 4 扩展至轻量级开源生命科学基础模型，可本地部署并已获湿实验验证。",
+      "title_en": "Google DeepMind open-sources CellGemma on Gemma 4 E4B for cellular response prediction",
+      "summary_en": "Google DeepMind and CEO Demis Hassabis introduced **CellGemma**, an open biological foundation model built on **Gemma 4 E4B** and released under an Apache open license. Trained on over 564 million cell states—at one-sixth the size of last year’s 27B model—CellGemma runs large-scale virtual chemical and genetic screens on a single workstation GPU, outperformed population-average baselines across all 32 evaluation benchmarks (vendor-reported), and identified lab-validated drugs that sensitize low-antigen tumor cells to GPNMB CAR-T immunotherapy.",
+      "key_points_en": [
+        "Built on Gemma 4 E4B and trained on 564M+ cell states, released under an open Apache license for single-GPU workstation virtual screening.",
+        "Uses nearly 20,000 dedicated whole-gene tokens plus molecular and protein-network context across small molecules, cytokines, CRISPR perturbations, and tumor treatments.",
+        "Reportedly beats population averages across all 32 gene-activity benchmarks and identified lab-validated drug candidates boosting CAR-T killing via GPNMB expression."
+      ],
+      "importance_reason_en": "Extends the Gemma 4 family with an open-license, workstation-scale biomedical foundation model backed by wet-lab proof-of-concept.",
+      "published_at": "2026-12-01T17:01:46+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:45:00+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-official",
+          "content_id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "collected_at": "2026-12-02T15:45:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "demis-hassabis-x",
+          "content_id": "https://x.com/demishassabis/status/2127850794989109276",
+          "url": "https://x.com/demishassabis/status/2127850794989109276",
+          "collected_at": "2026-12-02T16:10:07+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "google-antigravity-scientific-literature-20261202",
+      "entity_ids": [
+        "google",
+        "antigravity"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "capability"
+      ],
+      "title_zh": "Google Antigravity 科学文献插件推出 Dataset Curator 与 Citation Checker 溯源定制功能",
+      "summary_zh": "Google DeepMind 为科研智能体工作台 **Google Antigravity** 的 Scientific Literature 插件推出两项强调严格溯源与可验证性的新定制功能：**Dataset Curator**（配合交互式 Curated Dataset Viewer，可并行从论文正文、图表与 Excel 附表中提取定量与定性数据，点击单元格直接跳转原文高亮边界框，并导出 CSV/XLSX）和 **Citation Checker**（核验参考文献条目与正文引用逻辑一致性，排查幻觉引用），同时改进 Paper Finder 开放获取检索能力。官方在 12 组手工标注基准（1,036 篇论文）上评测显示，Gemini 4 Carbon 取得 0.65 F1（约 $1.05/篇），Gemini 4 Neon 取得 0.63 F1（约 $0.38/篇）。",
+      "key_points_zh": [
+        "新增 **Dataset Curator**：跨论文正文、图表及多标签页 `.xlsx`/`.cif` 附表提取结构化数据，内置确定性溯源校验与 Curated Dataset Viewer，支持点击单元格定位原文高亮框并导出 CSV/Excel。",
+        "新增 **Citation Checker**：对照权威数据库核查文献书目并校验引用论文是否真正支持正文论断，辅助识别幻觉参考文献与无依据归属。",
+        "升级 **Paper Finder** 技能以更稳定地获取开放获取 PDF/XML 及补充材料；在 12 组（1,036 篇论文）基准评测中，Gemini 4 Carbon 达 0.65 F1（约 $1.05/篇），Gemini 4 Neon 达 0.63 F1（约 $0.38/篇）（官方测试数据）。"
+      ],
+      "importance_reason_zh": "Google Antigravity 深化科研文献工作流的可溯源数据提取与自动引文审计能力，并公布 Gemini 4 Carbon/Neon 科研基准表现。",
+      "title_en": "Google Antigravity adds provenance-verified Dataset Curator and Citation Checker to Scientific Literature plugin",
+      "summary_en": "Google DeepMind introduced two new customizations in the **Google Antigravity** Scientific Literature plugin: **Dataset Curator** (paired with an interactive Curated Dataset Viewer that extracts data across papers, figures, and Excel supplements with deterministic bounding-box provenance and CSV/XLSX export) and **Citation Checker** (auditing bibliography entries and verifying whether cited papers support in-text claims), alongside improvements to the **Paper Finder** skill. Across 12 manually curated benchmarks covering 1,036 papers, DeepMind reported 0.65 F1 (~$1.05/paper) with Gemini 4 Carbon and 0.63 F1 (~$0.38/paper) with Gemini 4 Neon.",
+      "key_points_en": [
+        "**Dataset Curator** extracts structured measurements across prose, figures, PDF tables, and `.xlsx`/`.cif` supplements with deterministic provenance checks and clickable bounding-box highlighting in Curated Dataset Viewer.",
+        "**Citation Checker** verifies bibliography entries against authoritative databases and audits whether cited sources logically support in-text claims to catch hallucinated references.",
+        "Upgrades **Paper Finder** retrieval across open repositories; on 12 benchmarks (1,036 papers), DeepMind reported 0.65 F1 (~$1.05/paper) for Gemini 4 Carbon and 0.63 F1 (~$0.38/paper) for Gemini 4 Neon."
+      ],
+      "importance_reason_en": "Expands Google Antigravity’s scientific research capabilities with deterministic provenance checking and cost/accuracy benchmarks on Gemini 4 models.",
+      "published_at": "2026-12-01T16:58:29+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:45:00+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "related_event_ids": [
+        "google-antigravity-mass-spec-skills-20261124"
+      ],
+      "sources": [
+        {
+          "source_id": "google-official",
+          "content_id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "collected_at": "2026-12-02T15:45:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-aws-20261202",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "api",
+        "availability",
+        "capability"
+      ],
+      "title_zh": "OpenAI 发布网络安全模型 GPT-6.2 Cyber，并携手 AWS 提供最高 2500 万美元专项积分资助",
+      "summary_zh": "OpenAI 在 AWS re:Invent 期间宣布扩大与 AWS 的合作，并推出新模型 **GPT-6.2 Cyber**。OpenAI 称该模型具备更强的网络安全能力与更高的 token 利用效率；符合条件的客户可通过 OpenAI API、Codex 以及 Amazon Bedrock 获得 GPT-6.2 Cyber 的早期访问权限（延续目前已在 Bedrock 通过 Daybreak Red 提供的 GPT-6 Cyber 及通过 Daybreak Blue 提供的 GPT-6 Sol、GPT-6 Luna）。此外，OpenAI 将资助最高 2500 万美元 AWS Credits 用于关键基础服务行业的网络安全用例，并与 AWS 联合提供前沿部署工程支持。",
+      "key_points_zh": [
+        "推出 **GPT-6.2 Cyber**，官方称其拥有领先的网络安全能力与更高的 token 效率；符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 获得早期访问。",
+        "在 Amazon Bedrock 上延续现有合作布局，目前符合条件的 AWS 客户已可通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 与 GPT-6 Luna。",
+        "OpenAI 将为主题基础服务领域的网络安全应用资助最高 2500 万美元 AWS Credits，并与 AWS 团队联合交付前沿部署工程服务。"
+      ],
+      "importance_reason_zh": "OpenAI 发布新一代专用网络安全模型 GPT-6.2 Cyber 并扩大与 AWS Bedrock、Codex 的分发及千万美元级安全资助。",
+      "title_en": "OpenAI introduces GPT-6.2 Cyber and expands AWS partnership with up to $25M in security credits",
+      "summary_en": "At AWS re:Invent, OpenAI announced an expanded AWS partnership alongside **GPT-6.2 Cyber**, a new model OpenAI says delivers stronger cybersecurity capabilities and more efficient token usage. Eligible customers gain early access via the OpenAI API, Codex, and Amazon Bedrock—building on existing Bedrock access to GPT-6 Cyber (via Daybreak Red) and GPT-6 Sol and GPT-6 Luna (via Daybreak Blue). OpenAI is also funding up to $25 million in AWS credits for cybersecurity in essential-services sectors and launching a joint forward-deployed engineering offering.",
+      "key_points_en": [
+        "Introduces **GPT-6.2 Cyber** (vendor-described as bringing stronger cybersecurity performance and higher token efficiency) with early access via OpenAI API, Codex, and Amazon Bedrock.",
+        "Builds on existing Amazon Bedrock availability of GPT-6 Cyber (Daybreak Red) and GPT-6 Sol and GPT-6 Luna (Daybreak Blue) for eligible AWS customers.",
+        "Commits up to $25M in AWS credits for essential-services cyber defense alongside a joint forward-deployed engineering offering."
+      ],
+      "importance_reason_en": "Releases a dedicated GPT-6.2 Cyber model across OpenAI API, Codex, and Amazon Bedrock with $25M in ecosystem credits.",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "date_precision": "datetime",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:00+00:00",
+      "updated_at": "2026-12-03T00:13:00+08:00",
+      "related_event_ids": [
+        "daybreak-red-aws-govcloud",
+        "gpt-6-cyber"
+      ],
+      "sources": [
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/openai-aws-reinvent-2026",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "collected_at": "2026-12-02T15:43:00+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-x",
+          "content_id": "https://x.com/OpenAI/status/2127923202923860274",
+          "url": "https://x.com/OpenAI/status/2127923202923860274",
+          "collected_at": "2026-12-02T16:10:06+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-x",
+          "content_id": "https://x.com/OpenAI/status/2127922309256388620",
+          "url": "https://x.com/OpenAI/status/2127922309256388620",
+          "collected_at": "2026-12-02T16:10:06+00:00",
           "material_scope": "partial_text"
         }
       ]
@@ -812,6 +1821,49 @@
           "url": "https://siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
           "collected_at": "2026-12-01T15:29:03+00:00",
           "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-amazon-ergo-preview-20261201",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "preview",
+      "topics": [
+        "model_release",
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "Kiro 开始向付费与企业用户灰度开放 Amazon Ergo 预览（1M 上下文、1.2x Credit 倍率）",
+      "summary_zh": "Kiro 宣布开始在各端向 Pro、Pro+、Pro Max、Power 订阅用户及 Kiro Enterprise 用户灰度推出 **Amazon Ergo** 预览支持。该前沿开放权重模型主打软件工程与智能体工作流，具备 1M 上下文窗口及 **1.2x** credit 消耗倍率；Preview 期间仅提供实验性有限访问，且推理仅在美国区域运行。",
+      "key_points_zh": [
+        "面向 Kiro Pro、Pro+、Pro Max、Power 与 Enterprise 用户在 IDE、CLI、Crew 与 Web 端逐步开放 Amazon Ergo（Preview 实验支持）。",
+        "拥有 1M 上下文窗口，按 **1.2x** credit 倍率计费，且推理仅在美国地理区域运行。"
+      ],
+      "importance_reason_zh": "在 Kiro 中正式接入 AWS 新发布的开放权重模型 Amazon Ergo 并明确适用套餐、1.2x 倍率与美国区域限制。",
+      "title_en": "Kiro begins rolling out Amazon Ergo preview with 1M context and 1.2x credit multiplier",
+      "summary_en": "Kiro began rolling out **Amazon Ergo** in Preview across Kiro clients for Pro, Pro+, Pro Max, Power, and Kiro Enterprise users. Described as a frontier open-weight model suited to software engineering and agentic workflows, Amazon Ergo features a 1M context window, carries a **1.2x** credit multiplier, and runs inference exclusively in the US geography with limited experimental access during Preview.",
+      "key_points_en": [
+        "Rolls out in experimental Preview across Kiro IDE, CLI, Crew, and Web for Pro, Pro+, Pro Max, Power, and Enterprise tiers.",
+        "Provides a 1M context window at a **1.2x** credit multiplier, with inference restricted to the US geography."
+      ],
+      "importance_reason_en": "Brings AWS’s newly unveiled Amazon Ergo model into Kiro with explicit tier eligibility, credit multiplier, and region constraints.",
+      "published_at": "2026-12-01",
+      "date_precision": "date",
+      "date_kind": "published",
+      "first_collected_at": "2026-12-02T15:43:04+00:00",
+      "updated_at": "2026-12-03T00:18:00+08:00",
+      "related_event_ids": [
+        "nvidia-aws-vera-rubin-ec2-ga-amazon-ergo-20261202"
+      ],
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/models/amazon-ergo-preview",
+          "url": "https://kiro.dev/changelog/models/amazon-ergo-preview",
+          "collected_at": "2026-12-02T15:43:04+00:00",
+          "material_scope": "partial_text"
         }
       ]
     }

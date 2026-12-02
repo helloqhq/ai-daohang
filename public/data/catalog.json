@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "c6d78874b39f0bfb",
+  "snapshot_id": "1a9a208767400175",
   "entities": [
     {
       "id": "openai",
@@ -2345,6 +2345,32 @@
       "feed_verified_at": "2026-10-21",
       "subscription_note": "已从官方 AI 分类页的 RSS 反链核实原生订阅，提供文章正文、原始链接和发布时间；补充原有黄仁勋署名文章渠道，首次按默认 72 小时采集，不代表覆盖 NVIDIA 全部产品渠道。",
       "subscription_note_en": "The native feed is linked from NVIDIA’s official AI category page and supplies article text, original links and publication dates. It complements the existing Jensen Huang byline feed. Initial collection uses the default 72-hour window and does not cover every NVIDIA product channel."
+    },
+    {
+      "id": "discovery-loop-blog",
+      "name": "Discovery Loop 官方博客",
+      "name_en": "Discovery Loop Blog",
+      "entity_ids": [
+        "discovery-loop"
+      ],
+      "url": "https://www.discoveryloop.com/blog/",
+      "platform": "web",
+      "enabled": true,
+      "verification": "verified",
+      "verification_url": "https://www.discoveryloop.com/blog/",
+      "capabilities": {
+        "list": true,
+        "text": false,
+        "captions": false,
+        "complete_window": false
+      },
+      "adapter": "rss",
+      "feed_provider": "native",
+      "feed_url": "https://www.discoveryloop.com/blog/feed.xml",
+      "feed_checked_at": "2026-12-02",
+      "feed_verified_at": "2026-12-02",
+      "subscription_note": "已从 Discovery Loop 官方博客页 RSS 反链核实原生订阅，提供摘要、原始链接和发布时间；首次按默认 72 小时窗口采集。",
+      "subscription_note_en": "Native RSS feed linked from the official Discovery Loop blog page, providing summaries, canonical links and publication dates. Collected within the default 72-hour window."
     }
   ],
   "people": [

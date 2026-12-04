@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-04",
   "plans": [
     {
       "id": "gpt-6-astra",
@@ -517,8 +517,30 @@
       "note_zh": "国际站美元定价；缓存存储当前限时免费，国内智谱站和 Coding Plan 单独计费。",
       "note_en": "International USD rates. Cache storage is temporarily free; the mainland platform and Coding Plan use separate billing.",
       "source_url": "https://docs.z.ai/guides/overview/pricing",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-10-05"
+    },
+    {
+      "id": "glm-5-4",
+      "category": "api",
+      "provider": "Z.AI",
+      "name": "GLM-5.4",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cached": 0.26,
+        "cache_write": null
+      },
+      "scope_zh": "Z.AI 国际 API · 1M 上下文",
+      "scope_en": "Z.AI international API · 1M context",
+      "note_zh": "2026-12-04 复核 Z.AI 官方定价页：GLM-5.4 国际站标准价输入 $1.40、输出 $4.40、缓存读取 $0.26 / 百万 tokens，缓存存储限时免费（未列缓存写入费，不视为免费）。国内智谱站与 Coding Plan 单独计费。",
+      "note_en": "Verified on Z.AI's official pricing page on 2026-12-04: GLM-5.4 international API rates are $1.40 input, $4.40 output, and $0.26 cached input per million tokens, with cached input storage temporarily free (cache write is not listed and not assumed free). Mainland China billing and Coding Plan bill separately.",
+      "source_url": "https://docs.z.ai/guides/overview/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04"
     },
     {
       "id": "glm-5-3-flash",
@@ -539,7 +561,7 @@
       "note_zh": "国际站美元定价；缓存存储当前限时免费，国内智谱站和 Coding Plan 单独计费。",
       "note_en": "International USD rates. Cache storage is temporarily free; the mainland platform and Coding Plan use separate billing.",
       "source_url": "https://docs.z.ai/guides/overview/pricing",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-10-05"
     },
     {
@@ -583,7 +605,7 @@
       "note_zh": "官方标为永久五折后的价格；输入超过 512K 时输入 $0.60、输出 $2.40、缓存读取 $0.12。Priority 为标准价的 1.5 倍。",
       "note_en": "Official permanent 50%-discount rates. Above 512K: input $0.60, output $2.40, cache reads $0.12. Priority costs 1.5× Standard.",
       "source_url": "https://platform.minimax.io/docs/pricing/overview",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-10-05",
       "offers": [
         {
@@ -595,7 +617,7 @@
             "MiniMax M3"
           ],
           "source_url": "https://platform.minimax.io/docs/pricing/overview",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-12-04",
           "conditions_zh": "官方标为永久五折后的价格；输入超过 512K 时输入 $0.60、输出 $2.40、缓存读取 $0.12。Priority 为标准价的 1.5 倍。",
           "conditions_en": "Official permanent 50%-discount rates. Above 512K: input $0.60, output $2.40, cache reads $0.12. Priority costs 1.5× Standard.",
           "eligibility_zh": "Standard 输入不超过 512K；其他阶梯另计",
@@ -609,6 +631,28 @@
           }
         }
       ]
+    },
+    {
+      "id": "minimax-m4",
+      "category": "api",
+      "provider": "MiniMax",
+      "name": "MiniMax M4",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 0.8,
+        "output": 3.1,
+        "cached": 0.05,
+        "cache_write": null
+      },
+      "scope_zh": "统一价格 · 1M 上下文 · 多模态旗舰",
+      "scope_en": "Flat rate · 1M context · multimodal flagship",
+      "note_zh": "官方定价页列示统一标准价：输入 $0.80、输出 $3.10、缓存读取 $0.05 / 百万 tokens（未列缓存写入价，不视为免费）。支持 1M 上下文与原生多模态理解，同步纳入全部 M Plan 档位（在 Go / Explore / Build 仅计入周额度，不消耗 5 小时额度）。",
+      "note_en": "Official pricing lists flat rates of $0.80 input, $3.10 output, and $0.05 prompt-cache read per million tokens (cache write is not listed and not assumed free). Supports a 1M-token context window and native multimodal understanding, and is included across all M Plan tiers (counting only toward the weekly limit on Go, Explore, and Build).",
+      "source_url": "https://platform.minimax.io/docs/pricing/overview",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04"
     },
     {
       "id": "minimax-m3-1-flash",
@@ -629,7 +673,7 @@
       "note_zh": "官方定价页列出单一费率，未给出上下文档位或 Priority 价。M3.1 Flash 已通过 MiniMax API、M Plan 与 MiniMax Code 提供，模型权重将稍后发布。",
       "note_en": "The official pricing page lists a single rate with no context-tier or Priority pricing. M3.1 Flash is available through the MiniMax API, M Plan and MiniMax Code; model weights will be released later.",
       "source_url": "https://platform.minimax.io/docs/pricing/overview",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-10-19"
     },
     {
@@ -711,11 +755,11 @@
       },
       "scope_zh": "已停止新购；旧订阅可按历史条件续订",
       "scope_en": "Closed to new purchases; legacy renewal terms apply",
-      "note_zh": "此前记录的标准月费为 $22，仅作历史参考；本轮未重新确认旧档位结算价，当前价格待核验。旧账号按自身原价与历史优惠续订。保持自动续费可保留原权益；关闭后不可重新开启，且旧档之间不可升降档。升级 M Plan 后不能回到 Token Plan，历史 ∞ 与 150% 周额度等优惠不再适用。 2026-11-17 复核：迁移通知页仍确认上述续订、升降档与升级规则；旧档位结算价仍仅在需登录页面展示，保持待核验。  2026-11-21 复核：官方页重申 Token Plan 已停止新购，存量用户可按原价继续自动续订；旧档位结算价仍未重列，保持待核验。 2026-11-26 复核：官方迁移通知再次确认 Token Plan 停止新购；存量订阅保持自动续费即可按原价与历史权益续订，关闭后不可重新开启。旧档位结算价仍未公开，保持待核验。 2026-12-01 复核：Token Plan 迁移通知仍保持停售与存量自动续订规则，旧档结算价仍未公开。",
-      "note_en": "The previously recorded standard monthly fee was $22, for historical reference only. Numeric legacy checkout prices were not re-established this round and remain pending. Legacy accounts renew at their own original price and discounts. Auto-renewal preserves original benefits; once disabled it cannot be re-enabled, and legacy tiers cannot be upgraded or downgraded. Moving to M Plan is irreversible and removes historical benefits such as ∞ limits and 150% weekly limits. Re-checked on 2026-11-17: the migration notice still confirms the renewal, tier-change and upgrade rules above; legacy checkout prices remain visible only on the login-gated page and stay pending.  Re-checked on 2026-11-21: the official page reaffirms that the Token Plan is closed to new purchases while existing subscribers keep auto-renewal at their original price; legacy tier prices are still not restated and remain pending. Re-checked on 2026-11-26: the official migration notice again confirms that Token Plan is closed to new purchases; existing subscriptions renew at their original price and benefits while auto-renewal remains on, and it cannot be re-enabled once disabled. Legacy tier checkout prices remain unpublished and pending. Re-checked on 2026-12-01: the Token Plan notice continues to maintain closed new sales and auto-renewal rules with unpublished legacy checkout prices.",
+      "note_zh": "此前记录的标准月费为 $22，仅作历史参考；本轮未重新确认旧档位结算价，当前价格待核验。旧账号按自身原价与历史优惠续订。保持自动续费可保留原权益；关闭后不可重新开启，且旧档之间不可升降档。升级 M Plan 后不能回到 Token Plan，历史 ∞ 与 150% 周额度等优惠不再适用。 2026-11-17 复核：迁移通知页仍确认上述续订、升降档与升级规则；旧档位结算价仍仅在需登录页面展示，保持待核验。  2026-11-21 复核：官方页重申 Token Plan 已停止新购，存量用户可按原价继续自动续订；旧档位结算价仍未重列，保持待核验。 2026-11-26 复核：官方迁移通知再次确认 Token Plan 停止新购；存量订阅保持自动续费即可按原价与历史权益续订，关闭后不可重新开启。旧档位结算价仍未公开，保持待核验。 2026-12-01 复核：Token Plan 迁移通知仍保持停售与存量自动续订规则，旧档结算价仍未公开。 2026-12-04 复核 token-plan-notice 确认存量 Token Plan 仍可使用 M4、M3.1 Flash 与 H3 Image（不含 H3 视频）。",
+      "note_en": "The previously recorded standard monthly fee was $22, for historical reference only. Numeric legacy checkout prices were not re-established this round and remain pending. Legacy accounts renew at their own original price and discounts. Auto-renewal preserves original benefits; once disabled it cannot be re-enabled, and legacy tiers cannot be upgraded or downgraded. Moving to M Plan is irreversible and removes historical benefits such as ∞ limits and 150% weekly limits. Re-checked on 2026-11-17: the migration notice still confirms the renewal, tier-change and upgrade rules above; legacy checkout prices remain visible only on the login-gated page and stay pending.  Re-checked on 2026-11-21: the official page reaffirms that the Token Plan is closed to new purchases while existing subscribers keep auto-renewal at their original price; legacy tier prices are still not restated and remain pending. Re-checked on 2026-11-26: the official migration notice again confirms that Token Plan is closed to new purchases; existing subscriptions renew at their original price and benefits while auto-renewal remains on, and it cannot be re-enabled once disabled. Legacy tier checkout prices remain unpublished and pending. Re-checked on 2026-12-01: the Token Plan notice continues to maintain closed new sales and auto-renewal rules with unpublished legacy checkout prices. Re-checked on 2026-12-04: the token-plan-notice confirms active legacy Token Plan accounts can use M4, M3.1 Flash, and H3 Image (excluding H3 video).",
       "source_url": "https://platform.minimax.io/docs/m-plan/token-plan-notice",
       "checked_at": "2026-11-24",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-04",
       "product_id": "minimax-token-plan",
       "product_name": "Token Plan",
       "tier_name": "Plus (legacy)",
@@ -729,7 +773,7 @@
         "https://platform.minimax.io/docs/m-plan/token-plan-notice",
         "https://platform.minimax.io/docs/m-plan/faq"
       ],
-      "models_checked_at": "2026-11-27"
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "minimax-plan-max",
@@ -744,11 +788,11 @@
       },
       "scope_zh": "已停止新购；旧订阅可按历史条件续订",
       "scope_en": "Closed to new purchases; legacy renewal terms apply",
-      "note_zh": "此前记录的标准月费为 $55，仅作历史参考；本轮未重新确认旧档位结算价，当前价格待核验。旧账号按自身原价与历史优惠续订。保持自动续费可保留原权益；关闭后不可重新开启，且旧档之间不可升降档。升级 M Plan 后不能回到 Token Plan，历史 ∞ 与 150% 周额度等优惠不再适用。 2026-11-17 复核：迁移通知页仍确认上述续订、升降档与升级规则；旧档位结算价仍仅在需登录页面展示，保持待核验。  2026-11-21 复核：官方页重申 Token Plan 已停止新购，存量用户可按原价继续自动续订；旧档位结算价仍未重列，保持待核验。 2026-11-26 复核：官方迁移通知再次确认 Token Plan 停止新购；存量订阅保持自动续费即可按原价与历史权益续订，关闭后不可重新开启。旧档位结算价仍未公开，保持待核验。 2026-12-01 复核：Token Plan 迁移通知仍保持停售与存量自动续订规则，旧档结算价仍未公开。",
-      "note_en": "The previously recorded standard monthly fee was $55, for historical reference only. Numeric legacy checkout prices were not re-established this round and remain pending. Legacy accounts renew at their own original price and discounts. Auto-renewal preserves original benefits; once disabled it cannot be re-enabled, and legacy tiers cannot be upgraded or downgraded. Moving to M Plan is irreversible and removes historical benefits such as ∞ limits and 150% weekly limits. Re-checked on 2026-11-17: the migration notice still confirms the renewal, tier-change and upgrade rules above; legacy checkout prices remain visible only on the login-gated page and stay pending.  Re-checked on 2026-11-21: the official page reaffirms that the Token Plan is closed to new purchases while existing subscribers keep auto-renewal at their original price; legacy tier prices are still not restated and remain pending. Re-checked on 2026-11-26: the official migration notice again confirms that Token Plan is closed to new purchases; existing subscriptions renew at their original price and benefits while auto-renewal remains on, and it cannot be re-enabled once disabled. Legacy tier checkout prices remain unpublished and pending. Re-checked on 2026-12-01: the Token Plan notice continues to maintain closed new sales and auto-renewal rules with unpublished legacy checkout prices.",
+      "note_zh": "此前记录的标准月费为 $55，仅作历史参考；本轮未重新确认旧档位结算价，当前价格待核验。旧账号按自身原价与历史优惠续订。保持自动续费可保留原权益；关闭后不可重新开启，且旧档之间不可升降档。升级 M Plan 后不能回到 Token Plan，历史 ∞ 与 150% 周额度等优惠不再适用。 2026-11-17 复核：迁移通知页仍确认上述续订、升降档与升级规则；旧档位结算价仍仅在需登录页面展示，保持待核验。  2026-11-21 复核：官方页重申 Token Plan 已停止新购，存量用户可按原价继续自动续订；旧档位结算价仍未重列，保持待核验。 2026-11-26 复核：官方迁移通知再次确认 Token Plan 停止新购；存量订阅保持自动续费即可按原价与历史权益续订，关闭后不可重新开启。旧档位结算价仍未公开，保持待核验。 2026-12-01 复核：Token Plan 迁移通知仍保持停售与存量自动续订规则，旧档结算价仍未公开。 2026-12-04 复核 token-plan-notice 确认存量 Token Plan 仍可使用 M4、M3.1 Flash 与 H3 Image（不含 H3 视频）。",
+      "note_en": "The previously recorded standard monthly fee was $55, for historical reference only. Numeric legacy checkout prices were not re-established this round and remain pending. Legacy accounts renew at their own original price and discounts. Auto-renewal preserves original benefits; once disabled it cannot be re-enabled, and legacy tiers cannot be upgraded or downgraded. Moving to M Plan is irreversible and removes historical benefits such as ∞ limits and 150% weekly limits. Re-checked on 2026-11-17: the migration notice still confirms the renewal, tier-change and upgrade rules above; legacy checkout prices remain visible only on the login-gated page and stay pending.  Re-checked on 2026-11-21: the official page reaffirms that the Token Plan is closed to new purchases while existing subscribers keep auto-renewal at their original price; legacy tier prices are still not restated and remain pending. Re-checked on 2026-11-26: the official migration notice again confirms that Token Plan is closed to new purchases; existing subscriptions renew at their original price and benefits while auto-renewal remains on, and it cannot be re-enabled once disabled. Legacy tier checkout prices remain unpublished and pending. Re-checked on 2026-12-01: the Token Plan notice continues to maintain closed new sales and auto-renewal rules with unpublished legacy checkout prices. Re-checked on 2026-12-04: the token-plan-notice confirms active legacy Token Plan accounts can use M4, M3.1 Flash, and H3 Image (excluding H3 video).",
       "source_url": "https://platform.minimax.io/docs/m-plan/token-plan-notice",
       "checked_at": "2026-11-24",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-04",
       "product_id": "minimax-token-plan",
       "product_name": "Token Plan",
       "tier_name": "Max (legacy)",
@@ -762,7 +806,7 @@
         "https://platform.minimax.io/docs/m-plan/token-plan-notice",
         "https://platform.minimax.io/docs/m-plan/faq"
       ],
-      "models_checked_at": "2026-11-27"
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "minimax-plan-ultra",
@@ -777,11 +821,11 @@
       },
       "scope_zh": "已停止新购；旧订阅可按历史条件续订",
       "scope_en": "Closed to new purchases; legacy renewal terms apply",
-      "note_zh": "此前记录的标准月费为 $132，仅作历史参考；本轮未重新确认旧档位结算价，当前价格待核验。旧账号按自身原价与历史优惠续订。保持自动续费可保留原权益；关闭后不可重新开启，且旧档之间不可升降档。升级 M Plan 后不能回到 Token Plan，历史 ∞ 与 150% 周额度等优惠不再适用。 2026-11-17 复核：迁移通知页仍确认上述续订、升降档与升级规则；旧档位结算价仍仅在需登录页面展示，保持待核验。  2026-11-21 复核：官方页重申 Token Plan 已停止新购，存量用户可按原价继续自动续订；旧档位结算价仍未重列，保持待核验。 2026-11-26 复核：官方迁移通知再次确认 Token Plan 停止新购；存量订阅保持自动续费即可按原价与历史权益续订，关闭后不可重新开启。旧档位结算价仍未公开，保持待核验。 2026-12-01 复核：Token Plan 迁移通知仍保持停售与存量自动续订规则，旧档结算价仍未公开。",
-      "note_en": "The previously recorded standard monthly fee was $132, for historical reference only. Numeric legacy checkout prices were not re-established this round and remain pending. Legacy accounts renew at their own original price and discounts. Auto-renewal preserves original benefits; once disabled it cannot be re-enabled, and legacy tiers cannot be upgraded or downgraded. Moving to M Plan is irreversible and removes historical benefits such as ∞ limits and 150% weekly limits. Re-checked on 2026-11-17: the migration notice still confirms the renewal, tier-change and upgrade rules above; legacy checkout prices remain visible only on the login-gated page and stay pending.  Re-checked on 2026-11-21: the official page reaffirms that the Token Plan is closed to new purchases while existing subscribers keep auto-renewal at their original price; legacy tier prices are still not restated and remain pending. Re-checked on 2026-11-26: the official migration notice again confirms that Token Plan is closed to new purchases; existing subscriptions renew at their original price and benefits while auto-renewal remains on, and it cannot be re-enabled once disabled. Legacy tier checkout prices remain unpublished and pending. Re-checked on 2026-12-01: the Token Plan notice continues to maintain closed new sales and auto-renewal rules with unpublished legacy checkout prices.",
+      "note_zh": "此前记录的标准月费为 $132，仅作历史参考；本轮未重新确认旧档位结算价，当前价格待核验。旧账号按自身原价与历史优惠续订。保持自动续费可保留原权益；关闭后不可重新开启，且旧档之间不可升降档。升级 M Plan 后不能回到 Token Plan，历史 ∞ 与 150% 周额度等优惠不再适用。 2026-11-17 复核：迁移通知页仍确认上述续订、升降档与升级规则；旧档位结算价仍仅在需登录页面展示，保持待核验。  2026-11-21 复核：官方页重申 Token Plan 已停止新购，存量用户可按原价继续自动续订；旧档位结算价仍未重列，保持待核验。 2026-11-26 复核：官方迁移通知再次确认 Token Plan 停止新购；存量订阅保持自动续费即可按原价与历史权益续订，关闭后不可重新开启。旧档位结算价仍未公开，保持待核验。 2026-12-01 复核：Token Plan 迁移通知仍保持停售与存量自动续订规则，旧档结算价仍未公开。 2026-12-04 复核 token-plan-notice 确认存量 Token Plan 仍可使用 M4、M3.1 Flash 与 H3 Image（不含 H3 视频）。",
+      "note_en": "The previously recorded standard monthly fee was $132, for historical reference only. Numeric legacy checkout prices were not re-established this round and remain pending. Legacy accounts renew at their own original price and discounts. Auto-renewal preserves original benefits; once disabled it cannot be re-enabled, and legacy tiers cannot be upgraded or downgraded. Moving to M Plan is irreversible and removes historical benefits such as ∞ limits and 150% weekly limits. Re-checked on 2026-11-17: the migration notice still confirms the renewal, tier-change and upgrade rules above; legacy checkout prices remain visible only on the login-gated page and stay pending.  Re-checked on 2026-11-21: the official page reaffirms that the Token Plan is closed to new purchases while existing subscribers keep auto-renewal at their original price; legacy tier prices are still not restated and remain pending. Re-checked on 2026-11-26: the official migration notice again confirms that Token Plan is closed to new purchases; existing subscriptions renew at their original price and benefits while auto-renewal remains on, and it cannot be re-enabled once disabled. Legacy tier checkout prices remain unpublished and pending. Re-checked on 2026-12-01: the Token Plan notice continues to maintain closed new sales and auto-renewal rules with unpublished legacy checkout prices. Re-checked on 2026-12-04: the token-plan-notice confirms active legacy Token Plan accounts can use M4, M3.1 Flash, and H3 Image (excluding H3 video).",
       "source_url": "https://platform.minimax.io/docs/m-plan/token-plan-notice",
       "checked_at": "2026-11-24",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-04",
       "product_id": "minimax-token-plan",
       "product_name": "Token Plan",
       "tier_name": "Ultra (legacy)",
@@ -795,7 +839,7 @@
         "https://platform.minimax.io/docs/m-plan/token-plan-notice",
         "https://platform.minimax.io/docs/m-plan/faq"
       ],
-      "models_checked_at": "2026-11-27"
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "glm-plan-lite",
@@ -810,11 +854,11 @@
       },
       "scope_zh": "2,000 credits / 5 小时 · 10,000 / 周",
       "scope_en": "2,000 credits / 5 hours · 10,000 / week",
-      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-10-25 复核：官方概述页标明套餐“每月 18 美元起”（Starting at just 18 USD per month）并确认各档 credits 与模型路由不变；各档完整结算价在需登录的订阅页展示，仍待核验。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。",
-      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-10-25: the official overview states plans \"Starting at just 18 USD per month\" and confirms tier credits and model routing unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending.",
+      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-10-25 复核：官方概述页标明套餐“每月 18 美元起”（Starting at just 18 USD per month）并确认各档 credits 与模型路由不变；各档完整结算价在需登录的订阅页展示，仍待核验。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Lite $12.6/月（原标 $18），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
+      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-10-25: the official overview states plans \"Starting at just 18 USD per month\" and confirms tier credits and model routing unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-01",
-      "updated_at": "2026-12-01",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
       "tier_name": "Lite",
@@ -823,14 +867,14 @@
         "GLM-5.3",
         "GLM-5.3-Flash"
       ],
-      "models_note_zh": "所有 GLM Coding Plan 档位均支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。GLM-5.4 在周额度方案中可用额度为 GLM-5.3 的 1.5 倍，标准 credits 消耗为输入 4.6、缓存输入 1.1、输出 16；Model API 尚未开放，需待安全评估完成，不能把 Coding Plan 权益当作 API 价格。GLM-5.2 / 5.1 请求路由至 5.3，GLM-4.7 路由至 Flash。兼容 Claude Code 等工具不代表包含 Claude 模型。 2026-11-23 官方发布博客称 API 即将推出，并计划在完成必要安全加固后开源模型权重；本轮未读到 API 价格或已发布的开源许可。",
-      "models_note_en": "Every GLM Coding Plan tier supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash. On weekly-quota plans, GLM-5.4 has 1.5× the available quota of GLM-5.3 and standard credit multipliers of 4.6 input, 1.1 cached input and 16 output. Model API access is pending its security assessment; Coding Plan access is not an API price. GLM-5.2 / 5.1 route to 5.3, and GLM-4.7 routes to Flash. Claude Code tool compatibility does not grant Claude model access. The official November 23, 2026 launch blog says API access is coming soon and model weights are planned to be open-sourced after necessary safety hardening; no API price or published open-source license was established in this verification.",
+      "models_note_zh": "所有 GLM Coding Plan 档位均支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。GLM-5.4 在周额度方案中可用额度为 GLM-5.3 的 1.5 倍，标准 credits 消耗为输入 4.6、缓存输入 1.1、输出 16；GLM-5.4 现已开放官方 Model API（$1.40/$4.40/$0.26），但 Coding Plan 权益仍不能直接等同 API 价格。GLM-5.2 / 5.1 请求路由至 5.3，GLM-4.7 路由至 Flash。兼容 Claude Code 等工具不代表包含 Claude 模型。 2026-11-23 官方发布博客称 API 即将推出，并计划在完成必要安全加固后开源模型权重；本轮未读到 API 价格或已发布的开源许可。",
+      "models_note_en": "Every GLM Coding Plan tier supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash. On weekly-quota plans, GLM-5.4 has 1.5× the available quota of GLM-5.3 and standard credit multipliers of 4.6 input, 1.1 cached input and 16 output. GLM-5.4 Model API is now live ($1.40/$4.40/$0.26), though Coding Plan access remains separate from pay-as-you-go API pricing. GLM-5.2 / 5.1 route to 5.3, and GLM-4.7 routes to Flash. Claude Code tool compatibility does not grant Claude model access. The official November 23, 2026 launch blog says API access is coming soon and model weights are planned to be open-sourced after necessary safety hardening; no API price or published open-source license was established in this verification.",
       "models_source_urls": [
         "https://z.ai/blog/glm-5.4",
         "https://docs.z.ai/guides/llm/glm-5.4",
         "https://docs.z.ai/devpack/overview"
       ],
-      "models_checked_at": "2026-11-26",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "glm-5-3-flash-half-credits",
@@ -841,7 +885,7 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
           "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
@@ -869,11 +913,11 @@
       },
       "scope_zh": "12,000 credits / 5 小时 · 60,000 / 周",
       "scope_en": "12,000 credits / 5 hours · 60,000 / week",
-      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。",
-      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending.",
+      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Pro $56/月（原标 $80），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
+      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-01",
-      "updated_at": "2026-12-01",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
       "tier_name": "Pro",
@@ -882,14 +926,14 @@
         "GLM-5.3",
         "GLM-5.3-Flash"
       ],
-      "models_note_zh": "所有 GLM Coding Plan 档位均支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。GLM-5.4 在周额度方案中可用额度为 GLM-5.3 的 1.5 倍，标准 credits 消耗为输入 4.6、缓存输入 1.1、输出 16；Model API 尚未开放，需待安全评估完成，不能把 Coding Plan 权益当作 API 价格。GLM-5.2 / 5.1 请求路由至 5.3，GLM-4.7 路由至 Flash。兼容 Claude Code 等工具不代表包含 Claude 模型。 2026-11-23 官方发布博客称 API 即将推出，并计划在完成必要安全加固后开源模型权重；本轮未读到 API 价格或已发布的开源许可。",
-      "models_note_en": "Every GLM Coding Plan tier supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash. On weekly-quota plans, GLM-5.4 has 1.5× the available quota of GLM-5.3 and standard credit multipliers of 4.6 input, 1.1 cached input and 16 output. Model API access is pending its security assessment; Coding Plan access is not an API price. GLM-5.2 / 5.1 route to 5.3, and GLM-4.7 routes to Flash. Claude Code tool compatibility does not grant Claude model access. The official November 23, 2026 launch blog says API access is coming soon and model weights are planned to be open-sourced after necessary safety hardening; no API price or published open-source license was established in this verification.",
+      "models_note_zh": "所有 GLM Coding Plan 档位均支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。GLM-5.4 在周额度方案中可用额度为 GLM-5.3 的 1.5 倍，标准 credits 消耗为输入 4.6、缓存输入 1.1、输出 16；GLM-5.4 现已开放官方 Model API（$1.40/$4.40/$0.26），但 Coding Plan 权益仍不能直接等同 API 价格。GLM-5.2 / 5.1 请求路由至 5.3，GLM-4.7 路由至 Flash。兼容 Claude Code 等工具不代表包含 Claude 模型。 2026-11-23 官方发布博客称 API 即将推出，并计划在完成必要安全加固后开源模型权重；本轮未读到 API 价格或已发布的开源许可。",
+      "models_note_en": "Every GLM Coding Plan tier supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash. On weekly-quota plans, GLM-5.4 has 1.5× the available quota of GLM-5.3 and standard credit multipliers of 4.6 input, 1.1 cached input and 16 output. GLM-5.4 Model API is now live ($1.40/$4.40/$0.26), though Coding Plan access remains separate from pay-as-you-go API pricing. GLM-5.2 / 5.1 route to 5.3, and GLM-4.7 routes to Flash. Claude Code tool compatibility does not grant Claude model access. The official November 23, 2026 launch blog says API access is coming soon and model weights are planned to be open-sourced after necessary safety hardening; no API price or published open-source license was established in this verification.",
       "models_source_urls": [
         "https://z.ai/blog/glm-5.4",
         "https://docs.z.ai/guides/llm/glm-5.4",
         "https://docs.z.ai/devpack/overview"
       ],
-      "models_checked_at": "2026-11-26",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "glm-5-3-flash-half-credits",
@@ -900,7 +944,7 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
           "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
@@ -928,11 +972,11 @@
       },
       "scope_zh": "28,000 credits / 5 小时 · 140,000 / 周",
       "scope_en": "28,000 credits / 5 hours · 140,000 / week",
-      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。",
-      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending.",
+      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Max $117.6/月（原标 $168），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
+      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-01",
-      "updated_at": "2026-12-01",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
       "tier_name": "Max",
@@ -941,14 +985,14 @@
         "GLM-5.3",
         "GLM-5.3-Flash"
       ],
-      "models_note_zh": "所有 GLM Coding Plan 档位均支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。GLM-5.4 在周额度方案中可用额度为 GLM-5.3 的 1.5 倍，标准 credits 消耗为输入 4.6、缓存输入 1.1、输出 16；Model API 尚未开放，需待安全评估完成，不能把 Coding Plan 权益当作 API 价格。GLM-5.2 / 5.1 请求路由至 5.3，GLM-4.7 路由至 Flash。兼容 Claude Code 等工具不代表包含 Claude 模型。 2026-11-23 官方发布博客称 API 即将推出，并计划在完成必要安全加固后开源模型权重；本轮未读到 API 价格或已发布的开源许可。",
-      "models_note_en": "Every GLM Coding Plan tier supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash. On weekly-quota plans, GLM-5.4 has 1.5× the available quota of GLM-5.3 and standard credit multipliers of 4.6 input, 1.1 cached input and 16 output. Model API access is pending its security assessment; Coding Plan access is not an API price. GLM-5.2 / 5.1 route to 5.3, and GLM-4.7 routes to Flash. Claude Code tool compatibility does not grant Claude model access. The official November 23, 2026 launch blog says API access is coming soon and model weights are planned to be open-sourced after necessary safety hardening; no API price or published open-source license was established in this verification.",
+      "models_note_zh": "所有 GLM Coding Plan 档位均支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。GLM-5.4 在周额度方案中可用额度为 GLM-5.3 的 1.5 倍，标准 credits 消耗为输入 4.6、缓存输入 1.1、输出 16；GLM-5.4 现已开放官方 Model API（$1.40/$4.40/$0.26），但 Coding Plan 权益仍不能直接等同 API 价格。GLM-5.2 / 5.1 请求路由至 5.3，GLM-4.7 路由至 Flash。兼容 Claude Code 等工具不代表包含 Claude 模型。 2026-11-23 官方发布博客称 API 即将推出，并计划在完成必要安全加固后开源模型权重；本轮未读到 API 价格或已发布的开源许可。",
+      "models_note_en": "Every GLM Coding Plan tier supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash. On weekly-quota plans, GLM-5.4 has 1.5× the available quota of GLM-5.3 and standard credit multipliers of 4.6 input, 1.1 cached input and 16 output. GLM-5.4 Model API is now live ($1.40/$4.40/$0.26), though Coding Plan access remains separate from pay-as-you-go API pricing. GLM-5.2 / 5.1 route to 5.3, and GLM-4.7 routes to Flash. Claude Code tool compatibility does not grant Claude model access. The official November 23, 2026 launch blog says API access is coming soon and model weights are planned to be open-sourced after necessary safety hardening; no API price or published open-source license was established in this verification.",
       "models_source_urls": [
         "https://z.ai/blog/glm-5.4",
         "https://docs.z.ai/guides/llm/glm-5.4",
         "https://docs.z.ai/devpack/overview"
       ],
-      "models_checked_at": "2026-11-26",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "glm-5-3-flash-half-credits",
@@ -959,7 +1003,7 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
           "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
@@ -1432,9 +1476,9 @@
       "scope_en": "Agent + Cloud Agents",
       "note_zh": "含 Cursor Models 与 Other Models 两个用量池；第三方模型按 API 费率扣用量，超额可选按量付费。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "Includes Cursor Models and Other Models pools; third-party usage is charged at API rates, with optional on-demand billing after limits. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
-      "source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Pro (legacy)",
@@ -1469,7 +1513,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-11-24"
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "cursor-proplus",
@@ -1486,9 +1530,9 @@
       "scope_en": "Agent + Cloud Agents",
       "note_zh": "含 Cursor Models 与 Other Models 两个用量池；第三方模型按 API 费率扣用量，超额可选按量付费。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "Includes Cursor Models and Other Models pools; third-party usage is charged at API rates, with optional on-demand billing after limits. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
-      "source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Pro+ / Pro Plus (legacy)",
@@ -1523,7 +1567,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-11-24"
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "cursor-ultra",
@@ -1540,9 +1584,9 @@
       "scope_en": "Agent + Cloud Agents",
       "note_zh": "含 Cursor Models 与 Other Models 两个用量池；第三方模型按 API 费率扣用量，超额可选按量付费。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "Includes Cursor Models and Other Models pools; third-party usage is charged at API rates, with optional on-demand billing after limits. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
-      "source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Ultra (legacy)",
@@ -1577,7 +1621,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-11-24"
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "cursor-teams",
@@ -1594,9 +1638,9 @@
       "scope_en": "Per seat · Standard team tier",
       "note_zh": "每用户每月 $40；含团队管理、用量分析与隐私模式。第三方模型请求在模型 API 价上加 $0.25 / 百万 tokens，适用于包含用量、超额及 BYOK；Grok / Composer 自有模型豁免。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "$40 per user per month with team administration, usage analytics and privacy mode. Third-party model requests add $0.25 per million tokens on top of API rates for included usage, on-demand and BYOK; first-party Grok and Composer are exempt. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
-      "source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Standard (legacy)",
@@ -1631,7 +1675,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-11-24"
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "copilot-pro",
@@ -2211,7 +2255,7 @@
         "https://devin.ai/pricing",
         "https://docs.devin.ai/admin/billing/self-serve"
       ],
-      "models_checked_at": "2026-12-01",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "swe-2-flash-free",
@@ -2222,7 +2266,7 @@
             "SWE-2 Flash Medium"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "SWE-2 Flash 在 self-serve Devin Desktop / CLI 免费至 2026-12-04 18:00 UTC；不适用于 Devin cloud sessions。之后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。 Voice 通话不适用本模型特定促销。",
           "conditions_en": "SWE-2 Flash is free in self-serve Devin Desktop/CLI through 2026-12-04 18:00 UTC, excluding Devin cloud sessions. Afterward it costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. Voice calls are not eligible for this model-specific promotion.",
           "eligibility_zh": "免费档仅 SWE-2 Flash Medium；High / Max 需付费计划。",
@@ -2264,7 +2308,7 @@
             "SWE-2.1"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "SWE-2.1 在 self-serve Devin Desktop / CLI 免费至 2026-12-09 00:00 Pacific time（不含）；不含 Devin cloud sessions，也不含 SWE-2.1 Ultrafast。2026-12-09 至 2027-01-30（Pacific time）每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05；其后标准价输入 $2、输出 $10、缓存读取 $0.20。Ultrafast 为输入 $5、输出 $25、缓存读取 $0.50。 Voice 通话不适用本模型特定促销。",
           "conditions_en": "SWE-2.1 is free for self-serve Devin Desktop/CLI through 2026-12-09 00:00 Pacific time (exclusive), excluding Devin cloud sessions and SWE-2.1 Ultrafast. From December 9, 2026 through January 30, 2027 Pacific time it costs $0.50 input, $2.50 output and $0.05 cache reads per million tokens; list pricing afterward is $2/$10/$0.20. Ultrafast costs $5/$25/$0.50. Voice calls are not eligible for this model-specific promotion.",
           "eligibility_zh": "所有 self-serve Desktop / CLI 计划；型号须在客户端可用。",
@@ -2326,7 +2370,7 @@
         "https://devin.ai/pricing",
         "https://docs.devin.ai/admin/billing/self-serve"
       ],
-      "models_checked_at": "2026-12-01",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "swe-2-flash-free",
@@ -2339,7 +2383,7 @@
             "SWE-2 Flash Max"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "SWE-2 Flash 在 self-serve Devin Desktop / CLI 免费至 2026-12-04 18:00 UTC；不适用于 Devin cloud sessions。之后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。 Voice 通话不适用本模型特定促销。",
           "conditions_en": "SWE-2 Flash is free in self-serve Devin Desktop/CLI through 2026-12-04 18:00 UTC, excluding Devin cloud sessions. Afterward it costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. Voice calls are not eligible for this model-specific promotion.",
           "eligibility_zh": "该档 self-serve Desktop / CLI 用户可使用 Medium / High / Max。",
@@ -2381,7 +2425,7 @@
             "SWE-2.1"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "SWE-2.1 在 self-serve Devin Desktop / CLI 免费至 2026-12-09 00:00 Pacific time（不含）；不含 Devin cloud sessions，也不含 SWE-2.1 Ultrafast。2026-12-09 至 2027-01-30（Pacific time）每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05；其后标准价输入 $2、输出 $10、缓存读取 $0.20。Ultrafast 为输入 $5、输出 $25、缓存读取 $0.50。 Voice 通话不适用本模型特定促销。",
           "conditions_en": "SWE-2.1 is free for self-serve Devin Desktop/CLI through 2026-12-09 00:00 Pacific time (exclusive), excluding Devin cloud sessions and SWE-2.1 Ultrafast. From December 9, 2026 through January 30, 2027 Pacific time it costs $0.50 input, $2.50 output and $0.05 cache reads per million tokens; list pricing afterward is $2/$10/$0.20. Ultrafast costs $5/$25/$0.50. Voice calls are not eligible for this model-specific promotion.",
           "eligibility_zh": "所有 self-serve Desktop / CLI 计划；型号须在客户端可用。",
@@ -2443,7 +2487,7 @@
         "https://devin.ai/pricing",
         "https://docs.devin.ai/admin/billing/self-serve"
       ],
-      "models_checked_at": "2026-12-01",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "swe-2-flash-free",
@@ -2456,7 +2500,7 @@
             "SWE-2 Flash Max"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "SWE-2 Flash 在 self-serve Devin Desktop / CLI 免费至 2026-12-04 18:00 UTC；不适用于 Devin cloud sessions。之后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。 Voice 通话不适用本模型特定促销。",
           "conditions_en": "SWE-2 Flash is free in self-serve Devin Desktop/CLI through 2026-12-04 18:00 UTC, excluding Devin cloud sessions. Afterward it costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. Voice calls are not eligible for this model-specific promotion.",
           "eligibility_zh": "该档 self-serve Desktop / CLI 用户可使用 Medium / High / Max。",
@@ -2498,7 +2542,7 @@
             "SWE-2.1"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "SWE-2.1 在 self-serve Devin Desktop / CLI 免费至 2026-12-09 00:00 Pacific time（不含）；不含 Devin cloud sessions，也不含 SWE-2.1 Ultrafast。2026-12-09 至 2027-01-30（Pacific time）每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05；其后标准价输入 $2、输出 $10、缓存读取 $0.20。Ultrafast 为输入 $5、输出 $25、缓存读取 $0.50。 Voice 通话不适用本模型特定促销。",
           "conditions_en": "SWE-2.1 is free for self-serve Devin Desktop/CLI through 2026-12-09 00:00 Pacific time (exclusive), excluding Devin cloud sessions and SWE-2.1 Ultrafast. From December 9, 2026 through January 30, 2027 Pacific time it costs $0.50 input, $2.50 output and $0.05 cache reads per million tokens; list pricing afterward is $2/$10/$0.20. Ultrafast costs $5/$25/$0.50. Voice calls are not eligible for this model-specific promotion.",
           "eligibility_zh": "所有 self-serve Desktop / CLI 计划；型号须在客户端可用。",
@@ -2560,7 +2604,7 @@
         "https://devin.ai/pricing",
         "https://docs.devin.ai/admin/billing/self-serve"
       ],
-      "models_checked_at": "2026-12-01",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "swe-2-flash-free",
@@ -2573,7 +2617,7 @@
             "SWE-2 Flash Max"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "SWE-2 Flash 在 self-serve Devin Desktop / CLI 免费至 2026-12-04 18:00 UTC；不适用于 Devin cloud sessions。之后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。 Voice 通话不适用本模型特定促销。",
           "conditions_en": "SWE-2 Flash is free in self-serve Devin Desktop/CLI through 2026-12-04 18:00 UTC, excluding Devin cloud sessions. Afterward it costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. Voice calls are not eligible for this model-specific promotion.",
           "eligibility_zh": "该档 self-serve Desktop / CLI 用户可使用 Medium / High / Max。",
@@ -2615,7 +2659,7 @@
             "SWE-2.1"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "SWE-2.1 在 self-serve Devin Desktop / CLI 免费至 2026-12-09 00:00 Pacific time（不含）；不含 Devin cloud sessions，也不含 SWE-2.1 Ultrafast。2026-12-09 至 2027-01-30（Pacific time）每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05；其后标准价输入 $2、输出 $10、缓存读取 $0.20。Ultrafast 为输入 $5、输出 $25、缓存读取 $0.50。 Voice 通话不适用本模型特定促销。",
           "conditions_en": "SWE-2.1 is free for self-serve Devin Desktop/CLI through 2026-12-09 00:00 Pacific time (exclusive), excluding Devin cloud sessions and SWE-2.1 Ultrafast. From December 9, 2026 through January 30, 2027 Pacific time it costs $0.50 input, $2.50 output and $0.05 cache reads per million tokens; list pricing afterward is $2/$10/$0.20. Ultrafast costs $5/$25/$0.50. Voice calls are not eligible for this model-specific promotion.",
           "eligibility_zh": "所有 self-serve Desktop / CLI 计划；型号须在客户端可用。",
@@ -2635,7 +2679,7 @@
             "SWE-2"
           ],
           "source_url": "https://docs.devin.ai/admin/billing/self-serve",
-          "checked_at": "2026-11-27",
+          "checked_at": "2026-12-04",
           "conditions_zh": "Teams 每名成员可在 agent selector 选择 Free（powered by SWE-2），同时运行最多 2 个 Devin cloud sessions，且不消耗付费 credits；其他模式按常规规则计费。",
           "conditions_en": "Each Teams member can select Free (powered by SWE-2) in the agent selector and run up to two Devin cloud sessions concurrently at no cost; other modes bill normally.",
           "eligibility_zh": "Devin Teams 订阅成员。",
@@ -2850,7 +2894,7 @@
       "note_zh": "客户端免费，模型推理与云计算另计；Gateway 按量付费，Pass 可选。一次性与自动 credits 充值、月付 / 年付 Kilo Pass 收取不退还的 5% 处理费；Teams / Enterprise 席位订阅及 invoice、wire、ACH 付款豁免。",
       "note_en": "The client is free; inference and cloud compute bill separately. Gateway is metered and Pass is optional. A non-refundable 5% processing fee applies to one-off and automatic credit top-ups and monthly/annual Kilo Pass purchases. Teams/Enterprise seat subscriptions and invoice, wire or ACH payments are exempt.",
       "source_url": "https://kilo.ai/pricing",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-11-24",
       "product_id": "kilo-code",
       "product_name": "Kilo Code",
@@ -2908,7 +2952,7 @@
       "note_zh": "每席位每月 $15，含团队管理、共享 BYOK、集中计费与用量分析；AI 推理另计。一次性与自动 credits 充值、月付 / 年付 Kilo Pass 收取不退还的 5% 处理费；Teams / Enterprise 席位订阅及 invoice、wire、ACH 付款豁免。",
       "note_en": "$15 per seat/month with team management, shared BYOK, centralized billing and usage analytics; AI inference is separate. A non-refundable 5% processing fee applies to one-off and automatic credit top-ups and monthly/annual Kilo Pass purchases. Teams/Enterprise seat subscriptions and invoice, wire or ACH payments are exempt.",
       "source_url": "https://kilo.ai/pricing",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-11-24",
       "product_id": "kilo-code",
       "product_name": "Kilo Code",
@@ -2943,7 +2987,7 @@
       "note_zh": "官方提供 SSO / OIDC / SCIM、审计日志、SLA、专属支持、模型 / 提供商控制与 Shared Private Gateway BYOK；订阅金额需联系销售。AI usage、credits、Kilo Pass 与单独计费服务不包含在 Cursor Exodus 的 $0 订阅优惠中。一次性与自动 credits 充值、月付 / 年付 Kilo Pass 收取不退还的 5% 处理费；Teams / Enterprise 席位订阅及 invoice、wire、ACH 付款豁免。",
       "note_en": "Official features include SSO/OIDC/SCIM, audit logs, SLA, dedicated support, model/provider controls and Shared Private Gateway BYOK; subscription pricing requires sales. AI usage, credits, Kilo Pass and separately billed services are excluded from the $0 Cursor Exodus subscription offer. A non-refundable 5% processing fee applies to one-off and automatic credit top-ups and monthly/annual Kilo Pass purchases. Teams/Enterprise seat subscriptions and invoice, wire or ACH payments are exempt.",
       "source_url": "https://kilo.ai/pricing",
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-12-01",
       "product_id": "kilo-code",
       "product_name": "Kilo Code",
@@ -3515,21 +3559,22 @@
       "note_en": "Regular monthly fee. The official page confirms the first-month 50% launch offer ended on October 14, 2026; it is no longer a current promotion. Annual billing charges ten months. Non-video usage has five-hour and weekly windows; video has only a weekly window. Usage does not roll over; purchased Credits can cover eligible overflow.",
       "source_url": "https://platform.minimax.io/docs/m-plan/monthly-offer",
       "checked_at": "2026-11-27",
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-12-04",
       "product_id": "minimax-m-plan",
       "product_name": "M Plan",
       "tier_name": "Go",
       "supported_models": [
+        "MiniMax M4",
         "MiniMax M3.1 Flash"
       ],
-      "models_note_zh": "包含图像、语音、网页搜索与多模态理解；Music 系列自 2026-08-20 起不再包含。Go 不含 H3 视频。 兼容 Claude Code 等工具不代表包含 Claude 模型。 官方兼容客户端表补入 Pi；MiniMax Code 登录即可使用 M Plan，无需另购订阅或配置 API Key。 官方 M Plan 文档显示 M3.1 Flash 已包含在全部档位，原 M3.1 Flash 名称现路由至 M3.1 Flash。 旧 MiniMax-M3.1-Flash-Preview 名称已退役，旧名称请求由正式 MiniMax-M3.1-Flash 提供服务。",
-      "models_note_en": "Includes image, speech, web search and multimodal understanding; Music models have been excluded since 2026-08-20. Go excludes H3 video. Compatibility with Claude Code does not include Claude models. The official compatible-client table adds Pi; signing into MiniMax Code uses M Plan without a separate subscription or API-key setup. The official M Plan documentation includes M3.1 Flash on every tier; the retired M3.1 Flash name now routes to M3.1 Flash. The MiniMax-M3.1-Flash-Preview name is retired; requests using it are served by stable MiniMax-M3.1-Flash.",
+      "models_note_zh": "包含图像、语音、网页搜索与多模态理解；Music 系列自 2026-08-20 起不再包含。Go 不含 H3 视频。 兼容 Claude Code 等工具不代表包含 Claude 模型。 官方兼容客户端表补入 Pi；MiniMax Code 登录即可使用 M Plan，无需另购订阅或配置 API Key。 官方 M Plan 文档显示 M3.1 Flash 已包含在全部档位，原 M3.1 Flash 名称现路由至 M3.1 Flash。 旧 MiniMax-M3.1-Flash-Preview 名称已退役，旧名称请求由正式 MiniMax-M3.1-Flash 提供服务。 2026-12-04 复核官方 M Plan 文档确认已新增包含 MiniMax M4；在 Go / Explore / Build 档位上，M4、图像及 H3 视频模型仅计入周额度，不消耗 5 小时额度。",
+      "models_note_en": "Includes image, speech, web search and multimodal understanding; Music models have been excluded since 2026-08-20. Go excludes H3 video. Compatibility with Claude Code does not include Claude models. The official compatible-client table adds Pi; signing into MiniMax Code uses M Plan without a separate subscription or API-key setup. The official M Plan documentation includes M3.1 Flash on every tier; the retired M3.1 Flash name now routes to M3.1 Flash. The MiniMax-M3.1-Flash-Preview name is retired; requests using it are served by stable MiniMax-M3.1-Flash. Re-checked on 2026-12-04: official M Plan docs now include MiniMax M4 on all tiers; on Go, Explore, and Build, M4, image, and H3 video models count only toward the weekly limit, not the 5-hour quota.",
       "models_source_urls": [
         "https://platform.minimax.io/docs/m-plan/intro",
         "https://platform.minimax.io/docs/m-plan/faq",
         "https://www.minimax.io/m-plan"
       ],
-      "models_checked_at": "2026-11-25",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "first-month-half-price",
@@ -3585,22 +3630,23 @@
       "note_en": "Regular monthly fee. The official page confirms the first-month 50% launch offer ended on October 14, 2026; it is no longer a current promotion. Annual billing charges ten months. Non-video usage has five-hour and weekly windows; video has only a weekly window. Usage does not roll over; purchased Credits can cover eligible overflow.",
       "source_url": "https://platform.minimax.io/docs/m-plan/monthly-offer",
       "checked_at": "2026-11-27",
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-12-04",
       "product_id": "minimax-m-plan",
       "product_name": "M Plan",
       "tier_name": "Explore",
       "supported_models": [
+        "MiniMax M4",
         "MiniMax M3.1 Flash",
         "MiniMax H3"
       ],
-      "models_note_zh": "包含图像、语音、网页搜索与多模态理解；Music 系列自 2026-08-20 起不再包含。包含 H3 视频，消耗同一周额度。 兼容 Claude Code 等工具不代表包含 Claude 模型。 官方兼容客户端表补入 Pi；MiniMax Code 登录即可使用 M Plan，无需另购订阅或配置 API Key。 官方 M Plan 文档显示 M3.1 Flash 已包含在全部档位，原 M3.1 Flash 名称现路由至 M3.1 Flash。 旧 MiniMax-M3.1-Flash-Preview 名称已退役，旧名称请求由正式 MiniMax-M3.1-Flash 提供服务。",
-      "models_note_en": "Includes image, speech, web search and multimodal understanding; Music models have been excluded since 2026-08-20. H3 video shares the weekly allowance. Compatibility with Claude Code does not include Claude models. The official compatible-client table adds Pi; signing into MiniMax Code uses M Plan without a separate subscription or API-key setup. The official M Plan documentation includes M3.1 Flash on every tier; the retired M3.1 Flash name now routes to M3.1 Flash. The MiniMax-M3.1-Flash-Preview name is retired; requests using it are served by stable MiniMax-M3.1-Flash.",
+      "models_note_zh": "包含图像、语音、网页搜索与多模态理解；Music 系列自 2026-08-20 起不再包含。包含 H3 视频，消耗同一周额度。 兼容 Claude Code 等工具不代表包含 Claude 模型。 官方兼容客户端表补入 Pi；MiniMax Code 登录即可使用 M Plan，无需另购订阅或配置 API Key。 官方 M Plan 文档显示 M3.1 Flash 已包含在全部档位，原 M3.1 Flash 名称现路由至 M3.1 Flash。 旧 MiniMax-M3.1-Flash-Preview 名称已退役，旧名称请求由正式 MiniMax-M3.1-Flash 提供服务。 2026-12-04 复核官方 M Plan 文档确认已新增包含 MiniMax M4；在 Go / Explore / Build 档位上，M4、图像及 H3 视频模型仅计入周额度，不消耗 5 小时额度。",
+      "models_note_en": "Includes image, speech, web search and multimodal understanding; Music models have been excluded since 2026-08-20. H3 video shares the weekly allowance. Compatibility with Claude Code does not include Claude models. The official compatible-client table adds Pi; signing into MiniMax Code uses M Plan without a separate subscription or API-key setup. The official M Plan documentation includes M3.1 Flash on every tier; the retired M3.1 Flash name now routes to M3.1 Flash. The MiniMax-M3.1-Flash-Preview name is retired; requests using it are served by stable MiniMax-M3.1-Flash. Re-checked on 2026-12-04: official M Plan docs now include MiniMax M4 on all tiers; on Go, Explore, and Build, M4, image, and H3 video models count only toward the weekly limit, not the 5-hour quota.",
       "models_source_urls": [
         "https://platform.minimax.io/docs/m-plan/intro",
         "https://platform.minimax.io/docs/m-plan/faq",
         "https://www.minimax.io/m-plan"
       ],
-      "models_checked_at": "2026-11-25",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "first-month-half-price",
@@ -3656,22 +3702,23 @@
       "note_en": "Regular monthly fee. The official page confirms the first-month 50% launch offer ended on October 14, 2026; it is no longer a current promotion. Annual billing charges ten months. Non-video usage has five-hour and weekly windows; video has only a weekly window. Usage does not roll over; purchased Credits can cover eligible overflow.",
       "source_url": "https://platform.minimax.io/docs/m-plan/monthly-offer",
       "checked_at": "2026-11-27",
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-12-04",
       "product_id": "minimax-m-plan",
       "product_name": "M Plan",
       "tier_name": "Build",
       "supported_models": [
+        "MiniMax M4",
         "MiniMax M3.1 Flash",
         "MiniMax H3"
       ],
-      "models_note_zh": "包含图像、语音、网页搜索与多模态理解；Music 系列自 2026-08-20 起不再包含。包含 H3 视频，消耗同一周额度。 兼容 Claude Code 等工具不代表包含 Claude 模型。 官方兼容客户端表补入 Pi；MiniMax Code 登录即可使用 M Plan，无需另购订阅或配置 API Key。 官方 M Plan 文档显示 M3.1 Flash 已包含在全部档位，原 M3.1 Flash 名称现路由至 M3.1 Flash。 旧 MiniMax-M3.1-Flash-Preview 名称已退役，旧名称请求由正式 MiniMax-M3.1-Flash 提供服务。",
-      "models_note_en": "Includes image, speech, web search and multimodal understanding; Music models have been excluded since 2026-08-20. H3 video shares the weekly allowance. Compatibility with Claude Code does not include Claude models. The official compatible-client table adds Pi; signing into MiniMax Code uses M Plan without a separate subscription or API-key setup. The official M Plan documentation includes M3.1 Flash on every tier; the retired M3.1 Flash name now routes to M3.1 Flash. The MiniMax-M3.1-Flash-Preview name is retired; requests using it are served by stable MiniMax-M3.1-Flash.",
+      "models_note_zh": "包含图像、语音、网页搜索与多模态理解；Music 系列自 2026-08-20 起不再包含。包含 H3 视频，消耗同一周额度。 兼容 Claude Code 等工具不代表包含 Claude 模型。 官方兼容客户端表补入 Pi；MiniMax Code 登录即可使用 M Plan，无需另购订阅或配置 API Key。 官方 M Plan 文档显示 M3.1 Flash 已包含在全部档位，原 M3.1 Flash 名称现路由至 M3.1 Flash。 旧 MiniMax-M3.1-Flash-Preview 名称已退役，旧名称请求由正式 MiniMax-M3.1-Flash 提供服务。 2026-12-04 复核官方 M Plan 文档确认已新增包含 MiniMax M4；在 Go / Explore / Build 档位上，M4、图像及 H3 视频模型仅计入周额度，不消耗 5 小时额度。",
+      "models_note_en": "Includes image, speech, web search and multimodal understanding; Music models have been excluded since 2026-08-20. H3 video shares the weekly allowance. Compatibility with Claude Code does not include Claude models. The official compatible-client table adds Pi; signing into MiniMax Code uses M Plan without a separate subscription or API-key setup. The official M Plan documentation includes M3.1 Flash on every tier; the retired M3.1 Flash name now routes to M3.1 Flash. The MiniMax-M3.1-Flash-Preview name is retired; requests using it are served by stable MiniMax-M3.1-Flash. Re-checked on 2026-12-04: official M Plan docs now include MiniMax M4 on all tiers; on Go, Explore, and Build, M4, image, and H3 video models count only toward the weekly limit, not the 5-hour quota.",
       "models_source_urls": [
         "https://platform.minimax.io/docs/m-plan/intro",
         "https://platform.minimax.io/docs/m-plan/faq",
         "https://www.minimax.io/m-plan"
       ],
-      "models_checked_at": "2026-11-25",
+      "models_checked_at": "2026-12-04",
       "offers": [
         {
           "id": "first-month-half-price",
@@ -3709,6 +3756,40 @@
           }
         }
       ]
+    },
+    {
+      "id": "minimax-m-plan-scale",
+      "category": "token-plan",
+      "provider": "MiniMax",
+      "name": "M Plan Scale",
+      "currency": "USD",
+      "billing": "monthly",
+      "status": "pending",
+      "price": {
+        "amount": null
+      },
+      "scope_zh": "11.5× Go 用量 · 仅周额度限制",
+      "scope_en": "11.5× Go usage · weekly limit only",
+      "note_zh": "2026-12-04 官方 M Plan 文档确认新增 Scale 档位（用量为 Go 的 11.5×），所有模型均仅受周额度限制、无 5 小时限制。公开文档页面与免登录入口未展示 Scale 档美元月费，保持待核验。",
+      "note_en": "Confirmed in official M Plan docs on 2026-12-04: the Scale tier offers 11.5× Go usage with all models subject only to the weekly limit and no 5-hour limit. Public docs and unauthenticated pages do not display a USD monthly fee for Scale, so pricing remains pending.",
+      "source_url": "https://platform.minimax.io/docs/m-plan/intro",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
+      "product_id": "minimax-m-plan",
+      "product_name": "M Plan",
+      "tier_name": "Scale",
+      "supported_models": [
+        "MiniMax M4",
+        "MiniMax M3.1 Flash",
+        "MiniMax H3"
+      ],
+      "models_note_zh": "包含 MiniMax M4、M3.1 Flash、H3 视频、H3 Image 与 H3 Image Highspeed、语音及多模态理解；在 Scale 档位所有模型均仅受周额度限制，无 5 小时窗口限制。",
+      "models_note_en": "Includes MiniMax M4, M3.1 Flash, H3 video, H3 Image and H3 Image Highspeed, speech, and multimodal understanding; on Scale, all models are subject only to the weekly limit with no 5-hour limit.",
+      "models_source_urls": [
+        "https://platform.minimax.io/docs/m-plan/intro",
+        "https://platform.minimax.io/docs/m-plan/token-plan-notice"
+      ],
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "kimi-plan-plus",
@@ -3924,9 +4005,9 @@
       "scope_en": "Per seat · 5× Standard Agent limits",
       "note_zh": "每用户每月 $120；含团队管理、用量分析与隐私模式。第三方模型请求在模型 API 价上加 $0.25 / 百万 tokens，适用于包含用量、超额及 BYOK；Grok / Composer 自有模型豁免。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "$120 per user per month with team administration, usage analytics and privacy mode. Third-party model requests add $0.25 per million tokens on top of API rates for included usage, on-demand and BYOK; first-party Grok and Composer are exempt. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
-      "source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Premium (legacy)",
@@ -3961,7 +4042,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-11-24"
+      "models_checked_at": "2026-12-04"
     },
     {
       "id": "siliconflow-deepseek-v4-flash",
@@ -4310,7 +4391,7 @@
             "DeepSeek-V4.1-Flash"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-12-04",
           "conditions_zh": "符合资格的用量按适用高峰或非高峰标准价的 50% 结算，促销价随 DeepSeek 分时定价同步变化。此处列高峰活动价；非高峰每百万 tokens 输入 / 写缓存 $0.075、输出 $0.30、缓存读取 $0.0015。高峰为周一至周五北京时间 09:00–12:00、14:00–18:00，中国法定节假日除外；其余时间非高峰。2026-10-24 核验时比例为 60%，切换日期未单独公布，以平台结算为准。",
           "conditions_en": "Eligible usage settles at 50% of the applicable peak or off-peak standard rate, with promotional prices following DeepSeek's time-based pricing. Peak promotional rates are shown here; off-peak input/cache writes cost $0.075, output $0.30 and cache reads $0.0015 per million tokens. Peak hours are Monday–Friday 09:00–12:00 and 14:00–18:00 Beijing time, excluding Chinese public holidays; all other hours are off-peak. The ratio was 60% at the October 24, 2026 check; the switch date is not published separately and platform billing prevails.",
           "eligibility_zh": "仅符合 B.AI 活动资格的 API 用量；最终账单以平台为准",
@@ -4386,6 +4467,70 @@
       "source_url": "https://docs.b.ai/llmservice/models/glm-5-3/",
       "checked_at": "2026-11-24",
       "updated_at": "2026-10-10"
+    },
+    {
+      "id": "b-ai-glm-5-4",
+      "category": "api",
+      "provider": "B.AI",
+      "name": "GLM-5.4",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cached": 0.26,
+        "cache_write": 1.4
+      },
+      "scope_zh": "B.AI 标准参考价 · 1M 上下文 · 1 USD = 1,000,000 Credits",
+      "scope_en": "B.AI standard reference rate · 1M context · 1 USD = 1,000,000 Credits",
+      "note_zh": "标准参考价：输入 $1.40、缓存写入 $1.40（1× 输入价）、缓存读取 $0.26、输出 $4.40 / 百万 tokens；按 1 USD = 1,000,000 Credits 结算。当前在促销页享有 8.5 折（15% OFF）限时优惠。",
+      "note_en": "Standard reference rates: $1.40 input, $1.40 cache write (1× input), $0.26 cache read, and $4.40 output per million tokens, settled at 1 USD = 1,000,000 Credits. Currently listed at 15% OFF on B.AI's promotions page.",
+      "source_url": "https://docs.b.ai/llmservice/models/glm-5-4/",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
+      "offers": [
+        {
+          "id": "fifteen-percent-promotion",
+          "type": "discount",
+          "kind": "promotion",
+          "status": "verified",
+          "models": [
+            "GLM-5.4"
+          ],
+          "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
+          "checked_at": "2026-12-04",
+          "conditions_zh": "2026-12-04 官方促销页确认 GLM-5.4 限时享 15% OFF（按标准参考价 85% 结算）；受平台每日/总优惠配额约束，未公布固定结束时间。",
+          "conditions_en": "Confirmed on B.AI's official promotions page on 2026-12-04: GLM-5.4 receives a limited-time 15% OFF discount (85% of standard reference price), subject to daily and total promotional quotas with no fixed end time published.",
+          "eligibility_zh": "通过 B.AI 使用 GLM-5.4 的符合条件用量；受每日与总促销配额约束。",
+          "eligibility_en": "Eligible GLM-5.4 usage on B.AI, subject to daily and total promotional quotas.",
+          "card_required": "unknown",
+          "starts_at": null,
+          "ends_at": null,
+          "price": {
+            "input": 1.19,
+            "output": 3.74,
+            "cached": 0.221,
+            "cache_write": 1.19
+          },
+          "reference": {
+            "label_zh": "B.AI 同模型标准参考价",
+            "label_en": "B.AI standard reference rate for the same model",
+            "currency": "USD",
+            "billing": "token",
+            "price": {
+              "input": 1.4,
+              "output": 4.4,
+              "cached": 0.26,
+              "cache_write": 1.4
+            },
+            "source_url": "https://docs.b.ai/llmservice/models/glm-5-4/",
+            "checked_at": "2026-12-04",
+            "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的标准价与活动价比较",
+            "comparison_en": "Same platform, model, currency and per-million-token units for standard and promotional rates"
+          }
+        }
+      ]
     },
     {
       "id": "b-ai-minimax-m3",
@@ -4557,10 +4702,10 @@
       },
       "scope_zh": "WorldRouter · 输入 0–200K",
       "scope_en": "WorldRouter · Input 0–200K",
-      "note_zh": "按 WorldRouter 官方 Credits / 百万 tokens 原价展示；官方模型页确认 100 Credits = 1 USD，本目录仍保留 Credits 原币种，不把其他平台积分当作同一单位。价格及路由可能调整，以平台账单为准。 输入 200K–1M 的每百万 tokens 输入/输出/缓存读取/写入为 280/1260/28/280 Credits。 2026-10-24 原型号官方详情页返回 HTTP 404；保留历史价格与核验日期，当前费率及可用性待确认，未据此判定停服。 2026-10-25 详情页仍返回 HTTP 404，且当时的官方模型列表已不含 Gemini 与 MiMo 系列条目；继续保留历史价格与原核验日期，不据此判定停服。 2026-11-21 复核：官方模型列表仍不含该条目。 2026-11-24 详情页再次返回 HTTP 404；当前费率及可用性仍待确认。 2026-11-26 详情页再次返回 HTTP 404；保留历史价格与 2026-10-25 核验日期，当前费率及可用性仍待确认。 2026-12-01 复核：模型列表与原详情页仍未恢复该条目，保留历史价格与 2026-10-25 核验日期。",
-      "note_en": "Native WorldRouter Credits per million tokens are shown. The official model page confirms 100 Credits = 1 USD; this catalog retains native Credits and does not treat another platform’s points as the same unit. Rates and routes may change; platform billing prevails. For 200K–1M input, input/output/cache read/write rates are 280/1260/28/280 Credits per million tokens. On October 24, 2026 the official detail page returns HTTP 404. Historical rates and their verification date are retained; current rates and availability remain unconfirmed, without inferring retirement. On 2026-10-25 the detail page still returns HTTP 404 and the official model list no longer includes any Gemini or MiMo entries; historical rates and their original verification dates are retained, without inferring retirement. Re-checked on 2026-11-21: the official model list still does not include this entry. Re-checked on 2026-11-24: the official detail page returns HTTP 404 again; current rates and availability remain unconfirmed. Re-checked on 2026-11-26: the official detail page returns HTTP 404 again; historical rates and the 2026-10-25 verification date are retained, while current rates and availability remain unconfirmed. Re-checked on 2026-12-01: the model directory and detail URL still omit this entry; historical rates and the 2026-10-25 verification date are retained.",
+      "note_zh": "按 WorldRouter 官方 Credits / 百万 tokens 原价展示；官方模型页确认 100 Credits = 1 USD，本目录仍保留 Credits 原币种，不把其他平台积分当作同一单位。价格及路由可能调整，以平台账单为准。 输入 200K–1M 的每百万 tokens 输入/输出/缓存读取/写入为 280/1260/28/280 Credits。 2026-10-24 原型号官方详情页返回 HTTP 404；保留历史价格与核验日期，当前费率及可用性待确认，未据此判定停服。 2026-10-25 详情页仍返回 HTTP 404，且当时的官方模型列表已不含 Gemini 与 MiMo 系列条目；继续保留历史价格与原核验日期，不据此判定停服。 2026-11-21 复核：官方模型列表仍不含该条目。 2026-11-24 详情页再次返回 HTTP 404；当前费率及可用性仍待确认。 2026-11-26 详情页再次返回 HTTP 404；保留历史价格与 2026-10-25 核验日期，当前费率及可用性仍待确认。 2026-12-01 复核：模型列表与原详情页仍未恢复该条目，保留历史价格与 2026-10-25 核验日期。 2026-12-04 复核该页面仍返回 404，维持待核验。",
+      "note_en": "Native WorldRouter Credits per million tokens are shown. The official model page confirms 100 Credits = 1 USD; this catalog retains native Credits and does not treat another platform’s points as the same unit. Rates and routes may change; platform billing prevails. For 200K–1M input, input/output/cache read/write rates are 280/1260/28/280 Credits per million tokens. On October 24, 2026 the official detail page returns HTTP 404. Historical rates and their verification date are retained; current rates and availability remain unconfirmed, without inferring retirement. On 2026-10-25 the detail page still returns HTTP 404 and the official model list no longer includes any Gemini or MiMo entries; historical rates and their original verification dates are retained, without inferring retirement. Re-checked on 2026-11-21: the official model list still does not include this entry. Re-checked on 2026-11-24: the official detail page returns HTTP 404 again; current rates and availability remain unconfirmed. Re-checked on 2026-11-26: the official detail page returns HTTP 404 again; historical rates and the 2026-10-25 verification date are retained, while current rates and availability remain unconfirmed. Re-checked on 2026-12-01: the model directory and detail URL still omit this entry; historical rates and the 2026-10-25 verification date are retained. Re-checked on 2026-12-04: page still returns HTTP 404; status remains pending.",
       "source_url": "https://router.worldclaw.ai/models/gemini-3.1-pro-preview",
-      "checked_at": "2026-10-25",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-12-01"
     },
     {
@@ -4584,6 +4729,28 @@
       "source_url": "https://router.worldclaw.ai/models/deepseek-v4-flash",
       "checked_at": "2026-11-21",
       "updated_at": "2026-11-27"
+    },
+    {
+      "id": "worldrouter-deepseek-v4-1-flash-uncensored",
+      "category": "api",
+      "provider": "WorldRouter",
+      "name": "DeepSeek V4.1 Flash Uncensored",
+      "currency": "CREDITS",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 8,
+        "output": 35,
+        "cached": 1,
+        "cache_write": 8
+      },
+      "scope_zh": "WorldRouter · Yeta FP8 托管 · 零数据保留",
+      "scope_en": "WorldRouter · Yeta FP8 hosted · zero data retention",
+      "note_zh": "2026-12-03 上线 WorldRouter（deepseek-v4.1-flash-uncensored），由 Yeta 以 FP8 托管且零数据保留，移除基础模型的拒答行为。2026-12-04 核验详情页：输入 8 Credits（$0.08）、输出 35 Credits（$0.35）、缓存读取 1 Credits（$0.01）、缓存写入 8 Credits（$0.08）/ 百万 tokens；100 Credits = 1 USD，本目录保留 Credits 原币种。",
+      "note_en": "Launched on WorldRouter on 2026-12-03 as deepseek-v4.1-flash-uncensored, hosted in FP8 by Yeta with zero data retention and refusal behavior removed. Verified on 2026-12-04: 8 Credits ($0.08) input, 35 Credits ($0.35) output, 1 Credit ($0.01) cache read, and 8 Credits ($0.08) cache write per million tokens; 100 Credits = 1 USD, and this catalog retains native Credits.",
+      "source_url": "https://router.worldclaw.ai/models/deepseek-v4.1-flash-uncensored",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04"
     },
     {
       "id": "worldrouter-deepseek-v4-pro",
@@ -4689,10 +4856,10 @@
       },
       "scope_zh": "WorldRouter · 输入 0–256K",
       "scope_en": "WorldRouter · Input 0–256K",
-      "note_zh": "按 WorldRouter 官方 Credits / 百万 tokens 原价展示；官方模型页确认 100 Credits = 1 USD，本目录仍保留 Credits 原币种，不把其他平台积分当作同一单位。价格及路由可能调整，以平台账单为准。 输入 256K–1M 的每百万 tokens 输入/输出/缓存读取/写入为 80/400/16/80 Credits。 2026-10-24 原型号官方详情页返回 HTTP 404；保留历史价格与核验日期，当前费率及可用性待确认，未据此判定停服。 2026-10-25 详情页仍返回 HTTP 404，且当时的官方模型列表已不含 Gemini 与 MiMo 系列条目；继续保留历史价格与原核验日期，不据此判定停服。 2026-11-21 复核：官方模型列表仍不含该条目。 2026-11-24 详情页再次返回 HTTP 404；当前费率及可用性仍待确认。 2026-11-26 详情页再次返回 HTTP 404；保留历史价格与 2026-10-25 核验日期，当前费率及可用性仍待确认。 2026-12-01 复核：模型列表与原详情页仍未恢复该条目，保留历史价格与 2026-10-25 核验日期。",
-      "note_en": "Native WorldRouter Credits per million tokens are shown. The official model page confirms 100 Credits = 1 USD; this catalog retains native Credits and does not treat another platform’s points as the same unit. Rates and routes may change; platform billing prevails. For 256K–1M input, input/output/cache read/write rates are 80/400/16/80 Credits per million tokens. On October 24, 2026 the official detail page returns HTTP 404. Historical rates and their verification date are retained; current rates and availability remain unconfirmed, without inferring retirement. On 2026-10-25 the detail page still returns HTTP 404 and the official model list no longer includes any Gemini or MiMo entries; historical rates and their original verification dates are retained, without inferring retirement. Re-checked on 2026-11-21: the official model list still does not include this entry. Re-checked on 2026-11-24: the official detail page returns HTTP 404 again; current rates and availability remain unconfirmed. Re-checked on 2026-11-26: the official detail page returns HTTP 404 again; historical rates and the 2026-10-25 verification date are retained, while current rates and availability remain unconfirmed. Re-checked on 2026-12-01: the model directory and detail URL still omit this entry; historical rates and the 2026-10-25 verification date are retained.",
+      "note_zh": "按 WorldRouter 官方 Credits / 百万 tokens 原价展示；官方模型页确认 100 Credits = 1 USD，本目录仍保留 Credits 原币种，不把其他平台积分当作同一单位。价格及路由可能调整，以平台账单为准。 输入 256K–1M 的每百万 tokens 输入/输出/缓存读取/写入为 80/400/16/80 Credits。 2026-10-24 原型号官方详情页返回 HTTP 404；保留历史价格与核验日期，当前费率及可用性待确认，未据此判定停服。 2026-10-25 详情页仍返回 HTTP 404，且当时的官方模型列表已不含 Gemini 与 MiMo 系列条目；继续保留历史价格与原核验日期，不据此判定停服。 2026-11-21 复核：官方模型列表仍不含该条目。 2026-11-24 详情页再次返回 HTTP 404；当前费率及可用性仍待确认。 2026-11-26 详情页再次返回 HTTP 404；保留历史价格与 2026-10-25 核验日期，当前费率及可用性仍待确认。 2026-12-01 复核：模型列表与原详情页仍未恢复该条目，保留历史价格与 2026-10-25 核验日期。 2026-12-04 复核该页面仍返回 404，维持待核验。",
+      "note_en": "Native WorldRouter Credits per million tokens are shown. The official model page confirms 100 Credits = 1 USD; this catalog retains native Credits and does not treat another platform’s points as the same unit. Rates and routes may change; platform billing prevails. For 256K–1M input, input/output/cache read/write rates are 80/400/16/80 Credits per million tokens. On October 24, 2026 the official detail page returns HTTP 404. Historical rates and their verification date are retained; current rates and availability remain unconfirmed, without inferring retirement. On 2026-10-25 the detail page still returns HTTP 404 and the official model list no longer includes any Gemini or MiMo entries; historical rates and their original verification dates are retained, without inferring retirement. Re-checked on 2026-11-21: the official model list still does not include this entry. Re-checked on 2026-11-24: the official detail page returns HTTP 404 again; current rates and availability remain unconfirmed. Re-checked on 2026-11-26: the official detail page returns HTTP 404 again; historical rates and the 2026-10-25 verification date are retained, while current rates and availability remain unconfirmed. Re-checked on 2026-12-01: the model directory and detail URL still omit this entry; historical rates and the 2026-10-25 verification date are retained. Re-checked on 2026-12-04: page still returns HTTP 404; status remains pending.",
       "source_url": "https://router.worldclaw.ai/models/mimo-v2.5",
-      "checked_at": "2026-10-25",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-12-01"
     },
     {
@@ -4864,11 +5031,11 @@
       },
       "scope_zh": "有限 Agent / Chat 用量",
       "scope_en": "Limited Agent / Chat usage",
-      "note_zh": "新购方案；免费档提供有限 Cursor Agent 与 Grok 用量，不是无限模型推理。",
-      "note_en": "New-purchase plan. The free tier provides limited Cursor Agent and Grok usage, not unlimited inference.",
-      "source_url": "https://cursor.com/pricing",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-10-15",
+      "note_zh": "新购方案；免费档提供有限 Cursor Agent 与 Grok 用量，不是无限模型推理。 2026-12-04 核验：Cursor 现已更名为 Grok Build，价格与每周共享池口径不变。",
+      "note_en": "New-purchase plan. The free tier provides limited Cursor Agent and Grok usage, not unlimited inference. Verified on 2026-12-04: Cursor has been renamed to Grok Build; pricing and shared weekly pool terms are unchanged.",
+      "source_url": "https://docs.grok.com/x-subscription/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Free",
@@ -4885,7 +5052,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-04",
       "use_cases": [
         "chat",
         "agent"
@@ -4900,7 +5067,7 @@
             "Grok models"
           ],
           "source_url": "https://cursor.com/pricing",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-12-04",
           "conditions_zh": "新购方案；免费档提供有限 Cursor Agent 与 Grok 用量，不是无限模型推理。",
           "conditions_en": "New-purchase plan. The free tier provides limited Cursor Agent and Grok usage, not unlimited inference.",
           "eligibility_zh": "The X Subscription 免费档；未列明具体模型版本",
@@ -4925,11 +5092,11 @@
       },
       "scope_zh": "Cursor / Grok 共享周用量 · 1× Plus 基准",
       "scope_en": "Shared weekly Cursor / Grok usage · 1× Plus baseline",
-      "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $80；月费展示仍采用月付价格。",
-      "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $80; the displayed monthly fee uses monthly billing.",
-      "source_url": "https://cursor.com/pricing",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-10-15",
+      "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $80；月费展示仍采用月付价格。 2026-12-04 核验：Cursor 现已更名为 Grok Build，价格与每周共享池口径不变。",
+      "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $80; the displayed monthly fee uses monthly billing. Verified on 2026-12-04: Cursor has been renamed to Grok Build; pricing and shared weekly pool terms are unchanged.",
+      "source_url": "https://docs.grok.com/x-subscription/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Plus",
@@ -4949,7 +5116,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-04",
       "use_cases": [
         "chat",
         "agent"
@@ -4970,44 +5137,45 @@
       "scope_en": "Shared weekly Cursor / Grok usage · 4× Plus baseline",
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $300；月费展示仍采用月付价格。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $300; the displayed monthly fee uses monthly billing.",
-      "source_url": "https://cursor.com/pricing",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/x-subscription/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Premium",
       "supported_models": [
-        "Claude Fable 5.1",
-        "Claude Haiku 5.5",
+        "Claude Fable 5.2",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
-        "Gemini 3.1 Pro",
+        "Claude Haiku 5.5",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Neon",
+        "Gemini 4 Argon",
         "Gemini 3.8 Flash",
-        "GPT-5.6 Luna",
-        "GPT-5.6 Sol",
-        "GPT-5.6 Terra",
+        "Gemini 3.1 Pro",
+        "Muse Wonder",
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Muse Wonder",
-        "Composer 2.5",
-        "Gemini 4 Argon",
-        "Claude Fable 5.2",
-        "Gemini 4 Carbon",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Composer 2.5"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度。可用模型受组织策略约束。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5 and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits, with no bundled allowance. Organization policy can restrict access. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
       "models_source_urls": [
-        "https://cursor.com/pricing",
-        "https://x.ai/news/x-subscription",
-        "https://cursor.com/docs/models-and-pricing",
-        "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
-        "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
-        "https://developers.openai.com/api/docs/pricing"
+        "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "https://docs.grok.com/x-subscription/pricing",
+        "https://docs.grok.com/build/agents-window/account/teams/pricing",
+        "https://x.com/OpenAI/status/2128275305320399293"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-04",
       "use_cases": [
         "chat",
         "agent"
@@ -5028,44 +5196,45 @@
       "scope_en": "Shared weekly Cursor / Grok usage · 15× Plus baseline",
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $1000；月费展示仍采用月付价格。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $1000; the displayed monthly fee uses monthly billing.",
-      "source_url": "https://cursor.com/pricing",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/x-subscription/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Super",
       "supported_models": [
-        "Claude Fable 5.1",
-        "Claude Haiku 5.5",
+        "Claude Fable 5.2",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
-        "Gemini 3.1 Pro",
+        "Claude Haiku 5.5",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Neon",
+        "Gemini 4 Argon",
         "Gemini 3.8 Flash",
-        "GPT-5.6 Luna",
-        "GPT-5.6 Sol",
-        "GPT-5.6 Terra",
+        "Gemini 3.1 Pro",
+        "Muse Wonder",
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Muse Wonder",
-        "Composer 2.5",
-        "Gemini 4 Argon",
-        "Claude Fable 5.2",
-        "Gemini 4 Carbon",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Composer 2.5"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度。可用模型受组织策略约束。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5 and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits, with no bundled allowance. Organization policy can restrict access. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
       "models_source_urls": [
-        "https://cursor.com/pricing",
-        "https://x.ai/news/x-subscription",
-        "https://cursor.com/docs/models-and-pricing",
-        "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
-        "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
-        "https://developers.openai.com/api/docs/pricing"
+        "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "https://docs.grok.com/x-subscription/pricing",
+        "https://docs.grok.com/build/agents-window/account/teams/pricing",
+        "https://x.com/OpenAI/status/2128275305320399293"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-04",
       "use_cases": [
         "chat",
         "agent"
@@ -5086,44 +5255,45 @@
       "scope_en": "Shared weekly Cursor / Grok usage · 50× Plus baseline",
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $2000；月费展示仍采用月付价格。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $2000; the displayed monthly fee uses monthly billing.",
-      "source_url": "https://cursor.com/pricing",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/x-subscription/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Ultra",
       "supported_models": [
-        "Claude Fable 5.1",
-        "Claude Haiku 5.5",
+        "Claude Fable 5.2",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
-        "Gemini 3.1 Pro",
+        "Claude Haiku 5.5",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Neon",
+        "Gemini 4 Argon",
         "Gemini 3.8 Flash",
-        "GPT-5.6 Luna",
-        "GPT-5.6 Sol",
-        "GPT-5.6 Terra",
+        "Gemini 3.1 Pro",
+        "Muse Wonder",
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Muse Wonder",
-        "Composer 2.5",
-        "Gemini 4 Argon",
-        "Claude Fable 5.2",
-        "Gemini 4 Carbon",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Composer 2.5"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度。可用模型受组织策略约束。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5 and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits, with no bundled allowance. Organization policy can restrict access. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
       "models_source_urls": [
-        "https://cursor.com/pricing",
-        "https://x.ai/news/x-subscription",
-        "https://cursor.com/docs/models-and-pricing",
-        "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
-        "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
-        "https://developers.openai.com/api/docs/pricing"
+        "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "https://docs.grok.com/x-subscription/pricing",
+        "https://docs.grok.com/build/agents-window/account/teams/pricing",
+        "https://x.com/OpenAI/status/2128275305320399293"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-04",
       "use_cases": [
         "chat",
         "agent"
@@ -5144,44 +5314,45 @@
       "scope_en": "Shared weekly Cursor / Grok usage · 4× Plus baseline · per seat",
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 含 SSO、组织权限、集中账单和用量分析；各席位可混搭档位。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Includes SSO, organization controls, centralized billing and usage analytics; seat tiers can be mixed. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool.",
-      "source_url": "https://cursor.com/pricing",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Teams Premium",
       "supported_models": [
-        "Claude Fable 5.1",
-        "Claude Haiku 5.5",
+        "Claude Fable 5.2",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
-        "Gemini 3.1 Pro",
+        "Claude Haiku 5.5",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Neon",
+        "Gemini 4 Argon",
         "Gemini 3.8 Flash",
-        "GPT-5.6 Luna",
-        "GPT-5.6 Sol",
-        "GPT-5.6 Terra",
+        "Gemini 3.1 Pro",
+        "Muse Wonder",
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Muse Wonder",
-        "Composer 2.5",
-        "Gemini 4 Argon",
-        "Claude Fable 5.2",
-        "Gemini 4 Carbon",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Composer 2.5"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度。可用模型受组织策略约束。 Teams 第三方模型在 API 费率上增加 $0.25 / 百万 tokens 的 Cursor Token Rate，额外用量和 BYOK 均适用；Cost 模式与自有模型豁免。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5 and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits, with no bundled allowance. Organization policy can restrict access. Teams third-party usage adds the $0.25 per million tokens Cursor Token Rate to API prices, including extra usage and BYOK; Cost mode and Cursor models are exempt. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
       "models_source_urls": [
-        "https://cursor.com/pricing",
-        "https://x.ai/news/x-subscription",
-        "https://cursor.com/docs/models-and-pricing",
-        "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
-        "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
-        "https://developers.openai.com/api/docs/pricing"
+        "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "https://docs.grok.com/x-subscription/pricing",
+        "https://docs.grok.com/build/agents-window/account/teams/pricing",
+        "https://x.com/OpenAI/status/2128275305320399293"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-04",
       "use_cases": [
         "chat",
         "agent"
@@ -5202,44 +5373,45 @@
       "scope_en": "Shared weekly Cursor / Grok usage · 15× Plus baseline · per seat",
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 含 SSO、组织权限、集中账单和用量分析；各席位可混搭档位。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Includes SSO, organization controls, centralized billing and usage analytics; seat tiers can be mixed. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool.",
-      "source_url": "https://cursor.com/pricing",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Teams Super",
       "supported_models": [
-        "Claude Fable 5.1",
-        "Claude Haiku 5.5",
+        "Claude Fable 5.2",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
-        "Gemini 3.1 Pro",
+        "Claude Haiku 5.5",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Neon",
+        "Gemini 4 Argon",
         "Gemini 3.8 Flash",
-        "GPT-5.6 Luna",
-        "GPT-5.6 Sol",
-        "GPT-5.6 Terra",
+        "Gemini 3.1 Pro",
+        "Muse Wonder",
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Muse Wonder",
-        "Composer 2.5",
-        "Gemini 4 Argon",
-        "Claude Fable 5.2",
-        "Gemini 4 Carbon",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Composer 2.5"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度。可用模型受组织策略约束。 Teams 第三方模型在 API 费率上增加 $0.25 / 百万 tokens 的 Cursor Token Rate，额外用量和 BYOK 均适用；Cost 模式与自有模型豁免。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5 and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits, with no bundled allowance. Organization policy can restrict access. Teams third-party usage adds the $0.25 per million tokens Cursor Token Rate to API prices, including extra usage and BYOK; Cost mode and Cursor models are exempt. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
       "models_source_urls": [
-        "https://cursor.com/pricing",
-        "https://x.ai/news/x-subscription",
-        "https://cursor.com/docs/models-and-pricing",
-        "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
-        "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
-        "https://developers.openai.com/api/docs/pricing"
+        "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "https://docs.grok.com/x-subscription/pricing",
+        "https://docs.grok.com/build/agents-window/account/teams/pricing",
+        "https://x.com/OpenAI/status/2128275305320399293"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-04",
       "use_cases": [
         "chat",
         "agent"
@@ -5260,44 +5432,45 @@
       "scope_en": "Shared weekly Cursor / Grok usage · 50× Plus baseline · per seat",
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 含 SSO、组织权限、集中账单和用量分析；各席位可混搭档位。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Includes SSO, organization controls, centralized billing and usage analytics; seat tiers can be mixed. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool.",
-      "source_url": "https://cursor.com/pricing",
-      "checked_at": "2026-11-24",
-      "updated_at": "2026-11-24",
+      "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Teams Ultra",
       "supported_models": [
-        "Claude Fable 5.1",
-        "Claude Haiku 5.5",
+        "Claude Fable 5.2",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
-        "Gemini 3.1 Pro",
+        "Claude Haiku 5.5",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Neon",
+        "Gemini 4 Argon",
         "Gemini 3.8 Flash",
-        "GPT-5.6 Luna",
-        "GPT-5.6 Sol",
-        "GPT-5.6 Terra",
+        "Gemini 3.1 Pro",
+        "Muse Wonder",
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Muse Wonder",
-        "Composer 2.5",
-        "Gemini 4 Argon",
-        "Claude Fable 5.2",
-        "Gemini 4 Carbon",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Composer 2.5"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度。可用模型受组织策略约束。 Teams 第三方模型在 API 费率上增加 $0.25 / 百万 tokens 的 Cursor Token Rate，额外用量和 BYOK 均适用；Cost 模式与自有模型豁免。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5 and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits, with no bundled allowance. Organization policy can restrict access. Teams third-party usage adds the $0.25 per million tokens Cursor Token Rate to API prices, including extra usage and BYOK; Cost mode and Cursor models are exempt. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
       "models_source_urls": [
-        "https://cursor.com/pricing",
-        "https://x.ai/news/x-subscription",
-        "https://cursor.com/docs/models-and-pricing",
-        "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
-        "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
-        "https://developers.openai.com/api/docs/pricing"
+        "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "https://docs.grok.com/x-subscription/pricing",
+        "https://docs.grok.com/build/agents-window/account/teams/pricing",
+        "https://x.com/OpenAI/status/2128275305320399293"
       ],
-      "models_checked_at": "2026-11-24",
+      "models_checked_at": "2026-12-04",
       "use_cases": [
         "chat",
         "agent"
@@ -5518,7 +5691,7 @@
       "note_zh": "每百万 tokens；按 1 USD = 1,000,000 Credits 结算。标准参考价与活动价分开列出，最终资格与费用以平台为准。 模型详情的标准表列缓存写入 $0.16 / 百万 tokens，另明确显式缓存创建 $0.20 / 百万 tokens；不要将二者视为同一费用维度。",
       "note_en": "Per million tokens; settlement uses 1 USD = 1,000,000 Credits. Standard reference and promotional rates are separate; platform eligibility and final billing prevail. The model detail table lists cache writes at $0.16 per million tokens and separately specifies explicit cache creation at $0.20; these are not treated as the same billing dimension.",
       "source_url": "https://docs.b.ai/llmservice/pricing-and-usage/",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-12-01",
       "offers": [
         {
@@ -5570,7 +5743,7 @@
             "Qwen3.8-Flash"
           ],
           "source_url": "https://docs.b.ai/llmservice/models/qwen3-8-flash/",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "自 2026-10-22 17:00 北京时间起，B.AI API 与 Chat 用量按标准参考价的 80% 结算；开始前不生效。此处比较输入、输出和缓存读取，显式缓存创建按官方另列口径，不合并计算。",
           "conditions_en": "From October 22, 2026 at 17:00 Beijing time, B.AI API and Chat usage is billed at 80% of standard reference rates; it is not active before then. This compares input, output and cache reads; explicit cache creation follows its separately documented basis and is not combined.",
           "eligibility_zh": "活动开始后通过 B.AI API 或 Chat 使用 Qwen3.8-Flash；最终结算以平台为准。",
@@ -5596,7 +5769,7 @@
               "cached": 0.016
             },
             "source_url": "https://docs.b.ai/llmservice/models/qwen3-8-flash/",
-            "checked_at": "2026-12-01"
+            "checked_at": "2026-12-04"
           }
         }
       ]
@@ -5698,7 +5871,7 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-12-04",
           "conditions_zh": "通过 B.AI API 与 Chat 的符合资格用量按标准参考价的 60% 结算；该页未公布结束时间，活动与最终账单以平台为准。2026-10-24 核验时比例为 70%，切换日期未单独公布。",
           "conditions_en": "Eligible GLM-5.3-Flash usage through B.AI API and Chat is billed at 60% of the standard reference rate. No end date is published on this page; platform terms and final billing prevail. The ratio was 70% at the October 24, 2026 check; the switch date is not published separately.",
           "eligibility_zh": "仅符合 B.AI 活动资格的用量",
@@ -6094,6 +6267,148 @@
       "updated_at": "2026-10-21"
     },
     {
+      "id": "b-ai-minimax-m4",
+      "category": "api",
+      "provider": "B.AI",
+      "name": "MiniMax M4",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 0.8,
+        "output": 3.1,
+        "cached": 0.05,
+        "cache_write": 0.8
+      },
+      "scope_zh": "B.AI 标准参考价 · 1M 上下文 · 1 USD = 1,000,000 Credits",
+      "scope_en": "B.AI standard reference rate · 1M context · 1 USD = 1,000,000 Credits",
+      "note_zh": "2026-12-04 登陆 B.AI API 与 Chat；文档标明输入 $0.80、缓存写入 $0.80（1× 输入价）、缓存读取 $0.05、输出 $3.10 / 百万 tokens，按 1 USD = 1,000,000 Credits 扣减余额。",
+      "note_en": "Launched on B.AI API and Chat on 2026-12-04. Documentation lists $0.80 input, $0.80 cache write (1× input), $0.05 cache read, and $3.10 output per million tokens, billed in Credits at 1 USD = 1,000,000 Credits.",
+      "source_url": "https://docs.b.ai/llmservice/models/minimax-m4/",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "b-ai-minimax-h3-image",
+      "category": "api",
+      "provider": "B.AI",
+      "name": "MiniMax H3-Image",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 2.3,
+        "output": 3.8,
+        "cached": null,
+        "cache_write": null
+      },
+      "scope_zh": "B.AI 图像 Token 计费 · 参考图输入 $1.50 / M",
+      "scope_en": "B.AI image token billing · reference image input $1.50 / M",
+      "note_zh": "2026-12-04 复核 B.AI 图像定价页与促销页：文本输入 $2.30、参考图输入 $1.50、图像输出 $3.80 / 百万 tokens（按 1 USD = 1,000,000 Credits 结算）；当前享 20% OFF（8 折）限时优惠。",
+      "note_en": "Verified on B.AI's image pricing and promotions pages on 2026-12-04: $2.30 text input, $1.50 reference image input, and $3.80 image output per million tokens (settled at 1 USD = 1,000,000 Credits), currently discounted 20% OFF.",
+      "source_url": "https://docs.b.ai/llmservice/image-models/pricing/",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
+      "offers": [
+        {
+          "id": "twenty-percent-promotion",
+          "type": "discount",
+          "kind": "promotion",
+          "status": "verified",
+          "models": [
+            "MiniMax-H3-Image"
+          ],
+          "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
+          "checked_at": "2026-12-04",
+          "conditions_zh": "2026-12-04 官方促销页确认 MiniMax-H3-Image 限时享 20% OFF（8 折）；受每日及总促销配额限制，未公布截止时间。参考图输入维度（标准 $1.50 → $1.20 / M）同享优惠，主价格表展示文本输入与图像输出维度。",
+          "conditions_en": "Confirmed on B.AI's official promotions page on 2026-12-04: MiniMax-H3-Image receives a limited-time 20% OFF discount, subject to daily and total quotas with no published end time. Reference-image input ($1.50 -> $1.20/M) is also discounted; the table shows text input and image output dimensions.",
+          "eligibility_zh": "通过 B.AI 使用 MiniMax-H3-Image 的符合条件用量。",
+          "eligibility_en": "Eligible MiniMax-H3-Image usage on B.AI.",
+          "card_required": "unknown",
+          "starts_at": null,
+          "ends_at": null,
+          "price": {
+            "input": 1.84,
+            "output": 3.04
+          },
+          "reference": {
+            "label_zh": "B.AI 同模型标准参考价",
+            "label_en": "B.AI standard reference rate for the same model",
+            "currency": "USD",
+            "billing": "token",
+            "price": {
+              "input": 2.3,
+              "output": 3.8
+            },
+            "source_url": "https://docs.b.ai/llmservice/image-models/pricing/",
+            "checked_at": "2026-12-04",
+            "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的文本输入与图像输出对比",
+            "comparison_en": "Same platform, model, currency and per-million-token units for text input and image output"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b-ai-minimax-h3-image-highspeed",
+      "category": "api",
+      "provider": "B.AI",
+      "name": "MiniMax H3-Image Highspeed",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 2.3,
+        "output": 7.6,
+        "cached": null,
+        "cache_write": null
+      },
+      "scope_zh": "B.AI 图像 Token 计费 · 参考图输入 $3.00 / M",
+      "scope_en": "B.AI image token billing · reference image input $3.00 / M",
+      "note_zh": "2026-12-04 复核 B.AI 图像定价页与促销页：文本输入 $2.30、参考图输入 $3.00、图像输出 $7.60 / 百万 tokens（按 1 USD = 1,000,000 Credits 结算）；当前享 20% OFF（8 折）限时优惠。",
+      "note_en": "Verified on B.AI's image pricing and promotions pages on 2026-12-04: $2.30 text input, $3.00 reference image input, and $7.60 image output per million tokens (settled at 1 USD = 1,000,000 Credits), currently discounted 20% OFF.",
+      "source_url": "https://docs.b.ai/llmservice/image-models/pricing/",
+      "checked_at": "2026-12-04",
+      "updated_at": "2026-12-04",
+      "offers": [
+        {
+          "id": "twenty-percent-promotion",
+          "type": "discount",
+          "kind": "promotion",
+          "status": "verified",
+          "models": [
+            "MiniMax-H3-Image-Highspeed"
+          ],
+          "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
+          "checked_at": "2026-12-04",
+          "conditions_zh": "2026-12-04 官方促销页确认 MiniMax-H3-Image-Highspeed 限时享 20% OFF（8 折）；受每日及总促销配额限制，未公布截止时间。参考图输入维度（标准 $3.00 → $2.40 / M）同享优惠，主价格表展示文本输入与图像输出维度。",
+          "conditions_en": "Confirmed on B.AI's official promotions page on 2026-12-04: MiniMax-H3-Image-Highspeed receives a limited-time 20% OFF discount, subject to daily and total quotas with no published end time. Reference-image input ($3.00 -> $2.40/M) is also discounted; the table shows text input and image output dimensions.",
+          "eligibility_zh": "通过 B.AI 使用 MiniMax-H3-Image-Highspeed 的符合条件用量。",
+          "eligibility_en": "Eligible MiniMax-H3-Image-Highspeed usage on B.AI.",
+          "card_required": "unknown",
+          "starts_at": null,
+          "ends_at": null,
+          "price": {
+            "input": 1.84,
+            "output": 6.08
+          },
+          "reference": {
+            "label_zh": "B.AI 同模型标准参考价",
+            "label_en": "B.AI standard reference rate for the same model",
+            "currency": "USD",
+            "billing": "token",
+            "price": {
+              "input": 2.3,
+              "output": 7.6
+            },
+            "source_url": "https://docs.b.ai/llmservice/image-models/pricing/",
+            "checked_at": "2026-12-04",
+            "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的文本输入与图像输出对比",
+            "comparison_en": "Same platform, model, currency and per-million-token units for text input and image output"
+          }
+        }
+      ]
+    },
+    {
       "id": "b-ai-hy4",
       "category": "api",
       "provider": "B.AI",
@@ -6124,7 +6439,7 @@
             "Hy4"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-12-04",
           "conditions_zh": "活动期间输入、输出、缓存写入与缓存读取均按标准参考价的 50% 结算，仅适用于 hy4，不含 hy4-preview；每项促销价为官方目录价 50%，保留四位小数。结束时间未公布，促销期、实际结算价与最终账单以平台显示为准。",
           "conditions_en": "During the promotion, input, output, cache writes and cache reads are billed at 50% of the standard reference price, applying only to hy4 and not hy4-preview; each promotional price is 50% of the official list price shown to four decimal places. No end date is published; the promotion period, actual settlement prices and final billing follow the platform display.",
           "eligibility_zh": "仅通过 B.AI API 使用 hy4 的用量",
@@ -6176,7 +6491,7 @@
       "note_zh": "腾讯 Hy4 系列轻量模型，面向日常办公与高吞吐任务，默认开启深度思考且可关闭。展示 B.AI 标准参考价；账户按 1 USD = 1,000,000 Credits 结算。上下文 1M tokens，最大输入 960,000、最大输出 64,000 tokens。活动、充值赠送与账户权益可能影响实际结算。",
       "note_en": "Tencent's lightweight Hy4-series model for everyday productivity and high-volume workloads, with deep thinking enabled by default and disableable. B.AI standard reference rates are shown; accounts settle at 1 USD = 1,000,000 Credits. Context is 1M tokens with 960,000 maximum input and 64,000 maximum output tokens. Promotions, top-up bonuses and account benefits may affect settlement.",
       "source_url": "https://docs.b.ai/llmservice/models/hy4-flash/",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-12-01",
       "offers": [
         {
@@ -6228,7 +6543,7 @@
             "Hy4 Flash"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "2026-12-01 官方促销页确认，hy4-flash 输入、缓存写入、缓存读取与输出按标准参考价的 95% 结算（限时 5% OFF）。未公布固定结束时间，具体配额与实际结算以平台显示及账单为准。",
           "conditions_en": "Confirmed on the official promotions page on Dec 1, 2026: hy4-flash input, cache write, cache read, and output are billed at 95% of standard reference prices (Limited-Time Discount 5% OFF). No fixed end time is published; quotas and final charges follow platform display and billing records.",
           "eligibility_zh": "通过 B.AI 使用 hy4-flash 的符合条件用量；受平台每日/总优惠配额约束。",
@@ -6254,7 +6569,7 @@
               "cache_write": 0.07
             },
             "source_url": "https://docs.b.ai/llmservice/models/hy4-flash/",
-            "checked_at": "2026-12-01",
+            "checked_at": "2026-12-04",
             "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的标准价与活动价比较",
             "comparison_en": "Same platform, model, currency and per-million-token units for standard and promotional rates"
           }
@@ -6292,7 +6607,7 @@
             "Qwen4-Max"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-12-04",
           "conditions_zh": "活动期间输入、输出、两档显式缓存写入与缓存读取均按标准参考价的 90% 结算。促销价：输入 $1.35、输出 $4.05、5 分钟显式缓存写入 $1.6875、1 小时显式缓存写入 $2.70、缓存读取 $0.0675；price 中 cache_write 为 5 分钟档。结束时间未公布，促销期与最终账单以平台显示为准。",
           "conditions_en": "During the promotion, input, output, both explicit cache write lifetimes and cache reads are billed at 90% of the standard reference price. Promotional rates: input $1.35, output $4.05, 5-minute explicit cache writes $1.6875, 1-hour explicit cache writes $2.70 and cache reads $0.0675; price.cache_write shows the 5-minute tier. No end date is published; the promotion period and final billing follow the platform display.",
           "eligibility_zh": "仅通过 B.AI 使用 Qwen4-Max 的用量",
@@ -6629,7 +6944,7 @@
       "note_zh": "腾讯 Hy4 系列早期开源权重模型，B.AI 模型 ID 为 hy4-preview。标准参考价为输入 $0.834、缓存写入 $0.834、缓存读取 $0.042、输出 $2.501 / 百万 tokens；账户按 1 USD = 1,000,000 Credits 结算。上下文 1M，最大输入 960,000、最大输出 64,000 tokens；默认开启思考，仅支持文本，不原生理解图片、音频或视频。",
       "note_en": "Tencent’s early open-weight Hy4-series model, served on B.AI as hy4-preview. Standard reference rates are $0.834 input, $0.834 cache writes, $0.042 cache reads and $2.501 output per million tokens; accounts settle at 1 USD = 1,000,000 Credits. Context is 1M with 960,000 maximum input and 64,000 maximum output tokens. Thinking is enabled by default; the model is text-only and does not natively understand images, audio or video.",
       "source_url": "https://docs.b.ai/llmservice/models/hy4-preview/",
-      "checked_at": "2026-11-26",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-11-27"
     },
     {
@@ -6761,7 +7076,7 @@
       "note_zh": "官方图像生成标准价：文本输入 $2.30、图像输出 $3.80 / 百万 tokens；图像输入另为 $1.50 / 百万 tokens。页面显示最终交付图片至少 16,600,000 像素（宽 × 高）时，H3-Image 与 H3-Image-Highspeed 的整个请求费用限时五折，但未公布截止日，也未按 token 维度列出折扣价，故仅记录为 pending 优惠，不填写结构化折扣价。",
       "note_en": "Official Standard image-generation rates are $2.30 per million text-input tokens and $3.80 per million image-output tokens; image input is separately $1.50 per million tokens. The page advertises a limited-time 50% discount on the total request cost for H3-Image and H3-Image-Highspeed when the final delivered image is at least 16,600,000 pixels (width × height), but publishes no deadline or token-dimension discount rates, so only a pending offer is recorded, with no structured discount price.",
       "source_url": "https://platform.minimax.io/docs/pricing/overview",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-12-01",
       "offers": [
         {
@@ -6773,7 +7088,7 @@
             "MiniMax H3-Image"
           ],
           "source_url": "https://platform.minimax.io/docs/pricing/overview",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "官方页面显示：最终交付图片至少 16,600,000 像素（宽 × 高）时，本型号整个请求费用限时五折。折扣按整个请求计费，不是把 output token 单价乘 0.5；官方未公布截止日。4096×4096 仅为单图示例，不是优惠像素门槛。",
           "conditions_en": "The official page advertises a limited-time 50% discount on the total request cost for this model when the final delivered image is at least 16,600,000 pixels (width × height). The discount applies to the whole request, not by multiplying the output-token rate by 0.5, and no deadline is published. 4096×4096 is only a per-image example, not the promotion threshold.",
           "eligibility_zh": "最终交付图片宽 × 高至少 16,600,000 像素的本型号请求；具体资格以平台为准。",
@@ -6805,7 +7120,7 @@
       "note_zh": "官方图像生成 Highspeed 价：文本输入 $2.30、图像输出 $7.60 / 百万 tokens；图像输入另为 $3.00 / 百万 tokens。页面显示最终交付图片至少 16,600,000 像素（宽 × 高）时，H3-Image 与 H3-Image-Highspeed 的整个请求费用限时五折，但未公布截止日，也未按 token 维度列出折扣价，故仅记录为 pending 优惠，不填写结构化折扣价。",
       "note_en": "Official Highspeed image-generation rates are $2.30 per million text-input tokens and $7.60 per million image-output tokens; image input is separately $3.00 per million tokens. The page advertises a limited-time 50% discount on the total request cost for H3-Image and H3-Image-Highspeed when the final delivered image is at least 16,600,000 pixels (width × height), but publishes no deadline or token-dimension discount rates, so only a pending offer is recorded, with no structured discount price.",
       "source_url": "https://platform.minimax.io/docs/pricing/overview",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-04",
       "updated_at": "2026-12-01",
       "offers": [
         {
@@ -6817,7 +7132,7 @@
             "MiniMax H3-Image Highspeed"
           ],
           "source_url": "https://platform.minimax.io/docs/pricing/overview",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-04",
           "conditions_zh": "官方页面显示：最终交付图片至少 16,600,000 像素（宽 × 高）时，本型号整个请求费用限时五折。折扣按整个请求计费，不是把 output token 单价乘 0.5；官方未公布截止日。4096×4096 仅为单图示例，不是优惠像素门槛。",
           "conditions_en": "The official page advertises a limited-time 50% discount on the total request cost for this model when the final delivered image is at least 16,600,000 pixels (width × height). The discount applies to the whole request, not by multiplying the output-token rate by 0.5, and no deadline is published. 4096×4096 is only a per-image example, not the promotion threshold.",
           "eligibility_zh": "最终交付图片宽 × 高至少 16,600,000 像素的本型号请求；具体资格以平台为准。",

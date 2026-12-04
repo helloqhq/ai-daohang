@@ -371,7 +371,9 @@
       "name": "Cursor",
       "aliases": [
         "cursor",
-        "cursor"
+        "cursor",
+        "Grok Build",
+        "Build"
       ],
       "category": "agent",
       "kind": "application",
@@ -383,8 +385,8 @@
         "cursor-x-subscription"
       ],
       "official_url": "https://cursor.com/",
-      "description_zh": "集成多模型对话、自动补全与 Agent 编程能力的 AI 代码编辑器。",
-      "description_en": "AI code editor integrating multi-model chat, inline editing and autonomous coding agent workflows."
+      "description_zh": "集成多模型对话、自动补全与 Agent 编程能力的 AI 代码编辑器（现已更名为 Grok Build）。",
+      "description_en": "AI code editor integrating multi-model chat, inline editing and autonomous coding agent workflows (now renamed to Grok Build)."
     },
     {
       "id": "gemini-cli",

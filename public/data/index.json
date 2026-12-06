@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "a23ca6bd6927c1c2",
-  "generated_at": "2026-12-04T16:11:13+00:00",
+  "snapshot_id": "3dfbff5c13c6d7f7",
+  "generated_at": "2026-12-06T15:41:41+00:00",
   "months": [
     {
       "month": "2026-12",
       "path": "events/2026-12.json",
-      "count": 83,
+      "count": 100,
       "min_date": "2026-12-01",
-      "max_date": "2026-12-04T21:07:00+08:00"
+      "max_date": "2026-12-06T17:27:00+08:00"
     },
     {
       "month": "2026-11",
@@ -33,10 +33,22 @@
     }
   ],
   "event_locations": {
+    "elon-musk-colossus-2-double-20261206": "2026-12",
+    "deepseek-harness-0-2-3-alpha4-20261205": "2026-12",
+    "worldrouter-async-image-api-20261205": "2026-12",
+    "openai-anthropic-cryptography-statement-20261205": "2026-12",
+    "opencode-2-4-5-20261205": "2026-12",
+    "minimax-finance-last-exam-20261205": "2026-12",
+    "copilot-cli-1-0-122-preview-20261204": "2026-12",
+    "copilot-usage-api-user-pr-activity-20261204": "2026-12",
     "zcode-glm-5-4-weekend-tokens-20261204": "2026-12",
+    "copilot-vscode-november-2026-20261204": "2026-12",
+    "claude-code-2-1-337-20261204": "2026-12",
     "elon-musk-ai-crypto-vulnerability-opinion-20261204": "2026-12",
     "b-ai-domestic-model-token-weekly-1127-1203-20261204": "2026-12",
+    "openai-california-government-chatgpt-enterprise-20261204": "2026-12",
     "b-ai-minimax-m4-live-20261204": "2026-12",
+    "kilo-blog-model-ownership-cursor-grok-build-20261204": "2026-12",
     "openai-chatgpt-hackathon-1m-prize-20261204": "2026-12",
     "hermes-0-23-6-canary-20261204": "2026-12",
     "openai-foundation-frontier-for-all-100m-20261204": "2026-12",
@@ -44,13 +56,17 @@
     "openai-how-we-measure-alignment-20261204": "2026-12",
     "copilot-server-to-server-auth-ga-20261204": "2026-12",
     "copilot-cli-1-0-121-20261204": "2026-12",
+    "openrouter-stripe-pqc-statement-20261204": "2026-12",
     "minimax-m4-release-20261204": "2026-12",
     "minimax-forge-v2-agentic-rl-20261204": "2026-12",
+    "kiro-1-6-42-security-hardening-20261204": "2026-12",
+    "devin-windsurf-updates-20261204": "2026-12",
     "copilot-code-review-dependency-license-scans-20261204": "2026-12",
     "claude-code-2-1-336-20261204": "2026-12",
     "copilot-17-new-mcp-connectors-20261204": "2026-12",
     "kilo-v7-8-43-preview-20261204": "2026-12",
     "copilot-cli-1-0-120-20261203": "2026-12",
+    "google-antigravity-teamwork-codebase-optimization-20261203": "2026-12",
     "worldrouter-payment-methods-expansion-20261203": "2026-12",
     "worldrouter-deepseek-v4-1-flash-uncensored-20261203": "2026-12",
     "deeptutor-1-7-5-20261203": "2026-12",
@@ -67,6 +83,7 @@
     "tencent-hymath-open-math-benchmark-20261203": "2026-12",
     "google-antigravity-eclipse-ide-20261203": "2026-12",
     "google-gemini-token-misuse-detector-20261203": "2026-12",
+    "devin-windsurf-updates-20261203": "2026-12",
     "openai-dots-global-rollout-20261202": "2026-12",
     "copilot-ai-usage-api-token-breakdown-20261203": "2026-12",
     "worldrouter-moneyprinterturbo-provider-20261202": "2026-12",
@@ -818,5 +835,5 @@
     "claude-code-v21286": "2026-09",
     "google-synthid-bio": "2026-09"
   },
-  "total_events": 784
+  "total_events": 801
 }

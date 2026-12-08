@@ -204,7 +204,8 @@
       "name_en": "Grok",
       "official_url": "https://x.ai/",
       "description_zh": "xAI 旗下 Grok 模型系列，提供对话、多模态推理与开发者 API 服务。",
-      "description_en": "xAI’s Grok model family offering conversational, multimodal reasoning and developer API services."
+      "description_en": "xAI’s Grok model family offering conversational, multimodal reasoning and developer API services.",
+      "pricing_provider": "Grok"
     },
     {
       "id": "meta",

@@ -1,7 +1,942 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "3dfbff5c13c6d7f7",
+  "snapshot_id": "99f8d3f5be19af84",
   "events": [
+    {
+      "id": "demis-hassabis-king-ai-principles-rsi-20261208",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "Demis Hassabis 谈英国国王 AI 原则：强调人类监督与对递归自我改进的控制",
+      "summary_zh": "Google DeepMind 联合创始人 Demis Hassabis 在 X 发帖回应英国国王提出的 AI 原则，表示 AI 带来巨大机遇的同时，必须对包括递归自我改进（RSI）在内的技术保持人类监督与控制。原帖附带分享图片，文字未进一步展开具体原则条目。",
+      "key_points_zh": [
+        "Demis Hassabis 称赞英国国王提出的 AI 原则富有深意，并分享了自己在相关场合的发言。",
+        "他强调在 AI 带来重大机遇的同时，必须对该技术（明确包括递归自我改进 RSI）实施人类监督与控制。"
+      ],
+      "importance_reason_zh": "负责人就前沿 AI 安全核心议题递归自我改进（RSI）与人类监督边界发表的一手公开表态。",
+      "title_en": "Demis Hassabis on the King's AI Principles: Emphasizing Human Oversight Including RSI",
+      "summary_en": "Google DeepMind co-founder Demis Hassabis posted on X thanking His Majesty the King for outlining AI Principles, emphasizing that alongside AI's opportunities, human oversight and control—explicitly including recursive self-improvement (RSI)—are essential. The post attaches media without text detailing individual principles.",
+      "key_points_en": [
+        "Demis Hassabis praised the King's AI Principles as thoughtful and noted he shared remarks on the topic.",
+        "He emphasized the need for human oversight and control over AI, explicitly including recursive self-improvement (RSI)."
+      ],
+      "importance_reason_en": "First-hand leadership statement on human oversight and recursive self-improvement (RSI) governance.",
+      "published_at": "2026-12-08T22:17:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:38:18+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "demis-hassabis-x",
+          "content_id": "https://x.com/demishassabis/status/2130305683853906053",
+          "url": "https://x.com/demishassabis/status/2130305683853906053",
+          "collected_at": "2026-12-08T15:38:18+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "b-ai-dual-channel-api-routing-20261208",
+      "entity_ids": [
+        "b-ai"
+      ],
+      "kind": "update",
+      "topics": [
+        "api",
+        "pricing",
+        "feature"
+      ],
+      "title_zh": "B.AI 推出「B.AI 官方」与「自选服务商」双通道 API 接入及分级折扣组",
+      "summary_zh": "B.AI 通过中英文官方账号宣布上线双通道大模型 API 接入方式：面向核心高并发业务的「B.AI 官方」通道提供全量及 9 折、7 折、6 折分组；面向 Agent、测试与批量调用的「自选服务商」通道支持自由选择 Mix、OL Station、Nebula 等分组并按 6 折至低至 1 折计费。",
+      "key_points_zh": [
+        "「B.AI 官方」通道覆盖 OpenAI、Claude、Gemini、MiniMax、Moonshot 等主流模型，提供全量接入及 9 折（10% Off）、7 折（30% Off）、6 折（40% Off）分组，支持一键筛选「只看折扣」。",
+        "「自选服务商」通道面向 AI Agent、开发测试和批量任务，支持按 Mix、OL Station、Nebula 等服务商分组接入 Claude、OpenAI、Gemini 等前沿模型，提供 6 折、4 折、2 折及低至 1 折（Up to 90% Off）分组。",
+        "用户可在 `chat.b.ai/key` 按需勾选分组生成专属 API Key 并通过统一 API 与智能路由切换。"
+      ],
+      "importance_reason_zh": "模型聚合平台推出分渠道折扣路由与专用 Key 分组机制，直接影响调用成本与稳定性选择。",
+      "title_en": "B.AI Launches Dual-Channel API Access with 'B.AI Official' and 'Select Provider' Discount Groups",
+      "summary_en": "B.AI announced dual-channel LLM API routing on X: 'B.AI Official' targets high-concurrency production workloads with Full Access and 10%/30%/40% off groups, while 'Select Provider' lets users pick providers like Mix, OL Station, and Nebula with 40% to up to 90% off for AI Agents, testing, and batch workloads.",
+      "key_points_en": [
+        "'B.AI Official' covers OpenAI, Claude, Gemini, MiniMax, and Moonshot models with Full Access, 10% Off, 30% Off, and 40% Off groups plus a one-click 'Discounts Only' filter.",
+        "'Select Provider' targets AI Agents, development/testing, and batch calls with 40%, 60%, 80%, and up to 90% off across providers including Mix, OL Station, and Nebula for Claude, OpenAI, and Gemini models.",
+        "Users can select specific groups at `chat.b.ai/key` to generate dedicated API keys and switch via unified routing."
+      ],
+      "importance_reason_en": "Introduces tiered discount routing channels and provider-selectable API keys that affect model API costs and routing.",
+      "published_at": "2026-12-08T17:21:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:38:19+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2130231399072600252",
+          "url": "https://x.com/BAI_AGI/status/2130231399072600252",
+          "collected_at": "2026-12-08T15:38:19+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2130228148440838354",
+          "url": "https://x.com/BAI_AGI/status/2130228148440838354",
+          "collected_at": "2026-12-08T15:38:19+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "tibo-slack-big-teaser-20261208",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "preview",
+      "topics": [
+        "capability",
+        "feature"
+      ],
+      "title_zh": "OpenAI 负责人 Tibo 发帖预告：Slack 内部有人评价为“big”且本人认同",
+      "summary_zh": "OpenAI Codex 与 ChatGPT 负责人 Thibault Sottiaux（Tibo）在 X 发帖称“Someone said \"big\" on slack, and I agree”。原帖未指明所涉具体模型、产品功能或上线时间。",
+      "key_points_zh": [
+        "Tibo 仅表示认同 Slack 中“big”的评价，未透露具体发布对象、功能范围或时间表。"
+      ],
+      "importance_reason_zh": "OpenAI Codex 与 ChatGPT 负责人释放的一手预告信号。",
+      "title_en": "OpenAI's Tibo Posts Teaser: 'Someone Said \"big\" on Slack, and I Agree'",
+      "summary_en": "Thibault Sottiaux (Tibo), Codex & ChatGPT lead at OpenAI, posted on X: \"Someone said \\\"big\\\" on slack, and I agree.\" The post does not specify the underlying model, feature, or release timeline.",
+      "key_points_en": [
+        "Tibo briefly signaled agreement with a 'big' remark on internal Slack without naming a specific product, model, or launch date."
+      ],
+      "importance_reason_en": "First-hand teaser post from OpenAI's Codex & ChatGPT lead.",
+      "published_at": "2026-12-08T15:53:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:38:18+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2130209164953841732",
+          "url": "https://x.com/thsottiaux/status/2130209164953841732",
+          "collected_at": "2026-12-08T15:38:18+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "elon-musk-universal-epic-income-superintelligence-20261208",
+      "entity_ids": [
+        "grok"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "Elon Musk 转评机器人与超级智能议题：称未来将出现“全民丰裕收入”",
+      "summary_zh": "Elon Musk 在 X 转引其关于“机器人与超级智能将在 5 至 10 年内使财富税争论失去意义”的访谈片段，并发帖称“未来将实现全民丰裕收入（universal epic income）”。",
+      "key_points_zh": [
+        "Elon Musk 转引视频称，机器人与超级智能发展将在 5 至 10 年内让财富税争论变得不再相关。",
+        "其本人配文提出未来将进入“universal epic income”时代。"
+      ],
+      "importance_reason_zh": "SpaceXAI/Grok 负责人关于超级智能与机器人社会经济影响的公开观点。",
+      "title_en": "Elon Musk Predicts 'Universal Epic Income' While Quoting Robots and Superintelligence Outlook",
+      "summary_en": "Elon Musk posted on X that \"The future will have universal epic income,\" quoting a clip summarizing his remarks that robots and superintelligence will make the wealth tax debate irrelevant within 5 to 10 years.",
+      "key_points_en": [
+        "Musk quoted a clip stating that robots and superintelligence will make wealth tax debates irrelevant within 5 to 10 years.",
+        "He commented that the future will bring 'universal epic income'."
+      ],
+      "importance_reason_en": "Public viewpoint from SpaceXAI/Grok leadership on superintelligence and socio-economic transformation.",
+      "published_at": "2026-12-08T14:20:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:38:18+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "elon-musk-x",
+          "content_id": "https://x.com/elonmusk/status/2130185696350761430",
+          "url": "https://x.com/elonmusk/status/2130185696350761430",
+          "collected_at": "2026-12-08T15:38:18+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "opencode-native-rust-client-preview-20261208",
+      "entity_ids": [
+        "opencode"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "OpenCode 推出 Rust 原生终端客户端 opencode-native 0.1.0-preview.1 / .2",
+      "summary_zh": "OpenCode 发布全新的 Rust 编写原生终端客户端 `opencode-native` 首个预览系列（`0.1.0-preview.1` 与随后的 `0.1.0-preview.2`），内置 `opencode 2.4.6` 服务端并与现有 TUI 共享会话和设置，重点降低内存占用并优化媒体预览性能；当前预览仅在 Linux x64 完成实测，macOS 与 Windows 尚未实地测试。",
+      "key_points_zh": [
+        "`opencode-native` 使用 Rust 实现原生终端界面并复用现有 OpenCode 后台服务（压缩包内含 `opencode 2.4.6`），支持与原客户端共存并共享会话与配置。",
+        "`0.1.0-preview.2` 进一步降低内存与加快打开速度：内联视频仅截取首帧并释放解码器、图片缩略图脱离 UI 线程按绘制尺寸解码、长列表视口按需挂载以及空闲时由 `glibc` 归还已释放内存。",
+        "改进全屏媒体查看器快捷键（屏蔽背后 Tab 与会话快捷键，`←/→` 切换条目，`⇧←/⇧→` 跳转或平移）。",
+        "安装与兼容性提示：暂不提供 Alpine/musl 构建；官方说明仅在 Linux x64 实际运行过预览版，需先升级已有 `opencode` 至 2.4.6 及以上，且 `experiments` 下的 `artifacts` 不向后兼容 2.4.5。"
+      ],
+      "importance_reason_zh": "OpenCode 开始以 Rust 重构原生终端客户端，带来显著内存优化与更独立的本地原生体验。",
+      "title_en": "OpenCode Introduces Rust-Based Terminal Client opencode-native 0.1.0-preview.1 / .2",
+      "summary_en": "OpenCode launched `opencode-native` (`0.1.0-preview.1` and `.2`), a new terminal client written in Rust that bundles the `opencode 2.4.6` server and shares sessions/settings with existing installs while substantially lowering memory usage. Preview testing has so far been run only on Linux x64.",
+      "key_points_en": [
+        "`opencode-native` is written in Rust, mirrors the OpenCode TUI, bundles `opencode 2.4.6`, and can run alongside existing OpenCode setups while sharing sessions and settings.",
+        "`0.1.0-preview.2` lowers memory and speeds opens via single-frame video capture, off-UI-thread image decoding, viewport-mounted long lists (e.g. `/models`), freed dialog/sound cleanup, and `glibc` idle memory return.",
+        "Fixes fullscreen media viewer key handling so tab/session shortcuts do not fire behind the viewer and arrow/Shift-arrow keys switch or pan/seek media.",
+        "Compatibility notes: no Alpine/musl builds; tested only on Linux x64 so far; requires existing `opencode` v2.4.6+, and experimental `artifacts` do not downgrade cleanly to 2.4.5."
+      ],
+      "importance_reason_en": "Debuts a native Rust terminal client for OpenCode with major memory and media-handling improvements.",
+      "published_at": "2026-12-08T14:17:09Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:38+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+          "collected_at": "2026-12-08T15:18:38+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1",
+          "collected_at": "2026-12-08T15:18:38+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "hermes-v1-0-0-20261208",
+      "entity_ids": [
+        "hermes"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Hermes Agent 1.0.0（Olympus）正式发布：全新桌面端/Webapp、Hermes Cloud 集成与自管 Prompt 缓存",
+      "summary_zh": "Nous Research 正式发布里程碑版本 `Hermes Agent v1.0.0 — The Olympus Release`（涵盖 v0.23.1–v0.23.6 累计 2.2 万余次提交）。新版本重构了 Desktop 与 Webapp 默认界面、实现 Hermes Cloud 机器登录即用与一键迁移、支持远程/云端 Agent 经授权操控本机、增加开机自启与热添加通道、自动管理 Prompt Cache 续热、崩溃后子代理自动续跑，并将插件目录扩展至 2,900 余项。",
+      "key_points_zh": [
+        "全新工作台与云端集成：重构 Desktop 与 Webapp 默认布局（支持分屏视图与机器/项目分组）；登录 Nous 后自动挂载 Hermes Cloud 机器并支持一键迁移/备份，远端 Agent 可经用户按次或始终授权操控本机终端、文件与屏幕。",
+        "常驻运行与自愈能力：新装默认开机自启，支持不重启热添加通讯通道与等待任务完成后礼貌重启；子代理崩溃或重启后可恢复原会话与目录继续执行（`delegation.auto_resume`）。",
+        "成本与 MCP 管控：新增自动 Prompt Cache 续热（`prompt_caching.cache_ttl: auto`）并在空闲到期前自动压缩与显示实时倒计时；新增统一 `/mcp` 与桌面端 Connections 面板支持实时开关工具和断点退避重连。",
+        "生态与发布说明：插件目录增至 2,900 余项；官方注明该版本在豁免部分测试套件（core Gemini e2e、meta-ai 目录拉取抖动及 Windows x64 安装目录升级测试）后正式发布。"
+      ],
+      "importance_reason_zh": "开源个人/云端持续运行 Agent 框架的 1.0 里程碑大版本，带来远程可控、自愈与成本控制架构升级。",
+      "title_en": "Hermes Agent v1.0.0 (The Olympus Release): Redesigned Desktop/Webapp, Hermes Cloud Integration, and Self-Managing Prompt Cache",
+      "summary_en": "Nous Research released `Hermes Agent v1.0.0 — The Olympus Release`, rolling up v0.23.1–v0.23.6 across ~22,110 commits. Highlights include a redesigned Desktop and Webapp, automatic Hermes Cloud machine discovery and migration, authorized local-computer control from remote agents, login startup with live channel additions, automatic prompt-cache management, crash-resilient subagents, unified `/mcp` controls, and 2,900+ plugins.",
+      "key_points_en": [
+        "Redesigned workspace & cloud: New default Desktop/Webapp layout with split views; signing in surfaces Hermes Cloud machines and two-click agent transfer, while remote agents can run terminal/file/screen actions locally when explicitly permitted.",
+        "Always-on & resilient agents: Fresh installs run at login, add messaging channels without restarts, restart politely after active work finishes, and resume crashed or restarted subagents (`delegation.auto_resume`).",
+        "Prompt cache & MCP panel: Auto-manages prompt cache warmth (`prompt_caching.cache_ttl: auto`) with live countdowns and pre-expiry compaction; `/mcp` and Connections centralize live tool toggles, sign-in, and auto-reconnection.",
+        "Ecosystem & release note: Plugin catalog grew to 2,900+ entries; published with waived CI test flags on a Gemini e2e move, a transient meta-ai egress flake, and a Windows x64 updater harness check."
+      ],
+      "importance_reason_en": "Major 1.0 milestone introducing always-on local/cloud agent orchestration, self-managed prompt caching, and a 2,900+ plugin catalog.",
+      "published_at": "2026-12-08T12:23:18Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:38+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "related_event_ids": [
+        "hermes-v0-23-6-20261202"
+      ],
+      "sources": [
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "collected_at": "2026-12-08T15:18:38+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "opencode-2-4-6-20261208",
+      "entity_ids": [
+        "opencode"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "OpenCode 2.4.6：Gemini 原生 API 音视频直读、媒体超限自动恢复与企业远程配对禁用策略",
+      "summary_zh": "OpenCode 发布正式版 `v2.4.6`，新增在 Gemini 原生 API（`generate-content` 与 `interactions`）上直接读取 15 种音视频格式、请求超限自动裁剪旧内联媒体与拦截加密 PDF、Desktop `@` 内联附件提及，以及允许企业管理员通过 `experimental.server.pair` 策略完全禁用远程配对与隧道。",
+      "key_points_zh": [
+        "媒体读取与自动恢复：支持 `read` 工具在 Gemini 原生路由直接内联读取 15 种音视频格式（含 60 MiB / 4 片段至 30 MiB / 2 片段滚动预算）；当供应商因附件过多或请求体过大拒收时，自动裁剪较早内联媒体后再降级压缩，并在发送前拦截加密 PDF。",
+        "企业安全策略：新增受管策略 `experimental.server.pair`，企业管理员拒绝后可关闭配对链接、配对会话、非回环 HTTP 请求及远程隧道启动，同时保持本地访问正常。",
+        "Code Mode 与 Desktop：Code Mode 新增 `classify` 工具、`decision` 模型角色及 `psychoscript` 升级至 0.15.0；Desktop 支持粘贴图片自动插入 `@filename` 标记及 `@` 缩略图选择；移除实验性 `/speed`、`/fast` 与 `model_speeds` 开关。",
+        "关键修复：将 OpenCode Go 的 403 订阅拒收（暂停/过期）归类为 `provider.go-access` 而非凭证错误以免反复弹窗重登，并支持在 TUI `/usage` 展示 Go 的 5 小时、周、月额度窗口；同时修复图像 MIME 魔数校验与启动剥离 `OSC7577_TOKEN`。"
+      ],
+      "importance_reason_zh": "补齐原生多模态音视频读取、媒体超限容错及企业级远程访问隔离控制。",
+      "title_en": "OpenCode v2.4.6: Native Gemini Audio/Video Reading, Media Auto-Recovery, and Enterprise Remote-Pair Lockout",
+      "summary_en": "OpenCode shipped `v2.4.6`, adding native audio and video file reading on Gemini APIs, automatic recovery from oversized media payloads and password-protected PDFs, Desktop inline `@` attachment mentions, and an enterprise policy (`experimental.server.pair`) to disable remote pairing and tunnels.",
+      "key_points_en": [
+        "Multimodal reading & recovery: `read` tool detects and reads 15 audio/video formats inline on Gemini native routes (`generate-content` and `interactions`) with rolling budgets; sessions auto-trim older inline media before compaction on payload/count rejections and block encrypted PDFs pre-send.",
+        "Enterprise access policy: Adds `experimental.server.pair` managed policy action so admins can block pairing links, paired sessions, non-loopback HTTP requests, and remote tunnel startup while preserving local usage.",
+        "Code Mode & Desktop: Adds `classify` tool, `decision` model role, and `psychoscript` 0.15.0 in Code Mode; Desktop composer inserts `@filename` pills on image paste and lists attachment thumbnails on `@`; removes experimental `/speed`, `/fast`, and `model_speeds`.",
+        "Fixes & Go usage: Classifies OpenCode Go 403 subscription refusals as `provider.go-access` instead of credential failures, displays OpenCode Go 5-hour/weekly/monthly allowance windows in `/usage`, validates image magic bytes, and strips `OSC7577_TOKEN` from child processes."
+      ],
+      "importance_reason_en": "Delivers native multimodal media reading, robust payload recovery, and enterprise remote-access governance.",
+      "published_at": "2026-12-08T06:21:40Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:38+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+          "collected_at": "2026-12-08T15:18:38+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "openai-millennium-partnership-20261208",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability"
+      ],
+      "title_zh": "OpenAI 与投资机构 Millennium 达成多年期协议，扩大 ChatGPT 与 Codex 使用规模",
+      "summary_zh": "OpenAI 官方发布简讯，宣布与投资公司 Millennium 达成多年期合作协议，扩大该机构对 ChatGPT 与 Codex 的使用权限，OpenAI 工程师将继续与 Millennium 团队协作。",
+      "key_points_zh": [
+        "Millennium 通过多年期协议扩大内部对 ChatGPT 与 Codex 的访问范围。",
+        "OpenAI 工程师将继续直接配合该投资机构的团队推进落地（当前官方订阅仅提供简短摘要）。"
+      ],
+      "importance_reason_zh": "头部对冲基金扩大 ChatGPT 与 Codex 企业级部署，体现金融机构对编程及研究 Agent 的长期采用。",
+      "title_en": "Millennium Expands ChatGPT and Codex Access Under Multiyear OpenAI Agreement",
+      "summary_en": "OpenAI announced a multiyear agreement with investment firm Millennium to expand access to ChatGPT and Codex across the firm, with OpenAI engineers continuing to work alongside Millennium's teams.",
+      "key_points_en": [
+        "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+        "OpenAI engineers will continue working directly with the investment firm's teams (summary based on feed excerpt)."
+      ],
+      "importance_reason_en": "Major financial institution expanding multiyear enterprise adoption of ChatGPT and Codex.",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:28:28+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/millennium-expands-openai-access",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "collected_at": "2026-12-08T15:28:28+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-123-series-20261208",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Copilot CLI 1.0.123 连续迭代（1.0.123-0 至 1.0.123-2）：支持设置开启 PTC、SKILL_CHAR_BUDGET 与沙箱续跑",
+      "summary_zh": "GitHub Copilot CLI 连续发布 `1.0.123-0`、`1.0.123-1` 与 `1.0.123-2` 版本，支持在 `/settings` 启用程序化工具调用（PTC）、新增 `SKILL_CHAR_BUDGET` 技能提示词预算控制、支持 Windows 沙箱降权重试及命令被拦截后保留上下文续跑，并修复了会话内部文件权限校验等安全与稳定性问题。",
+      "key_points_zh": [
+        "工具与预算控制：`1.0.123-0` 支持在 `/settings` 中开启可选的程序化工具调用（重启生效）；技能信息超额裁剪时发出提示并可通过 `SKILL_CHAR_BUDGET` 调整上限。",
+        "沙箱与续跑体验：`1.0.123-2` 在受支持 Windows 主机被 IT 策略拦截时尝试以更窄权限重建沙箱；沙箱中途阻断命令后允许补充路径并让 Copilot 接着执行而无需重跑已完成步骤。",
+        "画布与长会话优化：`1.0.123-1` 允许 Agent 加载并导航 Session Log Viewer 画布；`1.0.123-0` 降低长会话内存占用、减少工作区只读链式命令审批频率，并确保流式输出突发时托管/共享会话不掉线。",
+        "安全与交互修复：访问内部会话文件改为执行正常权限检查（不再自动视为受信任工作区文件）、修复主对话引导中断子代理等待、文件夹信任误报受管策略警告以及沙箱下 `grep`/`glob` 无法读取扩展 SDK 路径等问题。"
+      ],
+      "importance_reason_zh": "引入可选 PTC 调用与沙箱中途续跑能力，并修复内部会话文件权限检查漏洞。",
+      "title_en": "Copilot CLI 1.0.123-0 to 1.0.123-2: Opt-In Programmatic Tool Calling, SKILL_CHAR_BUDGET, and Sandbox Recovery",
+      "summary_en": "GitHub Copilot CLI shipped `1.0.123-0`, `1.0.123-1`, and `1.0.123-2`, introducing opt-in programmatic tool calling in `/settings`, `SKILL_CHAR_BUDGET` warnings, Windows narrower-permission sandbox retries, mid-command sandbox unblock continuation, and normal permission checks for internal session files.",
+      "key_points_en": [
+        "Tool calling & skill budget: `1.0.123-0` adds opt-in programmatic tool calling in `/settings` (off by default, restart required) and warns with `SKILL_CHAR_BUDGET` guidance when skill prompt data is truncated.",
+        "Sandbox resilience: `1.0.123-2` retries Windows sandbox creation with narrower permissions when blocked by IT policy, and lets users add blocked paths mid-command so Copilot continues without re-running prior steps.",
+        "Session canvases & stability: `1.0.123-1` lets agents inspect and navigate Session Log Viewer canvases; `1.0.123-0` lowers memory use in long sessions, reduces read-only chained command prompts, and prevents output bursts from dropping hosted sessions.",
+        "Security & UX fixes: Enforces normal permission checks on internal session files instead of auto-trusting them, fixes subagents stopping early when steering main turns, fixes false folder-trust policy warnings, and enables `grep`/`glob` on extension SDK paths."
+      ],
+      "importance_reason_en": "Adds opt-in programmatic tool calling, resilient sandbox continuation, and internal session permission hardening.",
+      "published_at": "2026-12-08T02:13:12Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:27:49+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-2",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-2",
+          "collected_at": "2026-12-08T15:27:49+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-1",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-1",
+          "collected_at": "2026-12-08T15:27:49+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-0",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-0",
+          "collected_at": "2026-12-08T15:27:49+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "qoder-0-6-6-20261208",
+      "entity_ids": [
+        "qoder"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Qoder 0.6.6：跨设备协作、QBot 任务审批与 macOS 内置浏览器登录态导入",
+      "summary_zh": "Qoder 发布 `0.6.6` 版本（2026-12-08），升级内置浏览器（支持清理缓存、历史检索及在 macOS 授权导入受支持浏览器登录态）、新增云端任务只读预览 PDF/Office 文档、QBot 本地执行审批卡片与手机端远程设备控制，并支持用户级 Skill 精细启停控制。",
+      "key_points_zh": [
+        "内置浏览器与云端预览：内置浏览器新增缓存清理、历史搜索与下载管理，macOS 支持授权从本地受支持浏览器导入网站登录会话；云端任务支持直接只读预览 PDF、DOCX、XLSX 和 PPTX。",
+        "跨设备协作与控制：聊天内新增 QBot 本机任务审批卡片；经授权后可从手机修改远程电脑的远程控制与防休眠设置；Discussion 支持另一台设备登录同一账号续聊及允许 Agent 响应未 `@` 提及的消息。",
+        "工作区与 Skill 管理：扩展管理移至独立侧栏；本地用户级 Skill 支持设为开启、仅手动调用或关闭；置顶项目同步至同账号其他设备。",
+        "关键修复：修复 SSH 重连失败中断已接收远程任务、保存项目关联本地目录冲突、QBot 欠费提示缺失充值链接以及刷新 Word 文档丢失未保存更改等问题。"
+      ],
+      "importance_reason_zh": "强化跨设备会话接续、浏览器登录态无缝导入与本地 Agent 安全审批工作流。",
+      "title_en": "Qoder 0.6.6: Cross-Device Collaboration, QBot Task Approval, and Browser Session Import on macOS",
+      "summary_en": "Qoder `0.6.6` (Dec 8, 2026) updates its built-in browser with session import from supported macOS browsers, adds read-only cloud previews for PDF/Office files, introduces in-chat QBot execution approvals, enables remote keep-awake controls from mobile, and adds per-skill invocation controls.",
+      "key_points_en": [
+        "Built-in browser & cloud previews: Built-in browser adds cache clearing, history search, downloads manager, and authorized macOS browser session import; cloud tasks preview PDF, DOCX, XLSX, and PPTX read-only.",
+        "Cross-device workflows: Chat cards let users approve or decline QBot tasks on their computer; phones can adjust remote-control and keep-awake settings on authorized computers; Discussion chats sync across signed-in devices.",
+        "Workspace & skill controls: Moves extensions to the Extensions sidebar, adds Enabled / Manual-only / Off controls for local user skills, and syncs pinned projects across devices.",
+        "Fixes: Prevents failed SSH reconnects from aborting accepted remote tasks, resolves local folder linking conflicts, fixes missing billing links on QBot credit errors, and prevents Word refresh data loss."
+      ],
+      "importance_reason_en": "Advances multi-device agent continuity, macOS browser session reuse, and explicit QBot execution approvals.",
+      "published_at": "2026-12-08",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-08T15:27:16+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "qoder-official",
+          "content_id": "https://docs.qoder.com/release-notes/qoder#december-8-2026::0.6.6",
+          "url": "https://docs.qoder.com/release-notes/qoder#december-8-2026",
+          "collected_at": "2026-12-08T15:27:16+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "zcode-4-2-0-20261208",
+      "entity_ids": [
+        "zcode"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "ZCode 4.2.0：支持加油包、官方 Google API / Gemini 4 与 MiniMax M4，并拦截伪造工作流指令",
+      "summary_zh": "ZCode 发布 `4.2.0` 版本，新增加油包（booster packs）购买支持、官方 Google API 与 Gemini 4 模型参数配置、MiniMax M4 与 TokenHub 聚合入口，并在默认模式下加入记忆文件修改确认及工作流指令白名单拦截等多项安全与稳定性修复。",
+      "key_points_zh": [
+        "模型与套餐扩展：新增购买加油包（booster packs）支持；接入官方 Google API 与 Gemini 4 参数配置；新增 MiniMax M4 模型与 TokenHub 聚合入口。",
+        "交互与上下文：通过应用打开的文件将自动加入当前会话且支持直接预览图片；非法子代理命名即时内联提示规则并屏蔽保留名称；附件上限提升至 10 个。",
+        "安全与可靠修复：默认模式下修改记忆文件前需确认；工作流脚本仅可执行已声明命令并拦截伪造请求；改进输出/思考死循环重复问题；Windows 卸载/更新按清单校验以防误删用户文件，并脱敏反馈日志。"
+      ],
+      "importance_reason_zh": "扩大模型与额度补给支持，并强化工作流指令白名单校验与记忆写入安全确认。",
+      "title_en": "ZCode 4.2.0 Adds Booster Packs, Official Google API / Gemini 4 Config, MiniMax M4, and Workflow Command Whitelisting",
+      "summary_en": "ZCode `4.2.0` adds support for purchasing booster packs, configuring the official Google API with Gemini 4 parameters, MiniMax M4, and TokenHub aggregation, alongside security fixes requiring confirmation for memory edits and blocking undeclared workflow commands.",
+      "key_points_en": [
+        "Models & quota: Adds booster pack purchasing, official Google API with Gemini 4 parameter controls, MiniMax M4, and the TokenHub aggregation entry.",
+        "Session UX: Files opened with ZCode join the active session with direct image preview, invalid subagent names show inline rules, and session attachment limit rises from 8 to 10.",
+        "Security & reliability fixes: Requests confirmation before editing memory files in default mode, blocks forged workflow commands outside declared scripts, reduces output/thinking repetition loops, validates Windows cleanup manifests, and sanitizes feedback logs."
+      ],
+      "importance_reason_en": "Expands Gemini 4 / MiniMax M4 and TokenHub support while hardening workflow command execution and memory safety.",
+      "published_at": "2026-12-08",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-08T15:29:12+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "zcode-official",
+          "content_id": "https://zcode.z.ai/en/changelog::4.2.0",
+          "url": "https://zcode.z.ai/en/changelog",
+          "collected_at": "2026-12-08T15:29:12+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-2-1-339-20261207",
+      "entity_ids": [
+        "claude-code"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Claude Code 2.1.339：Bedrock/Vertex/Foundry 上线 Haiku 5.5、全平台 AOT 预编译与多账号保护",
+      "summary_zh": "Anthropic 发布 Claude Code `2.1.339`，在 Bedrock、Vertex 与 Foundry 的 `/model` 中加入 Haiku 5.5，将全平台二进制改为 AOT 预编译，为 Code Mode 引入 Remote Control、`/background` 与 `/fork`，并增加跨账号续聊确认、macOS 14+ 计算机操控门槛及自托管 runner 破坏性配置升级要求。",
+      "key_points_zh": [
+        "模型与运行架构：在 Bedrock、Vertex、Foundry 的 `/model` 新增 Haiku 5.5；全平台二进制改为 AOT 预编译（忽略 `BUN_INSPECT` 与多数 `BUN_OPTIONS`，Linux/macOS 需至少 540 KB 栈限制）；Mods 新增 `from` 缓存前缀续聊选项并关闭 JIT。",
+        "Remote Control 与 Code Mode：Code Mode 新增 Remote Control、`/background` 和 `/fork`；Remote Control 支持查看运行中命令的实时输出并在 claude.ai/code 选择子目录（需 v2.1.334+）；终端内默认开启 Remote Control 前将先询问（管理员可通过 MDM 配置）。",
+        "VS Code 与权限体验：VS Code 新界面新增后续任务一键建议、聊天内查找（`Ctrl/Cmd+F`）、自动/按需重命名会话、MCP 输入表单及会话/提示词跳转命令；多账号会话恢复前弹出确认并新增 `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1`。",
+        "兼容性与安全警示：macOS 计算机操控需 macOS 14+ 并拦截禁用列表应用；直连或网关会话新增内置 auto mode 安全检查即将停用及 hook 变更警告；自托管 runner `--trust-workspace false` 与 Kubernetes ConfigMap 挂载配置引入破坏性调整并撤回 2.1.337 云会话限额重试修复。"
+      ],
+      "importance_reason_zh": "包含云平台 Haiku 5.5 接入、AOT 二进制架构切换及多项影响企业自托管 runner 与插件兼容性的破坏性变更。",
+      "title_en": "Claude Code 2.1.339: Haiku 5.5 on Bedrock/Vertex/Foundry, AOT Binaries, and Multi-Account / Runner Controls",
+      "summary_en": "Claude Code `2.1.339` adds Haiku 5.5 to `/model` on Bedrock, Vertex, and Foundry, switches binaries across platforms to AOT compilation, brings Remote Control and `/fork` to Code Mode, adds multi-account continuation prompts, and introduces breaking self-hosted runner config changes.",
+      "key_points_en": [
+        "Models & runtime: Adds Haiku 5.5 on Bedrock, Vertex, and Foundry; compiles binaries ahead of time across platforms (ignoring `BUN_INSPECT` and most `BUN_OPTIONS`, requiring 540 KB+ stack on Linux/macOS); adds cached-prefix `from` to Mods.",
+        "Remote Control & Code Mode: Brings Remote Control, `/background`, and `/fork` to Code Mode, adds live command output and claude.ai/code subfolder picking (v2.1.334+), and requires terminal confirmation before enabling Remote Control by default.",
+        "VS Code & account safety: New VS Code look adds suggested follow-up tasks, chat Find (`Ctrl/Cmd+F`), session renaming, and MCP input forms; prompts before continuing a session on a different account/org (`CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to disable).",
+        "Breaking & compatibility changes: Requires macOS 14+ for computer use, warns on upcoming end of built-in auto mode safety check for direct/gateway sessions, reverts the 2.1.337 cloud-limit fix, and introduces breaking self-hosted runner `--trust-workspace false` and Kubernetes ConfigMap requirements."
+      ],
+      "importance_reason_en": "Major release spanning cloud Haiku 5.5 support, AOT binaries, Code Mode Remote Control, and breaking enterprise runner changes.",
+      "published_at": "2026-12-07T21:28:23+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:38+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "claude-code-changelog",
+          "content_id": "https://code.claude.com/docs/en/changelog#2-1-339",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-339",
+          "collected_at": "2026-12-08T15:18:38+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-122-20261207",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot CLI 1.0.122 正式发布：整合跨工作区 MCP、组织强制沙箱与 Browser Use 0.3.0",
+      "summary_zh": "GitHub 正式发布 Copilot CLI `1.0.122`，汇集并正式落地了先前预构建的组织强制沙箱下允许 `allow-all`、跨工作区本地 MCP 配置 `workspaceIndependent: true`、Session tab 锁定组织 Copilot Fusion 档位及插件提供方防终端转义注入等多项功能与安全修复。",
+      "key_points_zh": [
+        "组织安全与策略：允许组织仅在强制沙箱条件下开放 `allow-all` 模式且保持外部工具单独审批；托管策略刷新失败且无本地缓存时保持封锁受限操作。",
+        "MCP 与会话能力：支持 `workspaceIndependent: true` 加速本地 MCP 跨工作区复用；修复 Entra 登录提前失效自动续签、`gh auth token` 超时重试及工具搜索后 GPT 模型误判 MCP 工具不可用的问题。",
+        "集成与修复：更新 Browser Use 至 0.3.0（含浏览器配置文件提示），支持非字符串 ID token 下刷新 MCP OAuth 令牌，按纯文本渲染 `/model` 中的插件提供方名称防范转义序列篡改界面。"
+      ],
+      "importance_reason_zh": "1.0.122 稳定版正式落地组织强制沙箱、MCP OAuth 兼容性与提示器安全加固。",
+      "title_en": "GitHub Copilot CLI 1.0.122 GA: Mandatory-Sandbox Allow-All, Cross-Workspace MCP, and Browser Use 0.3.0",
+      "summary_en": "GitHub released Copilot CLI `1.0.122` GA, stabilizing org-level `allow-all` gated on mandatory sandboxing, `workspaceIndependent: true` for faster local MCP servers, automatic Entra token renewal, Browser Use 0.3.0, and plain-text plugin manifest rendering in `/model`.",
+      "key_points_en": [
+        "Org policy & sandboxing: Lets organizations allow `allow-all` mode only with mandatory sandbox enforcement while keeping external tools separately authorized, and keeps restricted actions blocked if a required managed-settings refresh fails.",
+        "MCP & auth reliability: Adds `workspaceIndependent: true` in MCP configs, auto-renews rejected Microsoft Entra sign-ins, retries `gh auth token` timeouts, and keeps previously searched MCP tools usable for GPT models.",
+        "Integrations & hardening: Updates Browser Use to 0.3.0, handles non-string ID tokens and missing token types during MCP OAuth refresh, and renders plugin provider names as plain text in `/model`."
+      ],
+      "importance_reason_en": "GA release consolidating enterprise sandbox enforcement, MCP OAuth reliability, and terminal picker security fixes.",
+      "published_at": "2026-12-07T14:55:03Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:27:49+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "related_event_ids": [
+        "copilot-cli-1-0-122-preview-20261204"
+      ],
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.122",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122",
+          "collected_at": "2026-12-08T15:27:49+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kimi-code-2-9-1-desktop-1-6-1-20261207",
+      "entity_ids": [
+        "moonshot",
+        "kimi-code"
+      ],
+      "kind": "update",
+      "topics": [
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Kimi Code CLI 2.9.1 与 Desktop 1.6.1：修复第三方兼容接口 HTTP 400 并保留无效工具调用上下文",
+      "summary_zh": "Moonshot AI 同步发布 Kimi Code CLI `2.9.1` 与 Kimi Code Desktop `1.6.1` 维护版本，重点修复 OpenAI 兼容第三方提供商返回自定义扩展字段及 MCP 工具缺少或空参数 Schema 导致的 HTTP 400 错误，并调整无效工具调用参数的错误处理流程以供 Agent 自纠。",
+      "key_points_zh": [
+        "OpenAI 兼容与 MCP 修复：修复调用 OpenAI 兼容第三方提供商返回自定义扩展字段后，后续请求报 HTTP 400 的问题；修复 MCP 服务器或自定义工具提供空或无类型参数 Schema 时引发的 HTTP 400 报错。",
+        "无效工具调用透明化：不再在后台静默重试无效工具调用参数，而是将其作为失败工具结果返回给 Agent 自行修正，同时在对话中完整保留该次失败调用、前置文本与 Token 用量。"
+      ],
+      "importance_reason_zh": "修复第三方 OpenAI 兼容提供商与 MCP 工具 Schema 的关键兼容性报错。",
+      "title_en": "Kimi Code CLI 2.9.1 & Desktop 1.6.1 Fix Third-Party OpenAI-Compatible and MCP HTTP 400 Errors",
+      "summary_en": "Moonshot AI released Kimi Code CLI `2.9.1` and Desktop `1.6.1`, fixing HTTP 400 failures triggered by custom extension fields from third-party OpenAI-compatible providers and empty/untyped MCP tool parameter schemas, while surfacing invalid tool call arguments directly in conversation for agent self-correction.",
+      "key_points_en": [
+        "Compatibility fixes: Resolves HTTP 400 errors on follow-up turns after OpenAI-compatible providers return custom extension fields, and fixes HTTP 400 failures when MCP or user tools define empty or untyped parameter schemas.",
+        "Transparent tool recovery: Stops silently retrying invalid tool call arguments in the background, returning them as failed tool results while preserving the failed call, assistant text, and token usage in conversation."
+      ],
+      "importance_reason_en": "Resolves critical HTTP 400 compatibility failures for third-party providers and MCP tool schemas.",
+      "published_at": "2026-12-07T13:01:56Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:43+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "related_event_ids": [
+        "kimi-code-cli-2-9-0-20261203",
+        "kimi-code-desktop-1-6-0-20261203"
+      ],
+      "sources": [
+        {
+          "source_id": "kimi-code-releases",
+          "content_id": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.1",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.1",
+          "collected_at": "2026-12-08T15:18:43+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "kimi-code-releases",
+          "content_id": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.1",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.1",
+          "collected_at": "2026-12-08T15:18:43+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "cursor-multiplayer-cloud-agents-20261207",
+      "entity_ids": [
+        "cursor",
+        "grok"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "availability"
+      ],
+      "title_zh": "Cursor（Grok Build）推出全域多人协作 Cloud Agents：团队服务账号运行、按当前引导者鉴权与计费",
+      "summary_zh": "Cursor（现更名为 Grok Build）公告在 Slack、Microsoft Teams、GitHub PR、Linear 和 Jira 等共享协作面全面启用默认多人协作 Cloud Agents。队友可在同一线程中随时 `@Build` 或 `@cursor` 追加上下文与引导任务；Agent 统一在团队服务账号下运行，不挂载个人密钥或个人文件，但动作权限、提交署名与用量计费均归属当前引导者。",
+      "key_points_zh": [
+        "线程内多人协同：在 Slack/Teams 频道或 GitHub PR 中提及 `@Build` 或 `@cursor`，同团队且具备仓库权限的成员均可在线程中即时接管、补充信息或响应权限审批，无需打断既有执行。",
+        "团队服务账号隔离：共享面启动的 Cloud Agent 运行于团队级服务账号而非发起者个人账号，默认不再加载个人密钥、个人文件或个人 Skill，需将依赖迁移至团队/环境配置。",
+        "按当前操作者鉴权与归因：Agent 执行时动态采用当前引导成员的凭证、私聊路由审批请求、以其名义发起 PR/署名提交并将用量计费归属该成员。",
+        "使用条件：需在 Cloud Agents 设置中开启 **Team Followups**；个人自托管机、个人环境或限制个人使用的团队中仍回退为个人账号运行。"
+      ],
+      "importance_reason_zh": "重构团队共享面 Agent 的安全与计费隔离模型，实现安全的多人接力协作。",
+      "title_en": "Cursor (Grok Build) Introduces Multiplayer Cloud Agents with Service-Account Isolation and Per-Steerer Billing",
+      "summary_en": "Cursor (now Grok Build) rolled out default multiplayer Cloud Agents across Slack, Microsoft Teams, GitHub PRs, Linear, and Jira. Teammates can steer agents in-thread via `@Build` or `@cursor`, while agents execute under team service accounts without personal secrets and attribute auth, commits, and billing to the active steerer.",
+      "key_points_en": [
+        "In-thread multiplayer steering: Mentioning `@Build` in Slack/Teams or `@cursor` on GitHub PRs lets authorized teammates add context, steer running agents, and respond to private permission prompts.",
+        "Team service-account isolation: Shared-surface Cloud Agents run under team-owned service accounts and no longer load personal secrets, personal files, or personal skills.",
+        "Per-user auth, attribution, and billing: Actions, private approvals, PR authorship, commit attribution, and usage billing follow whichever teammate is actively steering the agent.",
+        "Rollout notes: Requires **Team Followups** enabled in Cloud Agents settings; personal self-hosted machines and personal environments continue running under personal accounts."
+      ],
+      "importance_reason_en": "Establishes secure credential isolation and per-user attribution/billing for collaborative team Cloud Agents.",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:25+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "cursor-official",
+          "content_id": "https://cursor.com/changelog/multiplayer-slack",
+          "url": "https://cursor.com/changelog/multiplayer-slack",
+          "collected_at": "2026-12-08T15:18:25+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "openrouter-video-api-pricing-comparison-20261207",
+      "entity_ids": [
+        "openrouter"
+      ],
+      "kind": "update",
+      "topics": [
+        "pricing"
+      ],
+      "title_zh": "OpenRouter 发布 28 款视频生成 API 每秒价格对比快照",
+      "summary_zh": "OpenRouter 发布对 28 款视频生成模型 API 每秒价格的对比分析（基于 2026 年 11 月 18 日价格快照）。根据摘要，HeyGen Video 与 Grok Imagine Video 1.5 Lite 在 480p 档位均以每秒 $0.02 并列标准价最低；叠加 HeyGen 符合条件的 5 折促销后，5 秒片段可降至 $0.05（每秒 $0.01）。",
+      "key_points_zh": [
+        "OpenRouter 基于 2026-11-18 快照对比了 28 款视频生成模型 API 的每秒费率。",
+        "摘要显示 HeyGen Video 与 Grok Imagine Video 1.5 Lite 的 480p 标准价同为 $0.02/秒；HeyGen 叠加 50% 促销后测试 5 秒视频花费 $0.05（折合 $0.01/秒，当前订阅仅提供正文摘要）。"
+      ],
+      "importance_reason_zh": "提供多厂商视频生成 API 在统一路由平台上的横向价格基准数据。",
+      "title_en": "OpenRouter Publishes Per-Second API Pricing Comparison Across 28 Video Generation Models",
+      "summary_en": "OpenRouter published a per-second pricing comparison across 28 video generation APIs based on its November 18, 2026 snapshot. In the feed excerpt, HeyGen Video and Grok Imagine Video 1.5 Lite tied at $0.02/sec at 480p, while HeyGen's eligible 50% promotion lowered a five-second clip to $0.05 ($0.01/sec).",
+      "key_points_en": [
+        "Compares per-second API pricing across 28 video generation models using OpenRouter's November 18, 2026 snapshot.",
+        "Reports HeyGen Video and Grok Imagine Video 1.5 Lite tied at $0.02/sec at 480p, with HeyGen's 50% promotion bringing a five-second clip to $0.05 ($0.01/sec) in the available excerpt."
+      ],
+      "importance_reason_en": "Provides cross-vendor per-second pricing benchmarks for video generation APIs on OpenRouter.",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:43+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "openrouter-official",
+          "content_id": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/",
+          "url": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/",
+          "collected_at": "2026-12-08T15:18:43+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "openrouter-deepseek-vs-claude-usage-report-20261207",
+      "entity_ids": [
+        "openrouter",
+        "deepseek",
+        "anthropic"
+      ],
+      "kind": "update",
+      "topics": [
+        "pricing",
+        "capability"
+      ],
+      "title_zh": "OpenRouter 发布 DeepSeek 与 Claude 真实编程 Agent 成本实测对比",
+      "summary_zh": "OpenRouter 发布针对编程 Agent 的 DeepSeek 与 Claude 价格与实测用量对比：在平台 10 至 49 轮的真实 Claude Code 会话中，DeepSeek V4.1 Flash 1017 中位单次会话成本为 $0.027，Claude Haiku 5.5 为 $0.043，Claude Sonnet 5.5 为 $0.53，Claude Opus 5.5 为 $1.33。OpenRouter 建议常规明确任务选用 DeepSeek V4.1 Flash 1017，复杂推理任务选用 Sonnet 5.5 或 Opus 5.5。",
+      "key_points_zh": [
+        "OpenRouter 统计 10–49 轮真实 Claude Code 会话的中位花费：DeepSeek V4.1 Flash 1017 为 $0.027、Claude Haiku 5.5 为 $0.043、Claude Sonnet 5.5 为 $0.53、Claude Opus 5.5 为 $1.33。",
+        "平台基于成本与推理榜单表现给出选型建议：常规且需求明确的编码任务优先 DeepSeek V4.1 Flash 1017，需求模糊或高难度推理任务优先 Claude Sonnet 5.5 / Opus 5.5（基于订阅摘要）。"
+      ],
+      "importance_reason_zh": "披露编程 Agent 在真实多轮对话中各主力模型的实测单会话中位成本，具有直接工程选型参考价值。",
+      "title_en": "OpenRouter Compares Real-World Claude Code Session Costs Between DeepSeek and Claude",
+      "summary_en": "OpenRouter compared DeepSeek and Claude pricing and real usage across 10-to-49-turn Claude Code sessions: median costs were $0.027 on DeepSeek V4.1 Flash 1017, $0.043 on Claude Haiku 5.5, $0.53 on Claude Sonnet 5.5, and $1.33 on Claude Opus 5.5.",
+      "key_points_en": [
+        "Measured median session costs across 10–49 turn Claude Code runs on OpenRouter: $0.027 (DeepSeek V4.1 Flash 1017), $0.043 (Claude Haiku 5.5), $0.53 (Claude Sonnet 5.5), and $1.33 (Claude Opus 5.5).",
+        "Recommends DeepSeek V4.1 Flash 1017 for routine well-specified agent work and Claude Sonnet 5.5 or Opus 5.5 for ambiguous specs and hard reasoning (based on feed excerpt)."
+      ],
+      "importance_reason_en": "Publishes empirical multi-turn coding agent median costs comparing DeepSeek and Claude models.",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:43+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "openrouter-official",
+          "content_id": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+          "url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+          "collected_at": "2026-12-08T15:18:43+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "devin-windsurf-updates-20261207",
+      "entity_ids": [
+        "devin"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Devin / Windsurf 更新（12-07）：嵌入式 IDE 原生预览音视频/PDF、自定义 Reviewer 可读插件参考文件",
+      "summary_zh": "Cognition 发布 Devin / Windsurf 2026-12-07 更新：嵌入式 IDE 与附件查看器支持直接预览图片、SVG、PDF 及内联播放音视频；自定义 Devin Review 可读取插件附带的参考文本（不作为可执行规则/Hook 运行）；企业集中托管 Review 设置；安全扫描最短频率由每小时改为每日，并统一收紧受控外部媒体自动加载。",
+      "key_points_zh": [
+        "IDE 与媒体查看：工作区嵌入式 IDE 标签支持直接渲染图片、SVG、PDF、视频和音频；会话记录中的音频附件支持内联播放且刷新过期 URL 后保留播放进度。",
+        "Devin Review 与企业设置：遵循插件 Skill 的自定义 Reviewer 可读取该插件的其他文本文件作参考（仅作文本不执行）；组织级 Review 设置统一跳转至企业设置页；环境构建日志改为按命令实时流式输出。",
+        "安全与协作：安全扫描新建计划最短周期调整为每日（移除每小时），威胁详情页附带公开参考链接；开启外部内容审批时记录/收件箱/制品/预览中的外链媒体均等待点击加载；Slack `!ask` 与 Teams `ask` 改为仅流式输出最终答案。"
+      ],
+      "importance_reason_zh": "完善嵌入式多模态文件预览、自定义代码评审参考上下文以及外部媒体与安全扫描治理。",
+      "title_en": "Devin / Windsurf Updates (Dec 7): Native IDE Media Previews, Plugin Reference Files in Review, and Security Controls",
+      "summary_en": "Cognition's December 7 Devin / Windsurf update enables inline rendering of images, SVGs, PDFs, video, and audio in the embedded IDE, lets custom Devin Review rules read plugin reference files without executing them, centralizes org review settings in Enterprise, sets daily as the shortest security scan cadence, and enforces external-media click-to-load.",
+      "key_points_en": [
+        "IDE & attachment media: Images, SVGs, PDFs, video, and audio render directly in embedded workspace IDE tabs; audio attachments play inline and preserve playback position across URL refreshes.",
+        "Devin Review & build logs: Custom reviewers following a plugin skill can mirror the plugin's text files as non-executable reference material; org review settings point to enterprise settings; environment build logs now stream as commands run.",
+        "Security & Slack/Teams: New security scan schedules drop hourly frequency in favor of daily minimum and link public advisories; external media across transcripts, Inbox, artifacts, and previews obeys click-to-load policies; Slack/Teams `ask` streams answers only."
+      ],
+      "importance_reason_en": "Enhances embedded workspace media handling, custom review context, and enterprise external-content security.",
+      "published_at": "2026-12-07",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-08T15:27:16+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "devin-changelog",
+          "content_id": "https://docs.devin.ai/release-notes/overview#december-7-2026",
+          "url": "https://docs.devin.ai/release-notes/overview#december-7-2026",
+          "collected_at": "2026-12-08T15:27:16+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "siliconflow-xingchen-asr-billing-20261207",
+      "entity_ids": [
+        "siliconflow"
+      ],
+      "kind": "update",
+      "topics": [
+        "pricing"
+      ],
+      "title_zh": "硅基流动公告：XingChenAGI 4 款语音识别模型将于 12 月 14 日起转为付费（¥0.000168/秒）",
+      "summary_zh": "硅基流动发布模型价格调整公告，宣布 `XingChenAGI/XingChenASR-V3.2`、`XingChenGSR-V1.0`、`XingChenASR-V3.2-Ultra` 与 `XingChenASR-Diarize-V3.0` 四款语音识别模型将于北京时间 2026-12-14 00:00 起由免费改为按音频时长计费，费率为 ¥0.000168 / 秒。",
+      "key_points_zh": [
+        "涉及 4 款语音识别模型：`XingChenASR-V3.2`、`XingChenGSR-V1.0`、`XingChenASR-V3.2-Ultra`、`XingChenASR-Diarize-V3.0`。",
+        "切换时刻为北京时间 2026-12-14 00:00，由免费调整为按音频时长 ¥0.000168 / 秒计费。"
+      ],
+      "importance_reason_zh": "明确的平台模型由免费转付费计费变更通知。",
+      "title_en": "SiliconFlow Announces Paid Billing (¥0.000168/sec) for Four XingChenAGI ASR Models Starting Dec 14",
+      "summary_en": "SiliconFlow announced that four XingChenAGI speech recognition models (`XingChenASR-V3.2`, `XingChenGSR-V1.0`, `XingChenASR-V3.2-Ultra`, and `XingChenASR-Diarize-V3.0`) will switch from free to duration-based billing at ¥0.000168 per second starting Dec 14, 2026 at 00:00 Beijing time.",
+      "key_points_en": [
+        "Applies to four ASR models: `XingChenASR-V3.2`, `XingChenGSR-V1.0`, `XingChenASR-V3.2-Ultra`, and `XingChenASR-Diarize-V3.0`.",
+        "Transitions from free to ¥0.000168/second audio billing effective 2026-12-14 00:00 (UTC+8)."
+      ],
+      "importance_reason_en": "Scheduled transition from free to metered billing for speech recognition APIs.",
+      "published_at": "2026-12-07",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-08T15:27:16+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "siliconflow-updates",
+          "content_id": "https://docs.siliconflow.cn/docs/release-notes/overview#模型价格调整xingchenagi-语音识别系列-4-款模型开始计费",
+          "url": "https://docs.siliconflow.cn/docs/release-notes/overview#模型价格调整xingchenagi-语音识别系列-4-款模型开始计费",
+          "collected_at": "2026-12-08T15:27:16+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "minimax-mflashkv-open-source-20261207",
+      "entity_ids": [
+        "minimax"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability",
+        "compatibility"
+      ],
+      "title_zh": "MiniMax 开源 SSD KV Cache 引擎 MFlashKV：称国产 SSD 每 GB 成本降约 99.4%、适配昇腾 950DT",
+      "summary_zh": "MiniMax 官方宣布开源支撑旗舰模型 MiniMax M4 长上下文推理的高性能引擎 MFlashKV。该模块基于 Prefill-Decode（PD）分离架构，利用 MSA2 提前两层预测的稀疏注意力块信息从远端 NVMe SSD 批量异步读取 KV Cache；MiniMax 称测试中其 TPOT 等指标与全 HBM 基线相当，按 2026 年 11 月均价测算国产 SSD 方案每 GB 成本较 HBM 降低约 99.4%，并已支持华为昇腾 950DT 经 UDMA 直连本地 NVMe SSD。",
+      "key_points_zh": [
+        "架构协同：MFlashKV 结合 MiniMax M4 的 MSA2 稀疏注意力机制，提前两层预取所需 KV 块并在 PD 分离解码端动态加载，降低单请求平均 HBM 占用并提升高并发 Agent 会话解码吞吐。",
+        "厂商实测数据：MiniMax 称测试中 SSD 方案的每输出 token 耗时（TPOT）等指标持平全 HBM 基线，按 2026 年 11 月均价对比国产 SSD 较 HBM 每 GB 降本约 99.4%。",
+        "开源与硬件支持：代码与技术论文已在 GitHub 开源，已支持华为昇腾 950DT 通过 AIV 核心经 UDMA 向本地 NVMe SSD 批量读写。"
+      ],
+      "importance_reason_zh": "开源了支撑 2.74T 旗舰模型 M4 长上下文高并发推理的关键存储-计算协同基础设施，并落地国产算力芯片适配。",
+      "title_en": "MiniMax Open-Sources MFlashKV SSD KV-Cache Engine with Ascend 950DT Support",
+      "summary_en": "MiniMax open-sourced MFlashKV, the KV-cache storage-compute engine powering MiniMax M4. Using MSA2's two-layer lookahead block selection under PD disaggregation, MFlashKV asynchronously fetches KV blocks from NVMe SSDs; MiniMax reports matching all-HBM TPOT while cutting per-GB cost by ~99.4% vs. HBM using Chinese-made SSDs (Nov 2026 prices), with support for Huawei Ascend 950DT.",
+      "key_points_en": [
+        "Co-designed with MiniMax M4's MSA2 sparse attention to prefetch KV blocks two layers ahead under prefill-decode disaggregation, cutting per-request HBM footprint in concurrent agent sessions.",
+        "MiniMax reports time-per-output-token matching the all-HBM baseline in internal M4 tests and ~99.4% lower per-GB cost than HBM based on Nov 2026 unit prices.",
+        "Source code and paper are published on GitHub, including support for Huawei Ascend 950DT AIV cores issuing batched UDMA reads/writes to local NVMe SSDs."
+      ],
+      "importance_reason_en": "Open-sources production long-context KV-cache offloading infrastructure backing MiniMax M4 and Ascend hardware.",
+      "published_at": "2026-12-07",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-08T15:29:12+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "related_event_ids": [
+        "minimax-m4-release-20261204"
+      ],
+      "sources": [
+        {
+          "source_id": "minimax-official",
+          "content_id": "https://www.minimax.io/blog/mflashkv-open",
+          "url": "https://www.minimax.io/blog/mflashkv-open",
+          "collected_at": "2026-12-08T15:29:12+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-longitudinal-health-agent-eval-20261207",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "Google 披露健康 AI Agent 跨周纵向仿真评测框架：虚拟时钟驱动生产代码与盲测裁判",
+      "summary_zh": "Google 开发者博客发文介绍针对个人健康 AI Agent（以 Google Health Coach 为例）的跨周纵向仿真评测框架。该框架使用真实生产代码（仅替换虚拟时钟与隔离数据库），通过模拟用户在数周至数月内的睡眠、步数、工作压力和预设人生事件演进，在严格信息隔离下测试 Agent 的长期决策并借助步骤快照与盲测 LLM 裁判自动审计。",
+      "key_points_zh": [
+        "生产代码与虚拟时钟：直接运行真实线上提示词、记忆系统与工具调用的生产代码，通过虚拟时钟跳过静默时段并合成可穿戴设备生理数据，可在几分钟内跑完数周交互并支持从任意步进快照复现调优。",
+        "动态状态与信息隔离：底层以运动科学与心理学规则追踪模拟用户的身心状态演化，支持自然语言编排马拉松、跨时区出差或生病等生活事件；Agent 仅能从同步传感器数据和对话中自行推理变化。",
+        "规模化自动审计：通过遵循产品指南的代码盲测 Agent 裁判（code-blind agentic judges）在跨周时间线上定位长期行为回归，弥补单轮测试无法发现的长周期交互缺陷。"
+      ],
+      "importance_reason_zh": "展示生产级长周期个人 Agent 的跨周状态仿真与自动化回归评测方法。",
+      "title_en": "Google Details Longitudinal Simulation Framework for Evaluating Personal AI Health Agents",
+      "summary_en": "Google Developers Blog published a longitudinal evaluation framework for personal AI health agents like Google Health Coach. Running unmodified production agent code against a virtual clock, stateful LLM-simulated users, and strict information barriers, the system simulates weeks of behavior in minutes, saves step snapshots, and uses guideline-driven agentic judges to catch long-horizon regressions.",
+      "key_points_en": [
+        "Production code on virtual time: Exercises live prompts, memory, and tools against an isolated test DB and virtual clock, synthesizing wearable biometrics across skipped hours and saving per-step snapshots for debugging.",
+        "Stateful user simulation: Models physiological and mental state changes alongside natural-language life events (e.g., races, travel, illness) behind an information barrier so the agent only sees synced data and chat.",
+        "Automated multi-week auditing: Uses code-blind agentic judges grounded in product guidelines to inspect multi-week timelines and surface regressions missed by single-turn evals."
+      ],
+      "importance_reason_en": "Demonstrates production-code longitudinal simulation and automated auditing for multi-week personal agents.",
+      "published_at": "2026-12-07",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-08T15:38:18+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-developers-blog",
+          "content_id": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+          "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+          "collected_at": "2026-12-08T15:38:18+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kilo-v7-8-44-preview-20261206",
+      "entity_ids": [
+        "kilo"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Kilo Code v7.8.44 预发布：组织策略 `/reload` 热刷新、禁用 BYOK 隐藏自备模型与遥测阻断",
+      "summary_zh": "Kilo Code 发布 `v7.8.44`（pre-release），在 VS Code 扩展与 CLI 中同步加强组织策略控制：支持使用 `/reload` 免重启刷新组织策略、在禁用客户端 BYOK 时自动隐藏自备凭证模型、在关闭遥测时阻断全部 PostHog 上报，并对 CLI Cloud Agent 错误报文进行截断与凭据脱敏。",
+      "key_points_zh": [
+        "组织策略与计费控制：VS Code 与 CLI 均支持选择组织策略并使用授权 Gateway 模型及计费；支持 `/reload` 无需重启刷新组织策略；组织禁用客户端 BYOK 时隐藏自备模型选项，限制可见性时隐藏会话金额。",
+        "隐私与登录体验：组织关闭遥测时阻断全部客户端 PostHog 上传；提醒旧版登录用户迁移至新账号流程，并清晰解释组织切换被拒原因及增加后端启动中的重试提示。",
+        "CLI Cloud 报错脱敏：拒绝请求时显示 HTTP 状态与脱敏且截断的服务端原因（过滤 Cookie 与类 Token 字段）；当前版本 `kilo cloud` 仍受限于托管账号门槛而暂不可用。"
+      ],
+      "importance_reason_zh": "补全企业组织策略热更新、BYOK 管控与遥测/日志脱敏，强化多租户合规性。",
+      "title_en": "Kilo Code v7.8.44 Pre-Release: Hot-Reloadable Org Policies, Client BYOK Lockout, and Redacted Cloud Errors",
+      "summary_en": "Kilo Code `v7.8.44` (pre-release) enforces organization policies across VS Code and CLI, adding `/reload` without restarting, hiding client-BYOK models when restricted, blocking PostHog telemetry when disabled, and redacting sensitive headers/tokens from CLI Cloud Agent transport errors.",
+      "key_points_en": [
+        "Org policy & billing controls: Selects org-authorized Gateway models and billing, refreshes active org policies via `/reload`, hides client-supplied credential models when BYOK is disabled, and hides session dollar amounts when visibility is restricted.",
+        "Telemetry & auth flow: Blocks all client PostHog uploads when org telemetry is disabled, guides legacy logins to the new account flow, and improves retry messaging during backend startup.",
+        "CLI error redaction: Bounded, redacted server failure messages with HTTP status on Cloud Agent transport rejections (while `kilo cloud` itself remains gated in this build)."
+      ],
+      "importance_reason_en": "Strengthens enterprise policy enforcement, telemetry blocking, and error-payload security in VS Code and CLI.",
+      "published_at": "2026-12-06T20:14:11Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-08T15:18:43+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "related_event_ids": [
+        "kilo-v7-8-43-preview-20261204"
+      ],
+      "sources": [
+        {
+          "source_id": "kilo-releases",
+          "content_id": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.44",
+          "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.44",
+          "collected_at": "2026-12-08T15:18:43+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
     {
       "id": "elon-musk-colossus-2-double-20261206",
       "entity_ids": [
@@ -1208,6 +2143,51 @@
           "url": "https://docs.devin.ai/release-notes/overview#december-4-2026",
           "collected_at": "2026-12-06T15:23:09+00:00",
           "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-crew-0-14-2-20261204",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Kiro Crew 0.14.2：新增浏览器会话登录兜底、Bot Agent 文件修复与定时任务会话清理",
+      "summary_zh": "AWS Kiro 发布 Crew `0.14.2` 更新，当后台静默登录失败时允许 Kiro 内置 Chromium 通过自身会话兜底完成登录，支持修复被修改的 Bot Agent 文件、允许脚本定时任务主动关闭其打开的会话，并修复 MCP 服务器启动、聊天列表与桌面端登录问题。",
+      "key_points_zh": [
+        "登录与会话恢复：后台登录失败时支持 Kiro 内置 Chromium 通过自身会话兜底登录；修复桌面应用登录与聊天列表故障。",
+        "Bot 与自动化：支持修复被变更的 Bot Agent 文件；允许脚本定时任务（cron job）结束时关闭其打开的会话，并修复 MCP 服务器启动问题。"
+      ],
+      "importance_reason_zh": "解决 Kiro Crew 认证兜底、定时任务会话泄露与 MCP 启动稳定性问题。",
+      "title_en": "Kiro Crew 0.14.2 Adds Browser Sign-In Fallback, Bot Agent File Repair, and Cron Session Cleanup",
+      "summary_en": "AWS Kiro released Crew `0.14.2`, enabling Kiro's Chromium to sign in via its own session when background authentication fails, adding repair for modified Bot agent files, letting script cron jobs close sessions they opened, and fixing MCP server startup, chat list, and desktop sign-in issues.",
+      "key_points_en": [
+        "Sign-in & desktop reliability: Falls back to Chromium's own session when background sign-in fails and fixes desktop sign-in and chat list bugs.",
+        "Bot & automation fixes: Supports repairing a Bot's changed agent file, lets script cron jobs close their opened sessions, and resolves MCP server startup failures."
+      ],
+      "importance_reason_en": "Improves Kiro Crew authentication resilience, cron resource cleanup, and MCP stability.",
+      "published_at": "2026-12-04",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-08T15:18:43+00:00",
+      "updated_at": "2026-12-08T23:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/crew/0-14-2",
+          "url": "https://kiro.dev/changelog/crew/0-14-2",
+          "collected_at": "2026-12-08T15:18:43+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/crew/0-14#patch-0-14-2",
+          "url": "https://kiro.dev/changelog/crew/0-14#patch-0-14-2",
+          "collected_at": "2026-12-08T15:18:43+00:00",
+          "material_scope": "partial_text"
         }
       ]
     },

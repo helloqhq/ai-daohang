@@ -206,7 +206,7 @@ export const messages = {
   friendsDescription: ['AI 简报的友情链接与免费交换申请，连接 AI、开发者工具和效率领域的网站。', 'Explore AI Brief’s friend links and apply for a free exchange with AI, developer-tool and productivity websites.'],
   friendsEyebrow: ['友情链接 / FRIENDS & LINKS', 'FRIENDS & LINKS'],
   friendsIntro: ['连接值得常用的网站。这里收录 AI 简报的友情链接，也欢迎 AI、开发者工具与效率领域的网站交流合作。', 'Discover websites worth returning to. Explore AI Brief’s friend links and connect with sites about AI, developer tools and productivity.'],
-  friendsUpdated: ['更新日期：2026 年 12 月 8 日', 'Last updated: December 8, 2026'],
+  friendsUpdated: ['更新日期：2026 年 12 月 9 日', 'Last updated: December 9, 2026'],
   friendsListTitle: ['01 / 友情链接', '01 / Friend links'],
   utoolName: ['U途工具', 'UTool'],
   utoolCategory: ['开发者工具 · 免费在线工具箱', 'DEVELOPER TOOLS · FREE ONLINE TOOLBOX'],

@@ -1,7 +1,1173 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "99f8d3f5be19af84",
+  "snapshot_id": "747480d8f0da617e",
   "events": [
+    {
+      "id": "b-ai-b2a-economy-agent-payment-rails-20261210",
+      "entity_ids": [
+        "b-ai"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "feature",
+        "api"
+      ],
+      "title_zh": "B.AI 发文拆解 B2A 智能体经济：提出以 x402、Agent Wallet 与 8004 协议构建双轨支付与执行基建",
+      "summary_zh": "B.AI 在 X 同步发表中英文长文，结合 a16z 关于 B2A（Business-to-Agent）经济的报告阐释其战略判断，认为智能体正成为软件与电商的重要买家，而传统金融依赖人工验证阻塞了结账闭环。文章同时系统介绍了 B.AI 围绕 Web2/Web3 双轨支付（x402 支付标准与 Agent Wallet）、8004 链上身份信誉、MCP/Skills 连接层以及 BAIclaw 与 BAI code 构建的智能体执行与金融基建定位。",
+      "key_points_zh": [
+        "文章引述观点认为 AI 流量与调用正快速增长，但传统支付链路依赖人类验证，是智能体自主完成跨应用采购的主要断点。",
+        "阐述 B.AI 的双轨资金通道定位：融合传统 Web2 网关与 Web3 资产，基于 x402 支付标准与 Agent Wallet 支持智能体跨应用微支付。",
+        "介绍以 8004 协议沉淀链上机器信誉身份，并通过 MCP、模块化 Skills 以及 BAIclaw / BAI code 封装实现业务流与资金流对接。"
+      ],
+      "importance_reason_zh": "系统阐明了 B.AI 在 Agent 支付结算、机器身份协议与原生执行体矩阵上的战略布局。",
+      "title_en": "B.AI Outlines B2A Economy Thesis and Dual-Rail Agent Payment Stack Built on x402, Agent Wallet, and 8004 Protocol",
+      "summary_en": "B.AI published bilingual long-form articles on X discussing the rise of the B2A (Business-to-Agent) economy following a16z's report. Arguing that human-gated checkout rails block autonomous agent commerce, B.AI details its positioning around dual-rail Web2/Web3 payments (x402 and Agent Wallet), 8004 protocol machine identity/reputation, MCP/Skills orchestration, and its BAIclaw and BAI code agents.",
+      "key_points_en": [
+        "Argues that while agent traffic and automated workflows are surging, human-verification requirements in traditional payment rails stall autonomous checkout.",
+        "Details B.AI's dual-rail settlement layer combining Web2 payment gateways and Web3 assets via the x402 payment standard and Agent Wallet.",
+        "Highlights on-chain machine identity and reputation under the 8004 protocol alongside MCP/Skills connectivity and native agents BAIclaw and BAI code."
+      ],
+      "importance_reason_en": "Clarifies B.AI's product and protocol positioning across agent payments, machine identity, and execution infrastructure.",
+      "published_at": "2026-12-10T17:33:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T15:09:34+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2130959055049101417",
+          "url": "https://x.com/BAI_AGI/status/2130959055049101417",
+          "collected_at": "2026-12-10T15:09:34+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2130959135998906401",
+          "url": "https://x.com/BAI_AGI/status/2130959135998906401",
+          "collected_at": "2026-12-10T15:09:34+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kilo-desktop-1-0-1-20261210",
+      "entity_ids": [
+        "kilo"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature"
+      ],
+      "title_zh": "Kilo Desktop 1.0.1 亮相 Product Hunt 并披露多会话协作新特性",
+      "summary_zh": "Kilo 官方博客总结已于 12 月 7 日发布、12 月 10 日上线 Product Hunt 的 Kilo Desktop 1.0.1 更新。新版针对长对话与多智能体场景加入全屏阅读模式（⌘⇧F / Ctrl+Shift+F）、底部上下文占用实时提示、Fork 至新对话分支、Git 消息回退编辑、图像任务交接附带上下文以及组织 Conda 策略提示与工作区看板分组。",
+      "key_points_zh": [
+        "新增全窗口阅读模式（⌘⇧F / Ctrl+Shift+F）以流畅审阅长计划与 Markdown 回复，并在输入框下方实时显示当前上下文窗口占用百分比。",
+        "支持从任意回复节点 Fork 至新对话以在不破坏原上下文的情况下探索替代方案，并支持在 Git 仓库中编辑早期消息并同步回退后续文件更改。",
+        "图像等子智能体任务交接时自动携带完整上下文；支持从 Git URL 克隆创建工作区、按看板列分组会话，并在 Conda 安装受组织策略阻断时给出明确提示（优先 Anaconda Main 通道）。"
+      ],
+      "importance_reason_zh": "针对多 Agent 长对话常见的上下文丢失与分支试错痛点提供了实用的桌面工作流工具。",
+      "title_en": "Kilo Desktop 1.0.1 Highlights Full-Window Reading, Context Meter, Chat Forking, and Handoff Context",
+      "summary_en": "Kilo's blog detailed Kilo Desktop 1.0.1 (released December 7 and featured on Product Hunt on December 10), adding a full-window Reading mode, live context-window usage indicators, Fork to new chat, Git-aware message editing/rollback, richer agent handoffs, board-column session grouping, and organization Conda policy guidance.",
+      "key_points_en": [
+        "Adds full-window Reading mode (⌘⇧F / Ctrl+Shift+F) for long plans and Markdown replies alongside a live context-window usage indicator below the prompt box.",
+        "Introduces Fork to new chat on any message to branch explorations cleanly, plus Git-backed message editing that reverts downstream file changes.",
+        "Carries full handoff context into image-agent assignments, supports cloning any Git URL into a workspace, groups sessions by board column, and explains blocked Conda installs."
+      ],
+      "importance_reason_en": "Addresses context tracking and branching workflows for developers running multiple desktop coding agents.",
+      "published_at": "2026-12-10T14:28:36+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "kilo-blog",
+          "content_id": "https://blog.kilo.ai/p/kilo-desktop-101-whats-new-three",
+          "url": "https://blog.kilo.ai/p/kilo-desktop-101-whats-new-three",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-deepmind-alphafold-kinome-20261210",
+      "entity_ids": [
+        "google",
+        "antigravity"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability",
+        "availability"
+      ],
+      "title_zh": "Google DeepMind 发布 AlphaFold Kinome：预测细胞激酶信号网络，释放 1.5 亿条预测并上线 Antigravity 科学 Skill",
+      "summary_zh": "Google DeepMind 宣布推出基于 AlphaFold 3 构建的分子生物学模型 AlphaFold Kinome，用于预测激酶如何开关蛋白磷酸化位点以协调细胞决策。DeepMind 联合 EMBL-EBI 在 AlphaFold Database 公开了涵盖人类及五种模式生物的超 1.5 亿条激酶信号预测，并同步为 Google Antigravity 推出 AlphaFold Kinome Science Skill。",
+      "key_points_zh": [
+        "基于 AlphaFold 3 构建，针对全长蛋白三维结构而非短肽片段预测激酶与靶蛋白磷酸化位点的动态相互作用。",
+        "此前跨物种超 95% 已知蛋白磷酸化位点尚不明确对应调控激酶；此次联合 EMBL-EBI 公开人类与五种模式生物超 1.5 亿条预测结果。",
+        "同步发布技术预印本，并在 Google Antigravity 上线 AlphaFold Kinome Science Skill 方便科研智能体调用。"
+      ],
+      "importance_reason_zh": "将 AlphaFold 结构预测推进到动态细胞信号网络层面，并通过开放数据库与 Antigravity Skill 降低生物医学研究门槛。",
+      "title_en": "Google DeepMind Launches AlphaFold Kinome, Releasing 150M+ Cellular Signaling Predictions and an Antigravity Science Skill",
+      "summary_en": "Google DeepMind introduced AlphaFold Kinome, built on AlphaFold 3 to model how kinases switch protein phosphorylation sites on and off. Alongside EMBL-EBI, DeepMind released over 150 million predictions across humans and five model organisms in the AlphaFold Database and launched an AlphaFold Kinome Science Skill for Google Antigravity.",
+      "key_points_en": [
+        "Built on AlphaFold 3 to predict full-length 3D kinase-substrate signaling interactions rather than relying on short peptide proxies.",
+        "Addresses the >95% of known protein phosphorylation sites across species that lacked identified regulating kinases, releasing 150M+ predictions across six species with EMBL-EBI.",
+        "Accompanied by a research preprint and an AlphaFold Kinome Science Skill in Google Antigravity."
+      ],
+      "importance_reason_en": "Extends AlphaFold from static protein structures to dynamic cellular wiring with open data and agent-ready tooling.",
+      "published_at": "2026-12-10T13:59:25+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:57:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-official",
+          "content_id": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "collected_at": "2026-12-10T14:57:35+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "opencode-native-0-1-0-preview-3-to-5-20261210",
+      "entity_ids": [
+        "opencode"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "OpenCode Rust 原生客户端 opencode-native 0.1.0-preview.3–.5：内存降至百兆内并内置跨平台自更新器",
+      "summary_zh": "OpenCode 连续推出 Rust 原生终端客户端 opencode-native 0.1.0-preview.3、.4 与 .5（内置服务端同步升级至 opencode 2.5.1）。这一系列预览实现了 2.5 万条长会话滑动窗口分页与后台标签驱逐（据官方测试高负载下静态内存压至 100 MB 以下）、全会话媒体浏览器 <leader>i，并在 preview.5 新增校验 SHA256SUMS 的内置跨平台原子自更新器。",
+      "key_points_zh": [
+        "preview.3 引入滑动历史窗口（2.5 万条会话毫秒级跳转顶部）并驱逐未查看的后台标签与子智能体记录，官方称繁重多标签负载下静息内存降至 100 MB 以下。",
+        "preview.4 新增全会话媒体浏览器（<leader>i）支持后台异步加载全部图片与视频胶片且不将完整记录装入内存，折叠摘要组保留当前滚动视口位置。",
+        "preview.5 内置 opencode-native update / upgrade 自更新命令，自动校验 SHA256SUMS 并原子替换客户端及内置 opencode 2.5.1 服务端（支持 --check 与指定版本）。"
+      ],
+      "importance_reason_zh": "在极低内存占用的基础上补齐了全会话媒体浏览与签名校验的自更新机制，加速 Rust 原生端迈向可用。",
+      "title_en": "opencode-native 0.1.0-preview.3–.5 Cut Resting Memory Under 100 MB and Add Built-In Self-Updater",
+      "summary_en": "OpenCode shipped opencode-native 0.1.0-preview.3, .4, and .5 (bundling up to opencode 2.5.1), bringing sliding-window session history, background tab eviction keeping resting memory under 100 MB, a full-session media viewer (<leader>i), and a built-in cross-platform self-updater verified against SHA256SUMS.",
+      "key_points_en": [
+        "preview.3 adds bounded session history windows and evicts background tabs and unviewed subagents, keeping resting memory under 100 MB on heavy multi-tab workloads.",
+        "preview.4 adds a full-session media viewer (<leader>i) loading attachments in the background without loading full transcripts and preserves scroll position on collapse.",
+        "preview.5 introduces built-in opencode-native update / upgrade with SHA256SUMS verification to atomically replace both client and bundled opencode 2.5.1 server."
+      ],
+      "importance_reason_en": "Delivers major memory efficiency gains and reliable self-updating for the experimental Rust terminal client.",
+      "published_at": "2026-12-10T08:56:10Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "related_event_ids": [
+        "opencode-native-rust-client-preview-20261208",
+        "opencode-2-5-0-2-5-1-20261209"
+      ],
+      "sources": [
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kimi-code-2-10-0-desktop-1-7-0-20261210",
+      "entity_ids": [
+        "moonshot",
+        "kimi-code"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Kimi Code CLI 2.10.0 与 Desktop 1.7.0 同步发布：引入 TowerExec JS 沙箱、node:sqlite 会话索引与前进/后退导航",
+      "summary_zh": "月之暗面发布 Kimi Code CLI 2.10.0 与 Kimi Code Desktop 1.7.0。双端共同新增 TowerExec JavaScript 沙箱（tower.*）作为实验性 Tower 模式的统一编排工具；CLI 移除了 /api/v1/search 全文检索并改用基于 Node.js node:sqlite 的单一会话索引，支持 config.toml hooks 热重载；Desktop 新增会话历史前进/后退快捷键与失败请求重试详情悬停。",
+      "key_points_zh": [
+        "CLI 2.10.0 与 Desktop 1.7.0 同步引入 TowerExec JavaScript 沙箱（tower.*）取代分散的单项 Tower 工具（通过 tower 实验与 /tower on 开启）。",
+        "CLI 2.10.0 移除全局全文检索（/api/v1/search 及相关配置键）并用基于 node:sqlite 的单一后端替代 minidb 索引；启用文件监听时支持在运行中会话自动热应用 config.toml hooks。",
+        "Desktop 1.7.0 新增 Cmd+[/]（Windows/Linux 为 Alt+Left/Right）会话浏览前进/后退导航、首个回复运行中 Fork 保留模型与思考设置，以及模型目录刷新移除旧模型时不再弹出内部错误框。",
+        "修复长时间运行 Gemini / Vertex AI 会话内存持续增长、跨终端 Git index.lock 冲突、多会话目录启动延迟及退出时残留 MCP 服务器与后台命令等问题。"
+      ],
+      "importance_reason_zh": "重构了 Tower 模式编排沙箱与本地会话索引架构，并移除了 /api/v1/search 接口带来一定兼容性变化。",
+      "title_en": "Kimi Code CLI 2.10.0 and Desktop 1.7.0 Introduce TowerExec Sandbox, node:sqlite Session Index, and History Navigation",
+      "summary_en": "Moonshot AI released Kimi Code CLI 2.10.0 and Desktop 1.7.0 together, adding the TowerExec JavaScript sandbox (tower.*) for experimental Tower orchestration, replacing minidb and removing /api/v1/search in favor of node:sqlite in the CLI, adding session back/forward navigation in Desktop, and fixing memory and cleanup bugs.",
+      "key_points_en": [
+        "Both CLI 2.10.0 and Desktop 1.7.0 add the TowerExec JavaScript sandbox (tower.*) as Tower mode's unified orchestration tool behind the tower experiment and /tower on.",
+        "CLI 2.10.0 removes global full-text search (/api/v1/search) and replaces the minidb session index with a node:sqlite backend, while hot-applying config.toml hooks when file watching is enabled.",
+        "Desktop 1.7.0 adds Cmd+[/] (Alt+Left/Right) session history navigation, preserves settings when forking mid-reply, and stops showing internal error dialogs when removed models refresh.",
+        "Fixes memory growth on long Gemini/Vertex AI sessions, cross-terminal git index.lock collisions, and lingering MCP servers or background commands on exit."
+      ],
+      "importance_reason_en": "Modernizes session indexing and Tower orchestration while introducing breaking search-API removal and major memory/lifecycle fixes.",
+      "published_at": "2026-12-10T08:40:17Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:08+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "kimi-code-releases",
+          "content_id": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.0",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.0",
+          "collected_at": "2026-12-10T14:41:08+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "kimi-code-releases",
+          "content_id": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0",
+          "collected_at": "2026-12-10T14:41:08+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "hermes-v1-0-0-canary-20261210",
+      "entity_ids": [
+        "hermes"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Hermes Agent v1.0.0 Canary 连续迭代：Desktop 支持切换发布通道与从源码安装就地升级",
+      "summary_zh": "Nous Research 发布 Hermes Agent v1.0.0 Canary 连续预览构建（20261209T065445Z 至 20261210T065530Z）。迭代重点完善了桌面端体验：支持为 Webapp 与远程主机切换 Stable/Canary/Main 发布通道、支持从源码安装迁移并就地升级 Stable 包、插件显式安装授权校验以及长对话压缩异常保护。",
+      "key_points_zh": [
+        "Desktop 支持为 Webapp 与远程主机选择 Stable、Canary 或 Main 更新通道，并支持从源码安装迁移及就地升级 Stable 安装包。",
+        "插件系统新增显式安装能力授权校验与精确键查询，文档站点从 Docusaurus 迁移至 Fumadocs 与 Next.js。",
+        "修复多行回复压缩边界、摘要路由全部返回 HTTP 5xx 时中止压缩、远程后端与本地客户端构建通道标识分离等问题。"
+      ],
+      "importance_reason_zh": "为 Hermes 1.0.0 桌面端提供了通道切换与源码迁移就地升级路径。",
+      "title_en": "Hermes Agent v1.0.0 Canary Builds Add Desktop Update Channels, In-Place Bundle Migration, and Plugin Consent",
+      "summary_en": "Nous Research shipped Hermes Agent v1.0.0 canary builds (20261209T065445Z through 20261210T065530Z), adding Stable/Canary/Main update-channel selection for Webapp and remote hosts, in-place migration off source installs, explicit plugin install capability consent, and compaction error guards.",
+      "key_points_en": [
+        "Adds Stable, Canary, and Main release channel selection for Webapp and remote hosts, plus in-place migration off source installs to Stable bundles.",
+        "Enforces explicit install capability consent before plugin activation and migrates documentation to Fumadocs and Next.js.",
+        "Fixes multi-row reply compaction tracking, aborts compression when all summary routes return HTTP 5xx, and separates remote backend and local build channels."
+      ],
+      "importance_reason_en": "Smooths post-1.0.0 desktop upgrades and strengthens plugin activation safeguards in preview builds.",
+      "published_at": "2026-12-10T07:50:25Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:57:31+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "related_event_ids": [
+        "hermes-v1-0-0-20261208"
+      ],
+      "sources": [
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0",
+          "collected_at": "2026-12-10T14:57:31+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T022429Z-v1.0.0",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T022429Z-v1.0.0",
+          "collected_at": "2026-12-10T14:57:31+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261209T065445Z-v1.0.0",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261209T065445Z-v1.0.0",
+          "collected_at": "2026-12-10T14:57:31+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "deeptutor-1-7-6-20261210",
+      "entity_ids": [
+        "deeptutor"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "DeepTutor v1.7.6 发布：对话支持展示知识库原图、EduHub 转向 PR 提交流程并扩展多模型服务",
+      "summary_zh": "HKUDS 发布 DeepTutor v1.7.6。新版本在对话引用知识库图片时于实时回复与历史记录中直接呈现原图，强化 Mastery Path 追问与复习闭环，将 EduHub 技能提交全面切换为 GitHub PR 工作流，并新增 DeepSeek 语音合成、PaddleOCR 解析及 WebRouter 无密钥网页抓取等服务选项。",
+      "key_points_zh": [
+        "对话引用已核验知识库配图时可在实时会话及历史记录中展示原图，LlamaIndex 同步索引 Markdown 引用图片并复用 BM25 关键词索引。",
+        "Mastery Path 支持创建主题后修改参考材料，追问评分期间保留用户原始作答并支持在指定主题与模式下打开定期复习。",
+        "EduHub 改为通过向 dev 分支提交含标准 Agent Skills 目录与 eduhub.json 卡片的 PR 贡献与更新技能（旧版 CLI 登录发布命令需迁移，搜索与安装仍可用）。",
+        "新增 DeepSeek 语音合成、Atlas Cloud 图视频生成、火山引擎 Ark 向量、豆包自定义搜索、PaddleOCR 文档解析及 WebRouter 无密钥抓取，桌面端支持通过 DEEPTUTOR_MANIM_PYTHON 指定独立 Manim 环境。"
+      ],
+      "importance_reason_zh": "丰富了多模态教学图文呈现、开源技能协作规范与底层模型及解析工具生态。",
+      "title_en": "DeepTutor v1.7.6 Adds Knowledge-Base Figures in Chat, PR-Based EduHub Skills, and New Model Integrations",
+      "summary_en": "HKUDS released DeepTutor v1.7.6, displaying cited knowledge-base figures in chat history, preserving original written answers across Mastery Path follow-ups, moving EduHub skill publishing to GitHub pull requests, and integrating DeepSeek speech synthesis, PaddleOCR parsing, and keyless fetching via WebRouter.",
+      "key_points_en": [
+        "Renders verified knowledge-base figures directly in live chat replies and saved history, with LlamaIndex indexing Markdown-referenced figures and reusing BM25 keyword indexes.",
+        "Lets learners edit topic source materials after creation in Mastery Path, retains original written responses across follow-up grading, and opens scheduled reviews in selected modes.",
+        "Transitions EduHub skill publishing and updates to pull requests containing an Agent Skills folder and eduhub.json card against dev, deprecating CLI login/publish commands.",
+        "Adds DeepSeek speech synthesis, Atlas Cloud image/video generation, Volcengine Ark embeddings, Doubao Custom search, PaddleOCR parsing, keyless WebRouter fetching, and DEEPTUTOR_MANIM_PYTHON desktop configuration."
+      ],
+      "importance_reason_en": "Enhances multimodal tutoring workflows, community skill governance, and backend provider integrations.",
+      "published_at": "2026-12-10T07:23:08Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "deeptutor-releases",
+          "content_id": "https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.6",
+          "url": "https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.6",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-app-office-files-preview-20261210",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "availability"
+      ],
+      "title_zh": "GitHub Copilot App 公测集成 Office 文件画布，支持直接创建与协作 Word、Excel 与 PowerPoint",
+      "summary_zh": "GitHub 宣布 GitHub Copilot app 现已公开预览支持 Word、Excel 与 PowerPoint 文件协作。用户在应用内登录 Microsoft 账号后，可在对话旁的画布中打开、创建或实时协同编辑 OneDrive 与 SharePoint 文档；拥有 Microsoft 365 Copilot 许可的用户还可直接指令 Copilot 修改文件内容。",
+      "key_points_zh": [
+        "支持在对话旁画布中打开 OneDrive / SharePoint 链接或创建新 Office 文档（保存至 OneDrive），并支持多人实时协作查看变更。",
+        "通过 Microsoft 365 账号权限管控文件访问；具备 Microsoft 365 Copilot 许可的用户可让 Copilot 直接创建或改写文档。",
+        "公测期间个人版 Copilot 默认开启，Copilot Business 与 Enterprise 默认关闭并由组织策略控制。"
+      ],
+      "importance_reason_zh": "打通软件研发与办公文档协作边界，使 Copilot app 能够一站式承载需求、数据与演示文稿编写。",
+      "title_en": "GitHub Copilot App Public Preview Adds Live Canvas for Word, Excel, and PowerPoint Files",
+      "summary_en": "GitHub launched a public preview enabling users in the GitHub Copilot app to open, create, and co-edit Word, Excel, and PowerPoint files in a side-by-side canvas via OneDrive and SharePoint, governed by Microsoft 365 permissions and Copilot licensing.",
+      "key_points_en": [
+        "Opens OneDrive or SharePoint Office files—or creates new ones saved to OneDrive—in a live side-by-side canvas with real-time collaboration.",
+        "Uses Microsoft account sign-in and Microsoft 365 permissions; users with a Microsoft 365 Copilot license can have Copilot create or edit file contents directly.",
+        "Enabled by default for Copilot for Individuals and disabled by default via policy for Business and Enterprise plans during public preview."
+      ],
+      "importance_reason_en": "Extends the GitHub Copilot app from coding workflows into live Microsoft 365 document authoring and planning.",
+      "published_at": "2026-12-10T06:51:01+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:09+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+          "collected_at": "2026-12-10T14:41:09+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-125-preview-20261210",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot CLI 1.0.125-0 / 1.0.125-1 预发布：新增 copilot sessions list 与非 GitHub 仓库 MCP 注册表搜索",
+      "summary_zh": "GitHub 连续发布 Copilot CLI 1.0.125-0 与 1.0.125-1 预发布版。版本新增非交互式列表命令 copilot sessions list --json、支持在 Azure DevOps 等非 GitHub 托管仓库搜索 MCP 注册表、优化 Copilot Fusion 避免任务完成后重复返工，并在断网策略刷新失败时继续执行既有组织策略。",
+      "key_points_zh": [
+        "新增 copilot sessions list 命令无需打开交互式界面即可列出本地或远程会话，并提供面向脚本的 --json 输出。",
+        "支持在 GitHub 以外托管的仓库（包括 Azure DevOps）搜索 MCP 注册表，在允许全量服务器的注册表策略下可于 /mcp search 与 Online 标签页展示组织服务器。",
+        "Copilot Fusion 在任务成功或暂停等待审批后减少多余返工，切换离开时改为内联反馈问答；Autopilot 与 Assisted Permissions 支持在偶发拒绝下继续运行。",
+        "修复模型目录缺失 token 上限时的过早压缩、启动无法打开浏览器时显示手动 MCP 登录链接，以及策略刷新失败时在 prompt 模式保持强制执行组织策略。"
+      ],
+      "importance_reason_zh": "增强了非交互脚本审计能力、企业非 GitHub 仓库兼容及 Fusion 路由执行效率。",
+      "title_en": "GitHub Copilot CLI 1.0.125-0 / 1.0.125-1 Pre-Releases Add copilot sessions list and Non-GitHub MCP Registry Search",
+      "summary_en": "GitHub published Copilot CLI 1.0.125-0 and 1.0.125-1 pre-releases, introducing copilot sessions list with --json output, MCP registry search in non-GitHub repositories such as Azure DevOps, reduced Copilot Fusion rework, and preserved policy enforcement when refresh fails.",
+      "key_points_en": [
+        "Adds copilot sessions list with --json output to inspect local or remote sessions without launching the interactive CLI.",
+        "Enables MCP registry search in repositories hosted outside GitHub (including Azure DevOps) and displays organization-configured registry servers when policy allows.",
+        "Reduces unnecessary Copilot Fusion rework after completion or approval pauses, moves Fusion feedback inline, and sustains Autopilot runs across occasional permission denials.",
+        "Prevents premature compaction when model catalog token limits are unavailable, displays manual MCP sign-in URLs on headless startup, and keeps organization policies enforced in prompt mode on refresh failure."
+      ],
+      "importance_reason_en": "Improves scriptable session management, enterprise policy resilience, and cross-host MCP support.",
+      "published_at": "2026-12-10T04:22:22Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-1",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-1",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-0",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-0",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-2-1-341-20261210",
+      "entity_ids": [
+        "claude-code"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Claude Code 2.1.341 发布：沙箱默认屏蔽已存凭据、支持网关短时请求头命令与云端自愈子智能体",
+      "summary_zh": "Anthropic 发布 Claude Code 2.1.341。本次更新引入 customHeadersHelper 支持网关短时令牌注入，强化沙箱凭据隔离（默认不再读取已存 SSH 与云登录态），为自托管 Runner 增加 /readyz 与拒绝指标，并支持云端会话重启后自动恢复子智能体及 Remote Control 分支对比。",
+      "key_points_zh": [
+        "新增 customHeadersHelper 命令设置以向模型请求注入短时 HTTP 请求头；自托管 Runner 新增 --health-host 127.0.0.1、/readyz 页面及请求拒绝与会话释放指标。",
+        "安全默认收紧：沙箱命令默认不再读取已存 SSH、云服务等登录凭据（需通过 sandbox.filesystem.allowRead 或将 sandbox.credentials.preset 设为 none 放行）；演示与后台会话新增目录信任确认，跨未信任工作树或切换账号前也会提示拦截。",
+        "Claude Code on the web 支持云会话重启后自动恢复 subagents；Remote Control 在 claude.ai/code 变更面板新增 Compare against 对比 GitHub 分支；Slack 中的 Claude Tag 新增只读仓库权限级别。"
+      ],
+      "importance_reason_zh": "涉及沙箱凭据隔离与跨账号切换保护等重要默认安全策略变更，对自动化与桌面管理员有直接兼容性影响。",
+      "title_en": "Claude Code 2.1.341 Hardens Sandbox Credential Isolation, Adds customHeadersHelper, and Auto-Resumes Web Subagents",
+      "summary_en": "Anthropic released Claude Code 2.1.341, introducing customHeadersHelper for short-lived gateway tokens, a /readyz endpoint on self-hosted runners, automatic subagent resumption after cloud session restarts, Remote Control branch comparison, and tighter default sandbox isolation blocking saved SSH and cloud credentials.",
+      "key_points_en": [
+        "Adds customHeadersHelper for dynamic HTTP request headers on model gateways, plus --health-host 127.0.0.1, /readyz, and refusal/release metrics on the self-hosted runner.",
+        "Tightens security defaults: sandboxed commands no longer read saved SSH/cloud logins unless explicitly configured, non-interactive claude -p pauses before switching accounts unless overridden, and untrusted worktrees or demo/background sessions prompt for folder trust.",
+        "Adds automatic subagent resumption after cloud session restarts on the web, Compare against branch diffing in Remote Control, and read-only GitHub repository access for Claude Tag in Slack."
+      ],
+      "importance_reason_en": "Introduces breaking-by-default credential isolation in sandboxes alongside enterprise runner observability and cloud reliability gains.",
+      "published_at": "2026-12-10T00:09:49+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "claude-code-changelog",
+          "content_id": "https://code.claude.com/docs/en/changelog#2-1-341",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-341",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "qwen-svg-unified-code-multimodal-20261210",
+      "entity_ids": [
+        "qwen"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability"
+      ],
+      "title_zh": "阿里 Qwen 团队发布 Qwen-SVG：以纯 SVG 代码统一生成图像、视频、文字排版与音频",
+      "summary_zh": "阿里 Qwen 团队在官方博客发布研究项目 Qwen-SVG（文内日期 2026 年 12 月 9 日，订阅于 12 月 10 日发布），公开技术报告与交互案例库。该方案不再依赖隐空间像素与波形，而是以纯 SVG 结构化代码与 JavaScript 解码器实现视觉（CodeImage / CodeVideo）、语言（CodeLanguage）与音频（CodeAudio）的显式统一生成。",
+      "key_points_zh": [
+        "以单个 SVG 文件统一承载四大模块：CodeImage 用路径与渐变绘形，CodeVideo 用 <animateTransform> 与 CSS @keyframes 驱动动画，CodeLanguage 兼容 <text> 排版与笔顺矢量书法。",
+        "CodeAudio 通过基于 MDCT 的 C-DCT 量化余弦系数（<cosine>）与噪声包络（<band>）描述音频，经 JavaScript 解码器重叠相加重建语音、音效与音乐（示例 107 行代码重建 73,168 个采样点）。",
+        "团队同步公开技术报告 PDF、GitHub 页面与交互案例库，旨在探索可理解、可编辑与可执行的结构化多模态新范式。"
+      ],
+      "importance_reason_zh": "提出了用纯可读结构化代码同时打通视觉、文本与音频生成的全新多模态路线。",
+      "title_en": "Qwen Team Introduces Qwen-SVG for Unified Vision, Language, and Audio Generation via Pure Code",
+      "summary_en": "The Qwen team published Qwen-SVG (dated Dec 9 in-post, published Dec 10 in feed) along with a technical report and interactive showcase. Rather than latent pixels or waveforms, Qwen-SVG generates images (CodeImage), animations (CodeVideo), typography/calligraphy (CodeLanguage), and audio (CodeAudio via MDCT cosine/band tags decoded by JavaScript) inside a single editable SVG file.",
+      "key_points_en": [
+        "Unifies visual and textual modalities inside SVG using CodeImage paths/gradients, CodeVideo <animateTransform>/CSS keyframes, and CodeLanguage text or stroke-based calligraphy.",
+        "Represents speech, sound effects, and music via CodeAudio (<cosine> quantized C-DCT coefficients and <band> noise envelopes) reconstructed in browsers via JavaScript (107 lines rebuilding 73,168 audio samples in one showcase).",
+        "Releases an accompanying technical report and interactive examples exploring editable, executable multimodal code representations."
+      ],
+      "importance_reason_en": "Explores a human-readable, unified code paradigm bridging multimodal generation, editing, and execution.",
+      "published_at": "2026-12-10T00:00:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:57:36+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "qwen-official",
+          "content_id": "https://qwen.ai/blog?id=qwen-svg",
+          "url": "https://qwen.ai/blog?id=qwen-svg",
+          "collected_at": "2026-12-10T14:57:36+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "qoder-0-6-8-20261210",
+      "entity_ids": [
+        "qoder"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Qoder 0.6.8 发布：内置 PDF 编辑器、提示词润色、@ 引用项目 Issue 与 Alpine Linux SSH 支持",
+      "summary_zh": "Qoder 发布 0.6.8 版本更新。新版本直接在桌面端内置 PDF Editor 支持文字编辑、批注、表单填写、签字及由智能体起草 PDF；同时新增对话提示词润色功能、@ 引用项目与 Issue、对基于 musl 的 Alpine Linux x64/ARM64 托管 SSH 支持，以及 Qoder Bot 多段引用回复。",
+      "key_points_zh": [
+        "内置 PDF Editor：支持在本地直接编辑 PDF 文本、添加批注、填写表单或签名，也可让智能体直接起草 PDF 文档。",
+        "设置中可启用 Prompt polishing（提示词润色），发送前使用所选模型润色草稿并支持编辑或撤销；对话支持输入 @ 查找并引用可访问的项目或 Issue。",
+        "Managed SSH 新增支持运行 musl 库 Linux（如 Alpine Linux）的 x64 与 ARM64 宿主机，并优化安装进度追踪与校验复用。",
+        "Qoder Bot 支持单条跟进消息引用多段内容；支持全局搜索工作区与跨账号同步置顶知识库；修复多技能下安装失败、Excel 保存状态及鸿蒙设备连线问题。"
+      ],
+      "importance_reason_zh": "把 PDF 全流程编辑与轻量级容器 Alpine Linux SSH 接入整合进了 Qoder 日常开发与办公工作流。",
+      "title_en": "Qoder 0.6.8 Introduces Built-In PDF Editor, Prompt Polishing, @ Project References, and Alpine Linux SSH",
+      "summary_en": "Qoder released version 0.6.8, adding an integrated PDF Editor (plus agent-assisted PDF drafting), optional prompt polishing, @ mentions for projects and Issues, Managed SSH support for musl/Alpine Linux x64 and ARM64 hosts, multi-passage quoting in Qoder Bot, and HarmonyOS/Excel/skill bug fixes.",
+      "key_points_en": [
+        "Adds a built-in PDF Editor to edit text, annotate, fill forms, sign PDFs locally, or ask an agent to draft a PDF.",
+        "Adds opt-in prompt polishing in Settings before sending messages and @ references for accessible projects and Issues.",
+        "Extends Managed SSH to x64 and ARM64 hosts running musl-based Linux distributions such as Alpine Linux with progress tracking.",
+        "Supports multi-passage quoting in Qoder Bot, pinned knowledge bases across devices, and fixes skill installation, Excel save states, and HarmonyOS device connectivity."
+      ],
+      "importance_reason_en": "Expands Qoder's document authoring capabilities and lightweight Linux container compatibility.",
+      "published_at": "2026-12-10",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T14:57:37+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "qoder-official",
+          "content_id": "https://docs.qoder.com/release-notes/qoder#december-10-2026::0.6.8",
+          "url": "https://docs.qoder.com/release-notes/qoder#december-10-2026",
+          "collected_at": "2026-12-10T14:57:37+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "siliconflow-api-key-security-upgrade-20261210",
+      "entity_ids": [
+        "siliconflow"
+      ],
+      "kind": "update",
+      "topics": [
+        "critical_fix",
+        "api"
+      ],
+      "title_zh": "硅基流动发布 siliconflow.cn API Key 安全升级与赔付公告：旧版密钥将于 2027 年 1 月 1 日失效",
+      "summary_zh": "硅基流动公告披露，近期排查发现针对 siliconflow.cn 平台的恶意攻击事件，导致部分用户 API Key 存在未授权获取风险。团队已于 2026 年 12 月 9 日阻断攻击路径并升级支持归属人及有效期管理的新版密钥体系；2026 年 12 月 9 日 20 点前创建的旧版 Key 须尽快轮转，并将于 2027 年 1 月 1 日统一失效清理。siliconflow.com 与 tokenplus.cn 用户不受影响。",
+      "key_points_zh": [
+        "已于 2026-12-09 完成系统安全加固与异常访问封堵，新版 API Key 基础设施新增归属人（Owner）标识与有效期管理功能。",
+        "存在明确暴露风险且无正常调用的旧版 Key 将自动冻结；所有 2026-12-09 20:00 前创建的旧版 Key 将于 2027-01-01 统一失效清理，建议开发者尽快在控制台切换新版 Key。",
+        "对于核实因攻击产生的异常消耗，将在未来 15 个工作日内按原路径返还（含余额与代金券），由此产生的账户欠费将自动核销不追缴；仅限 siliconflow.cn，international 站与 tokenplus.cn 不受影响。"
+      ],
+      "importance_reason_zh": "涉及开发者凭据安全与旧版 Key 强制淘汰时间表，需及时完成密钥轮转以免生产调用中断。",
+      "title_en": "SiliconFlow Issues Security Notice on siliconflow.cn API Keys: Legacy Keys Expire Jan 1, 2027; Refunds Promised",
+      "summary_en": "SiliconFlow disclosed a malicious attack targeting siliconflow.cn that exposed some legacy API keys to unauthorized access risks. The team blocked the attack path on December 9, upgraded its key infrastructure with owner and expiration controls, will invalidate all pre-Dec 9 20:00 keys on January 1, 2027, and pledged refunds within 15 business days for verified unauthorized usage. siliconflow.com and tokenplus.cn are unaffected.",
+      "key_points_en": [
+        "Blocked the attack path on Dec 9, 2026 and rolled out upgraded API key management supporting owner attribution and expiration policies.",
+        "At-risk idle legacy keys are being frozen automatically, and all legacy keys created before Dec 9, 2026 20:00 will be invalidated and removed on January 1, 2027.",
+        "Verified abnormal charges will be refunded within 15 business days (including balance and vouchers) with negative balances written off; scope is limited to siliconflow.cn only."
+      ],
+      "importance_reason_en": "Critical security and migration notice requiring siliconflow.cn developers to rotate legacy API keys before Jan 1, 2027.",
+      "published_at": "2026-12-10",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T14:57:38+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "siliconflow-updates",
+          "content_id": "https://docs.siliconflow.cn/docs/release-notes/overview#账户安全关于-siliconflowcn-平台-api-key-风险处置及密钥体系升级公告",
+          "url": "https://docs.siliconflow.cn/docs/release-notes/overview#账户安全关于-siliconflowcn-平台-api-key-风险处置及密钥体系升级公告",
+          "collected_at": "2026-12-10T14:57:38+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-code-review-severity-filters-20261209",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "availability"
+      ],
+      "title_zh": "GitHub Copilot 代码审查正式支持按评论严重程度过滤",
+      "summary_zh": "GitHub 宣布 Copilot 代码审查（Code Review）的严重度过滤设置正式可用（GA），面向所有启用代码审查的 Copilot Pro、Pro+、Max、Business 与 Enterprise 仓库开放。仓库管理员可在设置中选择保留全部评论、仅中高等级或仅高危等级评论。",
+      "key_points_zh": [
+        "提供三种过滤档位：Show all comments（默认保留全部）、Show medium and high（跳过低严重度建议）及 Show high only（仅发表高危评论）。",
+        "拥有仓库管理员权限的用户可在仓库 Settings > Copilot > Code review 中按仓配置。",
+        "已在 github.com 面向 Copilot Pro、Pro+、Max、Business 与 Enterprise 全面开放。"
+      ],
+      "importance_reason_zh": "有助于研发团队减少 PR 审查中的低优先级噪音、聚焦高风险问题。",
+      "title_en": "GitHub Copilot Code Review Severity Filters Reach General Availability",
+      "summary_en": "GitHub announced general availability for severity filters in GitHub Copilot code review across Pro, Pro+, Max, Business, and Enterprise repositories, allowing repository administrators to restrict PR review comments to all severities, medium and high, or high only.",
+      "key_points_en": [
+        "Offers three repository-level filter modes: Show all comments (default), Show medium and high, and Show high only.",
+        "Configurable by repository administrators under Settings > Copilot > Code review.",
+        "Generally available on github.com for repositories with Copilot code review across Pro, Pro+, Max, Business, and Enterprise plans."
+      ],
+      "importance_reason_en": "Reduces review noise in pull requests by letting teams focus automated reviews on higher-severity issues.",
+      "published_at": "2026-12-09T22:36:10+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:09+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "collected_at": "2026-12-10T14:41:09+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "pi-1-9-0-20261209",
+      "entity_ids": [
+        "pi",
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "Pi Agent Harness v1.9.0 发布：支持登录 Google AI Ultra 套餐及 Codemode api() 按需检索",
+      "summary_zh": "Pi Agent Harness 发布 v1.9.0。版本新增 /login google-ai-ultra 命令让用户直接按 Google AI Ultra 订阅月度额度调用 Gemini 4 Hydrogen、Neon、Carbon 与 Gemini 3.5 Flash-Lite；同时重构 Codemode 上下文注入机制，提供紧凑的 api() 命名空间与工具索引检索以大幅缩短系统提示词长度。",
+      "key_points_zh": [
+        "新增 Google AI Ultra 套餐登录（/login google-ai-ultra），可在套餐月额度内直接调用 Gemini 4 Hydrogen、Neon、Carbon 与 Gemini 3.5 Flash-Lite。",
+        "Codemode 新增 api() 查询方法按需检索大工具集命名空间、签名与关键词，并将默认系统提示词描述缩减至原先约三分之一（codemode.inlineBudget 默认调为 0）。",
+        "模型选择器 /model 与 --list-models 支持展示并按预设/hf cache/draft 标签与 rank 排序，扩展提供方也可配置上述标签；pi.getAllTools() 支持上报各工具 outputSchema。"
+      ],
+      "importance_reason_zh": "打通了 Google AI Ultra 订阅权益直连，并通过按需 api() 检索大幅降低了大型工具集的上下文开销。",
+      "title_en": "Pi v1.9.0 Adds Google AI Ultra Subscription Login and On-Demand Codemode api() Lookup",
+      "summary_en": "Pi Agent Harness released v1.9.0, adding /login google-ai-ultra to use Gemini 4 Hydrogen, Neon, Carbon, and Gemini 3.5 Flash-Lite against a Google AI Ultra allowance, trimming Codemode's prompt footprint via on-demand api() tool lookup, and adding ranked and labeled model listings.",
+      "key_points_en": [
+        "Adds /login google-ai-ultra to access Gemini 4 Hydrogen, Neon, Carbon, and Gemini 3.5 Flash-Lite using the subscription's monthly allowance.",
+        "Introduces Codemode api() signature/tool lookup and cuts Codemode's system-prompt description to roughly a third of its previous length (with codemode.inlineBudget defaulting to 0).",
+        "Labels and ranks models (preset, hf cache, draft) in /model, /scoped-models, and --list-models, and reports outputSchema from pi.getAllTools()."
+      ],
+      "importance_reason_en": "Connects Pi users directly to Google AI Ultra quotas and cuts baseline context overhead in tool-heavy sessions.",
+      "published_at": "2026-12-09T21:11:14Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "pi-releases",
+          "content_id": "https://github.com/earendil-works/pi/releases/tag/v1.9.0",
+          "url": "https://github.com/earendil-works/pi/releases/tag/v1.9.0",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "openai-moonshot-violence-interventions-chatgpt-20261209",
+      "entity_ids": [
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "availability"
+      ],
+      "title_zh": "OpenAI 联合 Moonshot 在 ChatGPT 上线暴力伤害早期干预与临时账号暂停机制",
+      "summary_zh": "OpenAI 宣布与安全合作方 Moonshot 合作，在 ChatGPT 中加强针对暴力相关伤害的早期安全干预机制，通过对话内预警提示与临时账号暂停措施降低潜在现实危害风险（注：订阅原文为官方简介，所指 Moonshot 为安全合作方，非指月之暗面）。",
+      "key_points_zh": [
+        "OpenAI 与合作方 Moonshot 共同设计并部署面向暴力相关危害的早期干预措施。",
+        "在 ChatGPT 内引入对话级警告提示及临时暂停账号机制以强化安全护栏。"
+      ],
+      "importance_reason_zh": "标志着 ChatGPT 安全体系从被动拒答进一步扩展到对话内实时预警与账号级临时干预。",
+      "title_en": "OpenAI Partners with Moonshot to Add In-Chat Warnings and Temporary Account Pauses Against Violence-Related Harm in ChatGPT",
+      "summary_en": "OpenAI announced a partnership with Moonshot to strengthen ChatGPT safeguards against violence-related harm by introducing earlier interventions, including in-chat warnings and temporary account pauses (grounded in the official blog summary).",
+      "key_points_en": [
+        "Partners with Moonshot to introduce earlier intervention workflows for violence-related safety risks.",
+        "Deploys in-chat warnings and temporary account pauses inside ChatGPT safeguards."
+      ],
+      "importance_reason_en": "Expands ChatGPT's safety guardrails beyond single-turn refusals to proactive warnings and account-level interventions.",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:40:31+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "collected_at": "2026-12-10T14:40:31+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-124-20261209",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot CLI 1.0.124 正式发布：Linux Computer Use、ACP Fusion 档位参数与分平台沙箱规则",
+      "summary_zh": "GitHub 经 1.0.124-0 至 1.0.124-3 迭代后正式发布 Copilot CLI 1.0.124。版本在 Linux 平台引入 Computer Use、支持在 ACP 模式通过 --fusion-tier / --auto-tier 指定路由档位、允许按 Windows/Linux/macOS 拆分沙箱文件系统规则，并新增问答语音听写、20 MiB 图片查看与无浏览器 MCP OAuth 配置。",
+      "key_points_zh": [
+        "Linux 平台开放 Computer Use（自动启用辅助功能并支持 Wayland XWayland），ACP 模式新增 --fusion-tier 与 --auto-tier 参数，/model 界面支持查看 Auto/Fusion 档位可用状态及原因。",
+        "支持通过 sandbox.userPolicy.filesystem.platforms 与 /sandbox 为 Windows、Linux、macOS 分别配置读写规则；支持无需指定 oauthClientId 为远程 MCP 服务器设置 oauthScopes。",
+        "问答交互支持语音听写并可通过 voice.language 指定语种；图片查看上限由 10 MiB 提升至 20 MiB；Assisted Permissions 支持在后台 CLI 会话执行已授权动作且减少常规只读调用确认。",
+        "修复企业托管策略在每小时常规刷新后误报无法确认的问题，以及长会话折叠、/chronicle 索引跨多字节中断与 Windows 插件缓存锁失败等。"
+      ],
+      "importance_reason_zh": "大幅拓展了 Copilot CLI 在 Linux 桌面控制、ACP 路由编排与跨平台沙箱治理方面的能力。",
+      "title_en": "GitHub Copilot CLI 1.0.124 Ships Linux Computer Use, ACP Fusion Tier Flags, and Per-OS Sandbox Rules",
+      "summary_en": "GitHub released Copilot CLI 1.0.124 (preceded by 1.0.124-0 through 1.0.124-3), bringing Computer Use on Linux, --fusion-tier and --auto-tier flags in ACP mode, per-OS sandbox filesystem rules, voice dictation for prompts, 20 MiB image support, and oauthScopes without oauthClientId for remote MCP servers.",
+      "key_points_en": [
+        "Brings Computer Use to Linux, adds --fusion-tier and --auto-tier for ACP mode, and surfaces Auto/Fusion tier availability details in /model.",
+        "Adds per-OS sandbox filesystem configuration via sandbox.userPolicy.filesystem.platforms and /sandbox, plus oauthScopes support for remote MCP servers without oauthClientId.",
+        "Adds voice dictation (with voice.language) for question prompts, raises the image viewing limit from 10 MiB to 20 MiB, and reduces Assisted Permissions prompts for routine read-only calls.",
+        "Fixes enterprise managed-settings false failures after hourly policy refreshes, /chronicle reindex multibyte crashes, and Windows locked-cache plugin update errors."
+      ],
+      "importance_reason_en": "Expands Copilot CLI's OS automation, model routing controls, and enterprise stability.",
+      "published_at": "2026-12-09T15:24:44Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.124",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-0",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-0",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-1",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-1",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-2",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-2",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-3",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-3",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "openai-chatgpt-codex-energy-water-report-20261209",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "OpenAI 发布技术报告：测算单次典型 ChatGPT 与 Codex 查询的电力、水耗与碳排放",
+      "summary_zh": "OpenAI 在官网博客与 X 同步发布技术报告，针对外界广泛关注的 AI 资源消耗问题，首次系统测算并公开典型 ChatGPT 与 Codex 查询所消耗的电力、水资源及温室气体排放情况，并阐述测算方法论与局限边界（注：订阅原文为简介摘要与推文原文）。",
+      "key_points_zh": [
+        "发布完整技术报告，系统评估典型 ChatGPT 与 Codex 单次查询的能耗、水耗及温室气体排放水平。",
+        "报告同步公开测算所依据的方法学及其统计边界与局限性。"
+      ],
+      "importance_reason_zh": "公开了 ChatGPT 与 Codex 推理资源消耗的官方量化测算框架与透明度基准。",
+      "title_en": "OpenAI Publishes Technical Report Estimating Energy, Water, and Emissions for ChatGPT and Codex Queries",
+      "summary_en": "OpenAI published a technical report across its blog and X detailing estimates of the electricity, water consumption, and greenhouse gas emissions associated with a typical ChatGPT or Codex query, along with the underlying methodology and limitations (grounded in the official summary and X post).",
+      "key_points_en": [
+        "Releases a full technical report estimating power, water, and greenhouse gas emissions per typical ChatGPT and Codex query.",
+        "Documents the estimation methodology and explicit scope limitations."
+      ],
+      "importance_reason_en": "Establishes an official transparency baseline for inference resource consumption across ChatGPT and Codex.",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:40:31+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "collected_at": "2026-12-10T14:40:31+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-x",
+          "content_id": "https://x.com/OpenAI/status/2130769873542205743",
+          "url": "https://x.com/OpenAI/status/2130769873542205743",
+          "collected_at": "2026-12-10T15:09:34+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "opencode-2-5-0-2-5-1-20261209",
+      "entity_ids": [
+        "opencode"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "OpenCode v2.5.0 / v2.5.1 发布：远程 MCP 跨目录连接池、Copilot Auto 分级与严格插件校验",
+      "summary_zh": "Anomaly 发布 OpenCode v2.5.0 与同日补丁 v2.5.1。版本推出远程 MCP 服务器跨工作目录连接池（避免多目录打开数百连接）、支持 Copilot Auto 三档变体与 COPILOT_GITHUB_TOKEN 模型拉取、Desktop 全局跨服务器会话搜索与多标签性能优化，并收紧 plugin.use 对 Git/URL 与包别名的精确源校验。",
+      "key_points_zh": [
+        "同配置远程 MCP 服务器在所有打开目录间共享单条连接池（可通过 pool: false 关闭），大幅减少多目录并发连接开销。",
+        "新增 Copilot Auto 的 Efficiency、Balance、Intelligence 三档变体并支持通过 COPILOT_GITHUB_TOKEN 加载模型列表，不再向 Copilot 对话接口误宣告 Gemini PDF 输入。",
+        "plugin.use 策略升级为校验 npm 实际安装目标：Git 或 URL 插件须显式允许精确来源（旧版通配符不再匹配，解析别名亦按真实包名核验）；Desktop 支持跨服务器全部会话标题搜索与更快的标签页渲染。",
+        "v2.5.1 补充改进：将 Claude Agent 套餐限额按附带重置时间的配额错误上报而非重试、修复 OpenAI 结构化拒答被误判为正常结束、以及从界面隐藏 mcp Apps ui:// 资源。"
+      ],
+      "importance_reason_zh": "显著改善了大型多工作区场景下的 MCP 连接资源占用，同时加强了第三方插件安装的供应链安全限制。",
+      "title_en": "OpenCode v2.5.0 / v2.5.1 Add Cross-Directory Remote MCP Pooling, Copilot Auto Tiers, and Strict plugin.use Checks",
+      "summary_en": "Anomaly released OpenCode v2.5.0 and patch v2.5.1, adding cross-directory connection pooling for remote MCP servers, Copilot Auto Efficiency/Balance/Intelligence variants, server-wide Desktop Home session search, strict npm-resolved plugin.use rules, and Claude/OpenAI quota and refusal handling fixes.",
+      "key_points_en": [
+        "Pools remote MCP server connections across all open directories sharing the same configuration (opt out via pool: false).",
+        "Adds Copilot Auto Efficiency, Balance, and Intelligence tier variants, loads models for COPILOT_GITHUB_TOKEN connections, and stops advertising PDF input for Gemini on Copilot chat completions.",
+        "Enforces strict plugin.use checks against what npm actually installs (including aliases and exact Git/URL sources) and expands Desktop Home search across the full server.",
+        "v2.5.1 adds faster desktop tab-strip rendering, reports Claude Agent plan limits with reset times instead of retrying, and finishes OpenAI structured refusals as content-filter results."
+      ],
+      "importance_reason_en": "Reduces MCP connection overhead in multi-repo setups and tightens plugin installation policy enforcement.",
+      "published_at": "2026-12-09T05:18:41Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "codex-0-175-0-20261209",
+      "entity_ids": [
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "OpenAI Codex CLI 0.175.0 发布：新增 codex exec --cloud、插件 Hooks 与全局 /diff，移除旧版云端命令",
+      "summary_zh": "OpenAI 发布 Codex CLI 0.175.0 正式版。版本新增通过 codex exec --cloud 在脚本中触发与恢复云端任务并流式输出 JSON，支持 Agent Plugins 在 plugin.json 中声明 hooks，扩展 /diff 与 /status 功能，并正式移除旧版 codex cloud 与 codex apply 命令。",
+      "key_points_zh": [
+        "支持通过 codex exec --cloud 从脚本运行云端任务、恢复既有云端线程并以 JSON 流式输出结果；正式移除旧版 codex cloud 与 codex apply 命令。",
+        "Agent Plugins 现可在 plugin.json 中沿用现有审批流声明 hooks；/status 新增展示自定义模型提供商上报的速率限额。",
+        "/diff 即使在子目录执行也可展示整个工作树的已暂存、未暂存与未追踪变更；config.toml 新增 tui.max_conversation_width，并支持配置 Unicode 快捷键。",
+        "弃用 -c 与 --config（仅限旧版配置键）并推荐改用专用参数或 config.toml；修复 WSL 剪贴板粘贴图片、非 ASCII 键盘 Ctrl+C/Ctrl+D 及 --approve-for-me 跨会话泄漏等问题。"
+      ],
+      "importance_reason_zh": "正式版重构了非交互式云端执行入口并落地插件 Hooks 与多项工作流兼容调整。",
+      "title_en": "OpenAI Codex CLI 0.175.0 Adds codex exec --cloud, Plugin Hooks, and Full-Worktree /diff; Removes Legacy Cloud Commands",
+      "summary_en": "OpenAI released Codex CLI 0.175.0, introducing scripted Cloud execution via codex exec --cloud, plugin.json hook declarations for Agent Plugins, worktree-wide /diff, custom provider rate-limit display in /status, and the removal of legacy codex cloud and codex apply commands.",
+      "key_points_en": [
+        "Adds codex exec --cloud to run and resume Cloud tasks with JSON streaming from scripts while removing the legacy codex cloud and codex apply commands.",
+        "Allows Agent Plugins to declare hooks in plugin.json using the existing approval flow, and displays rate limits reported by custom providers in /status.",
+        "Expands /diff across the entire worktree even from subdirectories, adds tui.max_conversation_width in config.toml, and supports Unicode keyboard shortcuts.",
+        "Deprecates -c/--config for legacy keys only and fixes WSL image paste responsiveness, Ctrl+C/Ctrl+D on non-ASCII layouts, and --approve-for-me carryover across /new or /resume."
+      ],
+      "importance_reason_en": "Consolidates scripted cloud execution and plugin extensibility while introducing CLI command deprecations and removals.",
+      "published_at": "2026-12-09T01:56:07Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "codex-releases",
+          "content_id": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-tensorflow-2-22-20261209",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "compatibility",
+        "feature"
+      ],
+      "title_zh": "TensorFlow 2.22 发布：支持 Python 3.14 与 CUDA 13，官方明确路线聚焦维护并建议新 GenAI 转向 Keras 3 / JAX / LiteRT",
+      "summary_zh": "Google 宣布发布 TensorFlow 2.22，新增对 Python 3.14、NVIDIA tensorflow-cuda13 包、cuDNN 9.10/9.12 及 Intel oneDNN v3.14.1 的支持。官方同时在社区说明中明确，本版本及后续更新将专注于安全漏洞修复与依赖版本升级，生成式 AI 新开发推荐选用 Keras 3、JAX、TorchTPU 与 LiteRT。",
+      "key_points_zh": [
+        "新增 Python 3.14 支持、NVIDIA tensorflow-cuda13 软件包，并升级集成 cuDNN 9.10 / 9.12 与 Intel oneDNN v3.14.1。",
+        "官方重申当前与未来版本资源将专门投入关键 Bug/安全修复及依赖更新（如新 Python 版本适配）。",
+        "官方建议生成式 AI 新工作流采用 Keras 3、JAX 与 TorchTPU，并将端侧机器学习工作负载从 TensorFlow Lite 迁移至 LiteRT。"
+      ],
+      "importance_reason_zh": "明确了 TensorFlow 进入长期维护期以及 Google 官方 GenAI 技术栈向 Keras 3 / JAX / LiteRT 迁移的路线信号。",
+      "title_en": "TensorFlow 2.22 Adds Python 3.14 and CUDA 13 Support as Google Directs New GenAI Work to Keras 3, JAX, and LiteRT",
+      "summary_en": "Google released TensorFlow 2.22 with Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and upgrades to cuDNN 9.10/9.12 and Intel oneDNN v3.14.1, while reiterating that ongoing releases focus exclusively on critical bug/security fixes and dependency updates and recommending Keras 3, JAX, TorchTPU, and LiteRT for new GenAI and edge workloads.",
+      "key_points_en": [
+        "Adds Python 3.14 compatibility, NVIDIA tensorflow-cuda13 packages, cuDNN 9.10/9.12, and Intel oneDNN v3.14.1.",
+        "Confirms TensorFlow's focus remains dedicated to critical security/bug fixes and dependency updates.",
+        "Recommends Keras 3, JAX, and TorchTPU for new Generative AI projects and migrating edge workloads from TensorFlow Lite to LiteRT."
+      ],
+      "importance_reason_en": "Provides important compatibility updates while clarifying Google's long-term maintenance posture for TensorFlow.",
+      "published_at": "2026-12-09",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T15:09:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-developers-blog",
+          "content_id": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+          "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+          "collected_at": "2026-12-10T15:09:35+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-adk-kotlin-2-0-20261209",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "capability"
+      ],
+      "title_zh": "Google 发布 ADK for Kotlin 2.0：为 JVM 与 Android 引入基于图的确定性工作流编排",
+      "summary_zh": "Google 发布 Agent Development Kit (ADK) for Kotlin 2.0，将与 ADK Python 一致的图编排能力引入 Kotlin DSL 与 JVM/Android 生态。新版本将 LlmAgent、函数、工具与子工作流统一抽象为强类型 Node，结合 Kotlin 协程与 Flow 实现全异步并发分支、重试超时、人工审批及双向实时流与 OpenTelemetry 追踪。",
+      "key_points_zh": [
+        "引入惯用 Kotlin DSL 的图工作流编排，LlmAgent、BaseTool.asNode、Kotlin 函数及子工作流均统一为强类型 Node 并直接传递输入输出。",
+        "基于 Kotlin Coroutines 与 Flow 实现端到端非阻塞流式执行，支持确定性业务规则、并发 fan-out/fan-in 分支、有界重试与人工审批检查点。",
+        "同步带来双向实时流式交互、更广泛的模型支持、环境抽象与 OpenTelemetry 追踪，面向 Kotlin/Java 后端服务与 Android 混合体验。"
+      ],
+      "importance_reason_zh": "填补了 JVM 与 Android 开发者构建生产级确定性多智能体编排框架的关键能力。",
+      "title_en": "Google Announces ADK for Kotlin 2.0 with Graph-Based Workflows and Coroutine Streaming for JVM and Android",
+      "summary_en": "Google launched Agent Development Kit (ADK) for Kotlin 2.0, bringing typed graph-based workflow orchestration via an idiomatic Kotlin DSL to JVM backends and Android alongside bidirectional live streaming, broader model support, environments, and OpenTelemetry tracing.",
+      "key_points_en": [
+        "Unifies LlmAgent, Kotlin functions, BaseTool.asNode, and nested sub-workflows as typed graph nodes with direct input/output passing and automatic schema inference.",
+        "Runs non-blocking end to end on Kotlin Coroutines and Flow, supporting deterministic guardrails, concurrent fan-out/fan-in branches, per-node timeouts, exponential backoff retries, and human approval checkpoints.",
+        "Adds bidirectional live streaming, expanded model support, environments, and OpenTelemetry tracing for enterprise Kotlin/Java services and Android apps."
+      ],
+      "importance_reason_en": "Equips JVM and Android teams with production-ready deterministic agent orchestration matching ADK Python.",
+      "published_at": "2026-12-09",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T15:09:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-developers-blog",
+          "content_id": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+          "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+          "collected_at": "2026-12-10T15:09:35+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-amazon-ergo-eu-preview-20261209",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "preview",
+      "topics": [
+        "availability",
+        "model_release"
+      ],
+      "title_zh": "Kiro 欧洲节点企业档案（eu-central-1）上线 Amazon Ergo 预览版",
+      "summary_zh": "Kiro 发布模型更新公告，宣布前沿开源权重基础模型 Amazon Ergo（1M 上下文窗口、1.2x credits 倍率）现已向配置 eu-central-1（法兰克福）档案的 Kiro Enterprise 组织开放 Preview 测试。欧盟档案默认采用 opt-in 治理机制，需管理员主动审批启用，且请求采用全球跨区推理（可能路由至欧盟外商用 AWS 区域）。",
+      "key_points_zh": [
+        "支持范围从 us-east-1（北弗吉尼亚）扩展至 eu-central-1（法兰克福）的 Kiro Enterprise 组织，仍属实验性 Preview 且访问受限。",
+        "EU 档案中 Ergo 默认为选择加入（opt-in），须由管理员在模型治理中开启审批后用户方可选用；使用全球跨区推理，请求可能在欧盟以外受支持的商用 AWS 区域处理。",
+        "具备 1M token 上下文窗口与 1.2x credits 消耗倍率，重启 IDE/CLI、执行 kirocrew restart 或刷新网页即可加载最新模型列表。"
+      ],
+      "importance_reason_zh": "将 Amazon Ergo 预览访问扩展至欧洲企业客户，同时明确了跨区推理合规与管理员审批条件。",
+      "title_en": "Amazon Ergo Preview Expands to Kiro Enterprise EU Profiles (eu-central-1)",
+      "summary_en": "Kiro announced that Amazon Ergo (Preview, 1M context window, 1.2x credit multiplier) is now available to Kiro Enterprise organizations with profiles in eu-central-1 (Frankfurt), expanding beyond us-east-1. On EU profiles, Ergo requires administrator opt-in approval and uses global cross-region inference across commercial AWS Regions.",
+      "key_points_en": [
+        "Expands experimental Amazon Ergo Preview access from us-east-1 to Kiro Enterprise organizations on eu-central-1 (Frankfurt) profiles.",
+        "Requires administrator opt-in approval via model governance on EU profiles; requests use global cross-region inference and may be processed outside the EU geography.",
+        "Carries a 1M-token context window and 1.2x credit multiplier; available after restarting IDE/CLI, kirocrew restart, or refreshing Web."
+      ],
+      "importance_reason_en": "Extends Amazon's open-weight coding model preview to EU enterprise tenants with explicit cross-region governance terms.",
+      "published_at": "2026-12-09",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/models/amazon-ergo-eu",
+          "url": "https://kiro.dev/changelog/models/amazon-ergo-eu",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-cli-3-10-1-20261209",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Kiro CLI 3.10.1 发布：支持无浏览器 MCP OAuth 客户端密钥登录与 Jujutsu 状态显示",
+      "summary_zh": "Kiro 发布 CLI 3.10.1。版本允许用户在 /mcp 中录入 MCP 服务器的 OAuth client secret 并支持无需打开浏览器的 MCP 登录方式，同时在回答上方单行折叠每轮执行步骤、状态栏展示 Jujutsu（jj）变更并允许选择 Kiro reviewer 运行时机。",
+      "key_points_zh": [
+        "支持在 /mcp 填写 MCP 服务器 OAuth client secret，支持免浏览器完成 MCP 服务器鉴权登录。",
+        "将每轮执行步骤折叠为回答上方单行显示，状态栏支持展示 Jujutsu（jj）版本控制变更，并支持选择 Kiro reviewer 触发时机。",
+        "修复 /settings、ACP 及终端状态栏相关问题。"
+      ],
+      "importance_reason_zh": "方便无桌面浏览器环境配置受保护的远程 MCP 服务器并改善终端信息密度。",
+      "title_en": "Kiro CLI 3.10.1 Adds Headless MCP Client-Secret Sign-In and Jujutsu (jj) Status Support",
+      "summary_en": "Kiro released CLI 3.10.1, letting users enter OAuth client secrets in /mcp and authenticate MCP servers without a browser, folding per-turn steps into a compact row, showing Jujutsu (jj) status-line changes, and configuring when Kiro reviewer runs.",
+      "key_points_en": [
+        "Supports entering MCP OAuth client secrets in /mcp and adding MCP servers that authenticate without opening a browser.",
+        "Folds each turn's steps into a single row above the answer, displays Jujutsu (jj) changes in the status line, and lets users choose when Kiro reviewer runs.",
+        "Fixes /settings, ACP, and terminal status issues."
+      ],
+      "importance_reason_en": "Unblocks headless MCP authentication and adds Jujutsu VCS visibility in Kiro CLI.",
+      "published_at": "2026-12-09",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/cli/3-10-1",
+          "url": "https://kiro.dev/changelog/cli/3-10-1",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/cli/3-10#patch-3-10-1",
+          "url": "https://kiro.dev/changelog/cli/3-10#patch-3-10-1",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-ide-1-7-2-20261209",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Kiro IDE 1.7.2 发布：支持从远程环境打开 Dev Containers、会话标签排序及显示 MCP 提供的技能",
+      "summary_zh": "Kiro 发布 IDE 1.7.2 更新。版本新增拖拽重排对话标签与在 Sessions 视图重命名会话、支持从 Remote Environments 视图直接打开 Dev Containers、在设置环境变量的命令前进行提示确认，并在界面中展示 MCP 服务器所提供的 Skills 与支持 client secret 的 MCP 登录。",
+      "key_points_zh": [
+        "支持重排对话标签页、在 Sessions 视图重命名会话，并可直接从 Remote Environments 视图打开 Dev Containers。",
+        "支持需要 client secret 的 MCP 服务器登录，并在界面展示 MCP 服务器提供的 Skills。",
+        "执行设置环境变量的命令前主动弹窗确认，并提供更清晰的 Remote SSH 失败原因说明。"
+      ],
+      "importance_reason_zh": "完善了 Kiro IDE 远程容器开发与 MCP 技能可视化管理能力。",
+      "title_en": "Kiro IDE 1.7.2 Adds Dev Containers from Remote Environments, Session Reordering, and MCP Skill Discovery",
+      "summary_en": "Kiro released IDE 1.7.2 with chat-tab reordering, session renaming, opening dev containers directly from Remote Environments, prompts before env-setting commands, clearer Remote SSH error messages, MCP client-secret sign-in, and visibility into skills served by MCP servers.",
+      "key_points_en": [
+        "Lets users reorder chat tabs, rename sessions in the Sessions view, and open dev containers from Remote Environments.",
+        "Supports client-secret MCP server sign-in and displays skills exposed by connected MCP servers.",
+        "Prompts before running commands that set variables and improves Remote SSH failure diagnostics."
+      ],
+      "importance_reason_en": "Enhances remote container workflows, env-command safety, and MCP skill discoverability in Kiro IDE.",
+      "published_at": "2026-12-09",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/ide/1-7-2",
+          "url": "https://kiro.dev/changelog/ide/1-7-2",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "gemini-cli-0-73-0-20261208",
+      "entity_ids": [
+        "gemini-cli"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Gemini CLI v0.73.0 正式发布：支持 ACP session/close 与 MCP OAuth 源一致性校验",
+      "summary_zh": "Google 发布 Gemini CLI v0.73.0 正式版，在 ACP 协议中实现 session/close 方法与能力宣告，在 MCP OAuth 流程中强制执行源（origin）一致性校验，并修复 Windows 命令路径引号、环境变量前缀 Hook 识别与 GOOGLE_CLOUD_PROJECT_ID 回退问题。",
+      "key_points_zh": [
+        "ACP 协议实现 session/close 支持并对外宣告对应能力。",
+        "MCP OAuth 流程强制校验来源一致性并在交互中清晰展示端点 origin，同时强化命令行引导 Shell 包装器对命令替换的策略检查。",
+        "修复 Windows cmd.exe 下 IDE CLI 命令路径引号转义、含前置环境变量赋值的 Hook 命令名标准化、扩展安装/更新全量内容同意提示以及 GOOGLE_CLOUD_PROJECT_ID 回退一致性。"
+      ],
+      "importance_reason_zh": "正式版补齐了 ACP 会话关闭规范、MCP OAuth 安全校验及多平台边界修复。",
+      "title_en": "Gemini CLI v0.73.0 Ships ACP session/close and MCP OAuth Origin Consistency Enforcement",
+      "summary_en": "Google released Gemini CLI v0.73.0, implementing ACP session/close capability advertisement, enforcing endpoint origin consistency in MCP OAuth flows, inspecting shell wrapper command substitutions, and fixing Windows quoting, env-prefixed hook names, and GOOGLE_CLOUD_PROJECT_ID fallbacks.",
+      "key_points_en": [
+        "Implements ACP session/close and advertises its capability.",
+        "Enforces origin consistency and displays endpoint origins in MCP OAuth flows, and checks shell wrapper variants for command substitution policy enforcement.",
+        "Fixes Windows cmd.exe IDE CLI quoting, hook normalization with leading env assignments, full extension consent coverage, and GOOGLE_CLOUD_PROJECT_ID fallback support."
+      ],
+      "importance_reason_en": "Stabilizes ACP lifecycle handling and strengthens MCP OAuth and shell security policies in the stable CLI release.",
+      "published_at": "2026-12-08T22:45:44Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "gemini-cli-releases",
+          "content_id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
     {
       "id": "demis-hassabis-king-ai-principles-rsi-20261208",
       "entity_ids": [
@@ -36,6 +1202,139 @@
           "url": "https://x.com/demishassabis/status/2130305683853906053",
           "collected_at": "2026-12-08T15:38:18+00:00",
           "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-2-1-340-20261208",
+      "entity_ids": [
+        "claude-code"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Claude Code 2.1.340 发布：支持组织锁定推理强度、Vertex AI Google 登录与 macOS 后台 Computer Use",
+      "summary_zh": "Anthropic 发布 Claude Code 2.1.340。企业与网关方面新增 lockedEffortLevel 策略锁定、Vertex AI 组织成员通过 Google 账号在 /login 登录以及托管配置强制校验与审计增强；功能与安全上调整了 macOS 15+ 后台执行 Computer Use、auto mode 拦截存在风险的 MCP 浏览器/模拟器操作以及要求 accept edits 对 mv 命令逐次确认。",
+      "key_points_zh": [
+        "托管配置新增 lockedEffortLevel 锁定组织推理档位，并新增 managed.require_loaded_settings 拒绝未加载组织配置的请求，同时在网关审计中记录登录、IP 与 User-Agent。",
+        "使用 Vertex AI 且由 Anthropic Enterprise Admin Console 管理的组织现可在 /login 直接通过 Google 登录，无需个人 gcloud 凭据；Web 端部分云会话支持实时查看命令输出。",
+        "macOS 15 及以上系统的 Computer Use 改为后台运行以便用户继续使用桌面；auto mode 即使在规则允许时也会拦截被安全检查标记的 MCP 浏览器或模拟器动作（如 Playwright 点击）。",
+        "网关启动时开始提示 Claude Desktop 将于 2026 年 12 月 17 日停用 chatTabEnabled 等四项旧配置。"
+      ],
+      "importance_reason_zh": "强化了企业治理与安全边界，同时显著提升了 macOS 环境下 Computer Use 的实用性。",
+      "title_en": "Claude Code 2.1.340 Adds Org Effort Locks, Vertex AI Google Sign-In, and Background Computer Use on macOS",
+      "summary_en": "Anthropic released Claude Code 2.1.340, adding enterprise governance controls (lockedEffortLevel, Vertex AI Google sign-in via /login, and managed.require_loaded_settings), background Computer Use on macOS 15+, stricter auto-mode blocking for flagged MCP browser actions, and deprecation warnings for upcoming Claude Desktop setting removals.",
+      "key_points_en": [
+        "Adds lockedEffortLevel in managed settings, gateway managed.require_loaded_settings enforcement, and sign-in/IP/user-agent audit events.",
+        "Enables Google sign-in in /login for Enterprise Admin Console–managed Vertex AI organizations without local gcloud credentials, and adds live output for more cloud commands on the web.",
+        "Runs Computer Use in the background on macOS 15+ and updates auto mode to block flagged MCP browser or simulator actions (such as Playwright clicks) even when allowed by rules.",
+        "Adds gateway startup warnings for four settings Claude Desktop will stop accepting on December 17, 2026, including chatTabEnabled."
+      ],
+      "importance_reason_en": "Tightens enterprise policy enforcement and safety checks while improving desktop usability for macOS Computer Use.",
+      "published_at": "2026-12-08T22:10:59+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "claude-code-changelog",
+          "content_id": "https://code.claude.com/docs/en/changelog#2-1-340",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-340",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "openai-codex-daybreak-vulnerability-response-20261208",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "OpenAI 披露利用 Codex 与 Daybreak 协助追踪并修补 Windows .NET Framework 严重漏洞",
+      "summary_zh": "OpenAI 通过官方博客与 X 账号同步披露协同漏洞响应案例：Searchlight Cyber（@SLCyberSec）利用 Codex 与 OpenAI Daybreak 模型在 Windows .NET Framework 中发现严重安全漏洞并提交给 OpenAI 协同处置；双方随后利用 Codex 追踪该漏洞在 Microsoft Exchange 与 SharePoint 中的波及范围并在实验室内验证影响，协助微软完成补丁修复。",
+      "key_points_zh": [
+        "Searchlight Cyber 使用 Codex 与 Daybreak 模型在 Windows .NET Framework 中发现严重漏洞并交由 OpenAI 协助定界与协调。",
+        "OpenAI 与研究团队借助 Codex 跨 Microsoft Exchange、SharePoint 等大型关联软件追踪同一底层缺陷的可利用性并在实验室内验证。",
+        "最终协同微软完成安全补丁发布，OpenAI 表示将把缩短从漏洞发现到末台受影响设备修补的时间作为衡量 AI 网络安全进展的重要标尺。"
+      ],
+      "importance_reason_zh": "展示了 Daybreak 与 Codex 在真实大型商业软件跨产品漏洞定界与协同应急响应中的实战能力。",
+      "title_en": "OpenAI Details Coordinated .NET Vulnerability Response Using Codex and Daybreak Models",
+      "summary_en": "OpenAI reported across its blog and X account that Searchlight Cyber used Codex and OpenAI's Daybreak models to discover a serious Windows .NET Framework vulnerability, after which OpenAI and Searchlight used Codex to trace its reach across Microsoft Exchange and SharePoint and coordinate patches with Microsoft.",
+      "key_points_en": [
+        "Searchlight Cyber discovered a serious vulnerability in Windows .NET Framework using Codex and OpenAI's Daybreak models.",
+        "OpenAI worked with Searchlight using Codex to trace how the same underlying flaw affected Microsoft Exchange and SharePoint and verified impact in its lab.",
+        "Findings were reported to Microsoft for patching, positioning shortened discovery-to-patch timelines as a key benchmark for AI cybersecurity progress."
+      ],
+      "importance_reason_en": "Provides concrete operational evidence of Daybreak and Codex accelerating cross-product vulnerability triage and remediation.",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:40:31+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/vulnerability-response-with-ai",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "collected_at": "2026-12-10T14:40:31+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-x",
+          "content_id": "https://x.com/OpenAI/status/2130429982266843333",
+          "url": "https://x.com/OpenAI/status/2130429982266843333",
+          "collected_at": "2026-12-10T15:09:34+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-123-20261208",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot CLI 1.0.123 正式版发布：开放编程式工具调用与会话使用权限审计收紧",
+      "summary_zh": "GitHub 发布 Copilot CLI 1.0.123 正式版。版本在 /settings 中提供编程式工具调用（PTC，默认关闭）与 SKILL_CHAR_BUDGET 预算超限警告，允许在沙箱会话搜索扩展 SDK 路径，并收紧了访问会话内部文件时的权限检查与 MCP 自动重连策略。",
+      "key_points_zh": [
+        "可在 /settings 中选择开启编程式工具调用（重启生效），当技能内容因超出提示词预算被截断时提供 SKILL_CHAR_BUDGET 提示。",
+        "沙箱化 CLI 会话现可使用 grep 与 glob 搜索可读的扩展 SDK 与会话路径；支持在主对话干预转向时保持子智能体继续等待 Shell 命令完成。",
+        "安全与稳定性修复：访问内部会话文件改用常规权限校验，信任目录后不再无限重试配置未变且失败的 MCP 服务器，并修复分支切换底部状态闪烁等。"
+      ],
+      "importance_reason_zh": "将 1.0.123 系列的 PTC、技能预算提示与沙箱权限改进推向正式版。",
+      "title_en": "GitHub Copilot CLI 1.0.123 Releases with Programmatic Tool Calling Opt-In and Tighter Session Permission Checks",
+      "summary_en": "GitHub released Copilot CLI 1.0.123, bringing opt-in programmatic tool calling in /settings, SKILL_CHAR_BUDGET truncation warnings, sandboxed extension SDK search, continued subagent execution when steering the main thread, and stricter permission checks on internal session files.",
+      "key_points_en": [
+        "Adds opt-in programmatic tool calling in /settings and warns with SKILL_CHAR_BUDGET guidance when skill prompts exceed budget.",
+        "Allows grep and glob to search readable extension SDK files in sandboxed sessions and prevents main-turn steering from interrupting subagents waiting on shell commands.",
+        "Applies standard permission checks to internal session files, stops automatic MCP retries for unchanged failing configs, and fixes status/title/canvas restore bugs."
+      ],
+      "importance_reason_en": "Delivers the 1.0.123 improvements in tool orchestration, subagent stability, and sandbox file permissions to general users.",
+      "published_at": "2026-12-08T17:43:40Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "related_event_ids": [
+        "copilot-cli-1-0-123-series-20261208"
+      ],
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.123",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "full_text"
         }
       ]
     },
@@ -88,6 +1387,46 @@
       ]
     },
     {
+      "id": "antigravity-nano-banana-3-20261208",
+      "entity_ids": [
+        "antigravity",
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "feature"
+      ],
+      "title_zh": "Google Antigravity 宣布陆续接入 Nano Banana 3 模型",
+      "summary_zh": "Google Antigravity 官方博客发布简讯称，自发布当日起 Nano Banana 3 开始在 Google Antigravity 中逐步推出（订阅材料为局部摘要，仅交代开始上线这一事实）。",
+      "key_points_zh": [
+        "自 2026 年 12 月 8 日（UTC）起在 Google Antigravity 平台逐步开放 Nano Banana 3。"
+      ],
+      "importance_reason_zh": "标志着 Google 最新图像生成与编辑模型同步落地其主力 Agent 开发与工作平台。",
+      "title_en": "Google Antigravity Begins Rolling Out Nano Banana 3",
+      "summary_en": "The official Google Antigravity blog announced that Nano Banana 3 is rolling out in Google Antigravity starting the same day (the feed material is a partial summary stating the rollout start).",
+      "key_points_en": [
+        "Nano Banana 3 began rolling out in Google Antigravity on December 8, 2026 (UTC)."
+      ],
+      "importance_reason_en": "Brings Google's newest image generation and editing model directly into the Antigravity agent platform.",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:57:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "related_event_ids": [
+        "google-nano-banana-3-20261208"
+      ],
+      "sources": [
+        {
+          "source_id": "antigravity-blog",
+          "content_id": "https://antigravity.google/blog/nano-banana-3",
+          "url": "https://antigravity.google/blog/nano-banana-3",
+          "collected_at": "2026-12-10T14:57:35+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
       "id": "tibo-slack-big-teaser-20261208",
       "entity_ids": [
         "openai",
@@ -121,6 +1460,54 @@
           "url": "https://x.com/thsottiaux/status/2130209164953841732",
           "collected_at": "2026-12-08T15:38:18+00:00",
           "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "google-nano-banana-3-20261208",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability",
+        "availability"
+      ],
+      "title_zh": "Google 推出图像生成与编辑模型 Nano Banana 3：支持图层拆分、精准选区与可编辑 SVG 输出",
+      "summary_zh": "Google DeepMind 宣布推出新版图像模型 Nano Banana 3，并已陆续上线 Gemini 应用、Google AI Studio / Gemini API、Gemini for business 与 Google Flow 等产品。据官方博客与 Demis Hassabis 说明，该模型重点提升了物体隔离、分层编辑、指定色值/字体控制、透明背景导出及多轮编辑中的人物一致性。",
+      "key_points_zh": [
+        "可通过轻触、涂鸦或提示词识别像素边界以隔离单个物体并保持其余画面不变。",
+        "支持将平面图像拆分为背景、物体与文字独立图层并自动补全遮挡区域，且可将任何背景转为透明用于制作贴纸或图标。",
+        "支持按指定十六进制色值重染色、按字体名称重排文字，并在 API 与 Google Flow 中请求输出含实时可编辑文本与场景感知效果的 SVG 文件。"
+      ],
+      "importance_reason_zh": "Nano Banana 3 显著增强了商用设计工作流所需的局部可控性与矢量分层输出能力。",
+      "title_en": "Google Introduces Nano Banana 3 Image Model with Layer Splitting, Precision Selection, and Editable SVG Output",
+      "summary_en": "Google DeepMind introduced Nano Banana 3, rolling out across the Gemini app, Google AI Studio / Gemini API, Gemini for business, and Google Flow. According to the official blog post and Demis Hassabis, the release focuses on object isolation, layered editing, exact hex color and font control, transparent backgrounds, and character consistency across multi-turn edits.",
+      "key_points_en": [
+        "Isolates individual objects along pixel boundaries from a tap, doodle, or prompt while keeping the rest of the scene intact.",
+        "Splits flat images into separate background, object, and text layers with automated inpainting, and turns any background transparent for assets and icons.",
+        "Supports exact hex-code recoloring, font-named text restyling, and editable SVG output with live text and scene-aware effects in the API and Google Flow."
+      ],
+      "importance_reason_en": "Nano Banana 3 advances fine-grained creative control and layered vector output for production image editing workflows.",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:57:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-official",
+          "content_id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "collected_at": "2026-12-10T14:57:35+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "demis-hassabis-x",
+          "content_id": "https://x.com/demishassabis/status/2130371548532167164",
+          "url": "https://x.com/demishassabis/status/2130371548532167164",
+          "collected_at": "2026-12-10T15:09:34+00:00",
+          "material_scope": "full_text"
         }
       ]
     },
@@ -478,6 +1865,290 @@
       ]
     },
     {
+      "id": "devin-windsurf-updates-20261208",
+      "entity_ids": [
+        "devin"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Devin / Windsurf 更新（12-08）：Devin Review 退用旗标级评注并与 GitHub 评论双向同步，新增 View groups 权限",
+      "summary_zh": "Cognition 发布 Devin / Windsurf 12 月 8 日更新：Devin Review 不再向 PR 发送 flag 级别评注而集中聚焦 Bug 与安全问题，评审正文中的问题状态可随 UI 解决或驳回自动同步更新，支持直接通过 GitHub Reviewers 指定请求 Devin Review，并为企业权限新增独立 View groups 权限与扫描取消能力。",
+      "key_points_zh": [
+        "Devin Review 停用 flag 级别评注推送并移除对应配置覆盖（仅在 Review UI 保留信息类提示），Bug 与安全发现始终推送且支持评审正文链接回溯与状态双向同步。",
+        "支持直接在 GitHub PR 的 Reviewers 中指定 Devin 触发评审（沿用 /devin review 的权限与速率检查），并支持按当前 PR 单独切换隐藏空白变更及全键盘/语音操作评审行。",
+        "代码与安全扫描 API 及 Devin MCP 工具新增按扫描类型过滤与直达链接（含单行精简视图）；具备 Use 权限的用户现可取消运行中或排队中的扫描。",
+        "企业权限新增独立的 View groups 权限（从 Manage account membership 拆分），允许具备成员管理权限的用户向组织添加 IdP 组。"
+      ],
+      "importance_reason_zh": "进一步规范了 AI 代码审查在 GitHub PR 中的降噪与状态同步闭环，并细化了企业安全扫描与权限隔离。",
+      "title_en": "Devin / Windsurf Updates (Dec 8): Devin Review Retires Flag Findings, Syncs PR Status, and Splits View Groups Permission",
+      "summary_en": "Cognition's December 8 Devin / Windsurf release notes retire flag-level findings from PR posts in Devin Review, sync review-body links when findings are resolved or dismissed, enable triggering Devin Review from GitHub reviewers, add scan-type filtering in API/MCP, and split out a dedicated View groups permission.",
+      "key_points_en": [
+        "Devin Review stops posting flag-level findings to PRs (keeping informational findings in the Review UI) and syncs PR review-body status links as findings are resolved, dismissed, or reopened.",
+        "Supports requesting Devin directly as a GitHub PR reviewer, per-diff whitespace toggles without changing account defaults, and keyboard/voice controls on review diff lines.",
+        "Adds scan-type filtering, direct finding links, and compact one-line views to the scan findings API and Devin MCP tool, and lets Use-permission users cancel running or queued scans.",
+        "Introduces a dedicated View groups enterprise permission separated from Manage account membership so member managers can attach IdP groups."
+      ],
+      "importance_reason_en": "Reduces PR review clutter and refines enterprise RBAC and security-scan controls in Devin.",
+      "published_at": "2026-12-08",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T14:57:37+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "devin-changelog",
+          "content_id": "https://docs.devin.ai/release-notes/overview#december-8-2026",
+          "url": "https://docs.devin.ai/release-notes/overview#december-8-2026",
+          "collected_at": "2026-12-10T14:57:37+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-medgemma-2-edge-20261208",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability",
+        "availability"
+      ],
+      "title_zh": "Google 推出端侧医疗模型 MedGemma 2 E4B：基于 Gemma 4 构建，4–5 GB 内存离线运行",
+      "summary_zh": "Google 宣布随 MedGemma 2 发布将 MedGemma 2 E4B 端侧版本引入 Google AI Edge 与 Google AI Edge Gallery。据官方披露，该模型基于 Gemma 4 构建，经混合精度量化（PTQ）后仅占约 4–5 GB 活跃内存，可在无网诊所与移动端/桌面端结合 EmbeddingGemma 2 实现 100% 离线医疗工作流与本地文档引证检索。",
+      "key_points_zh": [
+        "前代 MedGemma 下载量据称已超 1,000 万次；MedGemma 2 基于 Gemma 4 构建，支持多步、可调用工具的医疗 AI 工作流。",
+        "经 4/8-bit 混合精度训练后量化（PTQ），MedGemma 2 E4B 在约 4–5 GB 活跃内存下即可运行，适配 8 GB+ 独显或 12 GB+ 总内存手机与笔记本。",
+        "支持通过 LiteRT-LM 使用预转换 .litertlm 检查点原型验证或自定义微调量化，并在 Google AI Edge Gallery 上线结合 EmbeddingGemma 2 本地检索的离线 Biosafety Docs Demo。"
+      ],
+      "importance_reason_zh": "为无网络或隐私受限的医疗机构提供了可本地部署、带本地文献引证能力的轻量级医疗推理模型。",
+      "title_en": "Google Brings MedGemma 2 E4B On-Device with Gemma 4 Foundation and 4–5 GB Offline Execution",
+      "summary_en": "Google introduced on-device support for MedGemma 2 E4B via Google AI Edge and LiteRT-LM. Built on Gemma 4, the mixed-precision quantized model runs in roughly 4–5 GB of active RAM and pairs with EmbeddingGemma 2 in Google AI Edge Gallery for 100% offline, citation-grounded healthcare workflows.",
+      "key_points_en": [
+        "MedGemma 2 builds on Gemma 4 for multi-step, tool-enabled healthcare AI workflows (following over 10 million downloads of earlier MedGemma models, per Google).",
+        "With 4/8-bit mixed-precision PTQ, MedGemma 2 E4B runs in approximately 4–5 GB of active RAM on 8 GB+ GPUs or 12 GB+ smartphones and laptops.",
+        "Supports pre-converted .litertlm checkpoints or custom fine-tuning via LiteRT-LM, alongside an offline Biosafety Docs Demo using EmbeddingGemma 2 in Google AI Edge Gallery."
+      ],
+      "importance_reason_en": "Enables private, offline medical reasoning and local document grounding on consumer edge hardware.",
+      "published_at": "2026-12-08",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T15:09:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-developers-blog",
+          "content_id": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+          "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+          "collected_at": "2026-12-10T15:09:35+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-ai-edge-structured-decisions-20261208",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability",
+        "api",
+        "availability"
+      ],
+      "title_zh": "Google AI Edge 推出端侧单步结构化决策：毫秒级本地判定，零云端按 Token 费用",
+      "summary_zh": "Google 宣布在 Google AI Edge Gallery 推出端侧结构化决策（Boolean、Choice、Score）及 Decision Lab 体验，覆盖 Android 系统级 ML Kit GenAI Decisions API（Alpha）与跨平台 MediaPipe Tasks Decision Maker 两条技术栈，在离线设备上以单次前向推理毫秒级完成结构化选项打分。",
+      "key_points_zh": [
+        "通过单次前向计算替代逐 Token 解码自由文本，可在本地离线以毫秒级返回布尔、多选与评分等校准决策结果，不产生云端按 Token 费用。",
+        "Android 端通过 ML Kit GenAI Decisions API（Alpha）调用 Android AICore 中的 Gemini Nano，APK 无需打包任何模型权重并自动启用 NPU/TPU 加速。",
+        "跨平台栈通过 MediaPipe Tasks Decision Maker 在 iOS、macOS、Windows、Linux 与 Web 运行基于 EmbeddingGemma 2、Gemma 4 等开源模型的紧凑 .litertlm 决策模型。"
+      ],
+      "importance_reason_zh": "为实时游戏控制、端侧安全审核与低延迟 UI 路由提供了零云端成本的单步推理新范式。",
+      "title_en": "Google Introduces Millisecond On-Device Structured Decisions Across ML Kit and MediaPipe Tasks",
+      "summary_en": "Google launched calibrated on-device structured decisions (Boolean, Choice, Score) in Google AI Edge Gallery across Android's ML Kit GenAI Decisions API (Alpha, via Gemini Nano) and cross-platform MediaPipe Decision Maker (.litertlm models including Gemma 4 and EmbeddingGemma 2), avoiding token-by-token decoding and cloud fees.",
+      "key_points_en": [
+        "Replaces token-by-token generation with single-pass scoring models that evaluate predefined options offline in milliseconds with zero per-token cloud cost.",
+        "Android stack offers ML Kit GenAI Decisions API (Alpha) powered by Gemini Nano via AICore with 0 MB bundled APK weights and NPU/TPU acceleration.",
+        "Cross-platform stack offers MediaPipe Decision Maker across iOS, macOS, Windows, Linux, and Web using compact .litertlm models such as EmbeddingGemma 2 and Gemma 4."
+      ],
+      "importance_reason_en": "Makes real-time local agent routing, UI control loops, and classification practical without token-decoding latency or cloud API cost.",
+      "published_at": "2026-12-08",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T15:09:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-developers-blog",
+          "content_id": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+          "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+          "collected_at": "2026-12-10T15:09:35+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-ironwood-splash-attention-jax-20261208",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "Google 披露 Ironwood (TPU v7x) 纯 JAX Splash Attention 优化成果：较手写内核提速 1.10 倍",
+      "summary_zh": "Google 开发者博客发表技术报告，展示如何在 Ironwood（TPU v7x）上仅以标准 JAX 原语配合 XLA 编译器协同设计优化 Splash（Sparse Flash）Attention。据团队披露，在 128-head MHA 基准测试中，该非内核 JAX 实现从初版 0.36x 提升至比既有定制 Pallas 内核快 1.10 倍（2,691 µs 对 2,954 µs）。",
+      "key_points_zh": [
+        "直接采用 jnp.einsum、lax.fori_loop 与 lax.dynamic_slice 等标准 JAX 原语表达 Splash Attention，结合 layout 约束、融合边界与异步 VMEM 缓冲控制引导 XLA 编译调度。",
+        "据官方在 TPU v7x (Ironwood) 128-head MHA 上的对比测试，非内核 JAX 方案耗时 2,691 µs，快于定制内核的 2,954 µs（1.10x），并在 20 组基准形态中推广验证。",
+        "减少跨 GQA、滑动窗口与块稀疏注意力变体下人工维护底层 Pallas 内核的工程成本。"
+      ],
+      "importance_reason_zh": "证明了高层声明式 JAX + XLA 编译器协同设计在最新 TPU v7x 硬件上可超越手写底层算子，加速新型注意力机制迭代。",
+      "title_en": "Google Optimizes Non-Kernel JAX Splash Attention on Ironwood (TPU v7x) to 1.10x Over Custom Kernel",
+      "summary_en": "Google detailed compiler co-design optimizations for Splash (Sparse Flash) Attention written in idiomatic JAX on Ironwood (TPU v7x). According to Google's benchmarks, iterative layout, fusion, and buffering controls raised runtime from 0.36x initially to 1.10x faster than a specialized custom kernel (2,691 µs vs. 2,954 µs) on 128-head MHA.",
+      "key_points_en": [
+        "Expresses Splash Attention with standard JAX primitives (jnp.einsum, lax.fori_loop, lax.dynamic_slice) paired with declarative layout, fusion, and async VMEM buffering controls.",
+        "Reportedly reached 1.10x the speed of the best-known specialized custom kernel on a 128-head MHA benchmark on TPU v7x (2,691 µs vs. 2,954 µs), validated across 20 shape configurations.",
+        "Lowers maintenance overhead across rapidly evolving attention variants without rewriting low-level Pallas kernels."
+      ],
+      "importance_reason_en": "Demonstrates compiler-driven portability matching or beating hand-tuned kernels on Google's Ironwood TPU generation.",
+      "published_at": "2026-12-08",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T15:09:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-developers-blog",
+          "content_id": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+          "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+          "collected_at": "2026-12-10T15:09:35+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-cli-3-10-20261208",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Kiro CLI 3.10 发布：全屏实时终端卡片、MCP 独立登录与扩展 Shell 权限校验",
+      "summary_zh": "Kiro 发布 CLI 3.10。更新在全屏模式下将感叹号（!）命令置于实时终端卡片执行并支持将鼠标控制权交还终端，同时扩展了 Shell 权限规则校验覆盖范围、为每个 MCP 服务器提供独立登录状态并保持升级 V2 智能体时的路径规则不变。",
+      "key_points_zh": [
+        "全屏模式下 ! 命令在实时终端卡片中运行，并允许将鼠标控制交还原生终端。",
+        "将更多 Shell 命令纳入权限规则检查，为每个 MCP 服务器提供独立登录流程。",
+        "升级 V2 智能体时保留既有文件路径规则，并修复表格渲染、登录、滚动与 /rewind 问题。"
+      ],
+      "importance_reason_zh": "增强了全屏终端交互体验与 MCP/Shell 命令权限安全性。",
+      "title_en": "Kiro CLI 3.10 Adds Live Fullscreen Terminal Cards, Per-Server MCP Sign-In, and Expanded Shell Checks",
+      "summary_en": "Kiro released CLI 3.10, running ! commands inside live fullscreen terminal cards with mouse handoff, expanding shell command permission checks, giving each MCP server its own sign-in, and preserving file-path rules when upgrading V2 agents.",
+      "key_points_en": [
+        "Executes ! commands in a live terminal card in fullscreen mode and supports handing mouse control back to the terminal.",
+        "Checks additional shell commands against permission rules and isolates sign-in per MCP server.",
+        "Preserves file-path rules during V2 agent upgrades and fixes table, sign-in, scrolling, and /rewind bugs."
+      ],
+      "importance_reason_en": "Improves interactive terminal ergonomics and permission safety across shell and MCP tools.",
+      "published_at": "2026-12-08",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/cli/3-10",
+          "url": "https://kiro.dev/changelog/cli/3-10",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-visual-studio-november-update-20261207",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "availability"
+      ],
+      "title_zh": "Visual Studio 2026 版 GitHub Copilot 十一月更新：新版对话默认上线、AI 解冲突与转储调试",
+      "summary_zh": "GitHub 发布 Visual Studio 2026 中的 GitHub Copilot 十一月更新，面向 Copilot Free、Student、Pro、Pro+、Max、Business 与 Enterprise 全线用户开放。更新将新版多标签 Copilot Chat 设为默认体验，并新增技能/指令/MCP 统一管理、AI 自动解决 Git 冲突、崩溃转储分析与 PR 变更分组。",
+      "key_points_zh": [
+        "新版 Copilot Chat 成为符合条件账号的默认体验，支持独立对话模式、工具权限、多标签页、Copilot 可信路径与共享用户智能体存储。",
+        "在 AI Customization 中支持统一浏览与编辑仓库/组织指令文件、逐项启停来自项目/用户/内置的 Skills（含直接编辑 SKILL.md）以及管理 MCP 服务器工具与鉴权。",
+        "新增崩溃转储分析（Debug crash dumps with Copilot）、Git 合并冲突 AI 自动解决（Auto Resolve）以及用 Change Groups 分组引导代码审查；第一方 SDK Agent 可按编号拉取 PR 协助审查。"
+      ],
+      "importance_reason_zh": "将技能、MCP、转储调试和 Git 冲突解决等 Agent 工作流全面原生整合进 Visual Studio 2026。",
+      "title_en": "GitHub Copilot in Visual Studio November Update Makes New Chat Default and Adds AI Merge Conflict Resolution",
+      "summary_en": "GitHub rolled out the November 2026 update for GitHub Copilot in Visual Studio 2026 across all Copilot plans, making the new multi-tab Copilot Chat default and adding centralized instruction/skill/MCP management, AI crash-dump debugging, Git conflict Auto Resolve, and Change Groups for pull request review.",
+      "key_points_en": [
+        "Makes the redesigned Copilot Chat default for eligible accounts with independent conversation modes, tool permissions, multiple tabs, and Copilot trusted paths.",
+        "Centralizes browsing and editing of repository/organization instructions, per-skill toggling and SKILL.md editing, and per-tool MCP server management in AI Customization.",
+        "Adds Copilot crash-dump analysis, AI-assisted Git conflict Auto Resolve, Change Groups for faster PR reviews, and PR loading via first-party SDK agents."
+      ],
+      "importance_reason_en": "Brings full-featured agent customization, debugging, and Git conflict workflows to Visual Studio 2026 across all Copilot tiers.",
+      "published_at": "2026-12-07T23:47:58+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:09+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+          "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+          "collected_at": "2026-12-10T14:41:09+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-neurips-open-models-sigma-strata-cascade-20261207",
+      "entity_ids": [
+        "nvidia"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability",
+        "availability"
+      ],
+      "title_zh": "NVIDIA 在 NeurIPS 展示扩散文本模型 Nemotron-Labs-Sigma、开源大气模型 STRATA 与最佳论文 Nemotron-Cascade",
+      "summary_zh": "NVIDIA 在 NeurIPS 2026 期间公布多项开源与研究进展：首次现场演示采用“整块并行去噪生成”以加速智能体的扩散文本模型 Nemotron-Labs-Sigma；推出高能效开源行星大气模拟模型 STRATA；其逐领域级联训练的开源推理模型家族 Nemotron-Cascade 获最佳论文奖，官方称其中 14B 模型在编程基准上超越 DeepSeek-R1-0528 并于 IOI 2025 达到银牌水平，模型与训练数据已在 Hugging Face 开源。",
+      "key_points_zh": [
+        "首次现场演示 NVIDIA Nemotron-Labs-Sigma：摒弃逐词自回归等待，从噪声出发整块并行生成并细化文本以提升 Agent 响应速度。",
+        "Nemotron-Cascade 获 NeurIPS 最佳论文奖，采用分领域级联训练避免遗忘；据 NVIDIA 披露，其 14B 参数模型在编程测试上超越教师模型 DeepSeek-R1-0528 并获 2025 年国际信息学奥林匹克（IOI）银牌水平表现，模型与数据已开源于 Hugging Face。",
+        "同步发布用于高能效行星大气模拟的开源模型 STRATA，并展示 NeMo User Sim 智能体测试研讨会与物理 AI 数据集工具。"
+      ],
+      "importance_reason_zh": "带来了开源非自回归加速生成探索与轻量级高性价比级联推理模型开源。",
+      "title_en": "NVIDIA Showcases Nemotron-Labs-Sigma, Open STRATA Climate Model, and Best-Paper Nemotron-Cascade at NeurIPS",
+      "summary_en": "At NeurIPS 2026, NVIDIA demonstrated Nemotron-Labs-Sigma for block-parallel diffusion text generation, introduced the open STRATA atmospheric simulation model, and highlighted its Best Paper–winning Nemotron-Cascade open reasoning family—reporting that the 14B model surpasses DeepSeek-R1-0528 on coding benchmarks and is available with data on Hugging Face.",
+      "key_points_en": [
+        "Demonstrated Nemotron-Labs-Sigma live, generating and sharpening blocks of text in parallel from noise rather than token-by-token autoregressive decoding for faster agents.",
+        "Won a NeurIPS Best Paper award for Nemotron-Cascade's domain-by-domain cascading training; NVIDIA reports the 14B model outperforms DeepSeek-R1-0528 on coding benchmarks and reached IOI 2025 silver-medal performance, with weights and data open on Hugging Face.",
+        "Presented the open STRATA model for energy-efficient planetary atmosphere simulation alongside NeMo User Sim and physical AI datasets."
+      ],
+      "importance_reason_en": "Advances open reasoning efficiency and non-autoregressive agent generation speeds with public weights and datasets.",
+      "published_at": "2026-12-07T22:09:17+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T14:41:09+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "nvidia-ai-blog",
+          "content_id": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "collected_at": "2026-12-10T14:41:09+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
       "id": "claude-code-2-1-339-20261207",
       "entity_ids": [
         "claude-code"
@@ -516,6 +2187,53 @@
           "content_id": "https://code.claude.com/docs/en/changelog#2-1-339",
           "url": "https://code.claude.com/docs/en/changelog#2-1-339",
           "collected_at": "2026-12-08T15:18:38+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-charm-launch-20261207",
+      "entity_ids": [
+        "meta"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "feature"
+      ],
+      "title_zh": "扎克伯格宣布 Meta 首款个人 AI Agent 便携硬件 Muse Charm 正式发售",
+      "summary_zh": "Meta CEO 马克·扎克伯格（Mark Zuckerberg）在 Threads 连发两条带 Muse 标签的帖子宣布“Shipped 🚀”并附官方页面链接 meta.com/muse-charm/。据所附 Meta 官方页面显示，Muse Charm 是专为个人 AI 智能体 Muse 打造的首款便携式独立设备，支持指纹解锁、按键一键唤起后台研究、比价、日程整理与会议记录，内置 Wi-Fi、蓝牙及 Verizon 5G（含 12 个月免费移动服务）且续航最长可达 24 小时。",
+      "key_points_zh": [
+        "扎克伯格于北京时间 2026 年 12 月 7 日 23:04 在 Threads 宣布发货并公布官方购买入口 meta.com/muse-charm/。",
+        "定位为个人 AI Agent Muse 的首款专用随身硬件，无需掏出手机或打开应用即可单键触发语音/任务交互、后台调研、价格追踪与会议记录。",
+        "官方页面标称具备设备端指纹解锁（控制应用权限、付款或发帖审批）、Wi-Fi/蓝牙/Verizon 5G（附 12 个月移动服务，受条款限制）及最高 24 小时电池续航。"
+      ],
+      "importance_reason_zh": "Meta 将旗下 Muse 个人智能体延伸至独立 AI 随身硬件入口，标志着消费级个人 Agent 载体落地。",
+      "title_en": "Mark Zuckerberg Announces Launch of Muse Charm, Meta's Pocketable Personal AI Agent Hardware",
+      "summary_en": "Meta CEO Mark Zuckerberg posted on Threads that the product has shipped alongside a link to meta.com/muse-charm/. According to the linked official product page, Muse Charm is Meta's first dedicated pocketable hardware device for the Muse personal AI agent, offering one-press background research, price tracking, scheduling, and note-taking, on-device fingerprint unlock, up to 24-hour battery life, and Wi-Fi, Bluetooth, and 5G by Verizon connectivity.",
+      "key_points_en": [
+        "Zuckerberg posted 'Shipped 🚀' and shared the official meta.com/muse-charm/ page on Threads on December 7, 2026 (15:04 UTC).",
+        "Designed as a dedicated pocketable device for Muse, supporting one-press voice interaction, background research, price tracking, scheduling, and meeting notes without opening phone apps.",
+        "Listed features include on-device fingerprint unlock with approval controls for spending or posting, Wi-Fi/Bluetooth/Verizon 5G (with 12 months of mobile service, terms apply), and up to 24-hour battery life."
+      ],
+      "importance_reason_en": "Marks Meta's expansion of its Muse personal AI agent into dedicated standalone wearable/pocketable hardware.",
+      "published_at": "2026-12-07T15:04:30.000Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-10T15:09:35+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "mark-zuckerberg-threads",
+          "content_id": "https://www.threads.com/@zuck/post/Dgps-VkkfXs",
+          "url": "https://www.threads.com/@zuck/post/Dgps-VkkfXs",
+          "collected_at": "2026-12-10T15:09:35+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "mark-zuckerberg-threads",
+          "content_id": "https://www.threads.com/@zuck/post/DgptW7FER5k",
+          "url": "https://www.threads.com/@zuck/post/DgptW7FER5k",
+          "collected_at": "2026-12-10T15:09:35+00:00",
           "material_scope": "full_text"
         }
       ]
@@ -890,6 +2608,46 @@
           "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
           "collected_at": "2026-12-08T15:38:18+00:00",
           "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-cli-3-9-20261207",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Kiro CLI 3.9 发布：长耗时命令与子智能体转入后台运行、Agent Plugins 支持自带 Hooks",
+      "summary_zh": "Kiro 发布 CLI 3.9 更新。新版本允许将长耗时 Shell 命令和大多数子智能体作为后台任务运行而不阻塞当前交互，支持 Powers 自带生命周期 Hooks，并重设计 /model 选择器及新增 ACP 客户端工作区信任开关。",
+      "key_points_zh": [
+        "长耗时 Shell 命令与大多数子智能体可转为后台作业运行，用户可继续交互工作。",
+        "Agent Plugins（Powers）支持自带 Hooks，并重设计了 /model 模型选择器。",
+        "为 ACP 客户端新增工作区信任参数，并修复输入、登录、终端与会话相关问题。"
+      ],
+      "importance_reason_zh": "后台作业能力与插件内置 Hooks 显著提升了 Kiro CLI 在并发任务中的执行效率。",
+      "title_en": "Kiro CLI 3.9 Runs Long Commands and Subagents as Background Jobs and Supports Plugin Hooks",
+      "summary_en": "Kiro released CLI 3.9, enabling long shell commands and most subagents to run as background jobs while users keep working, letting agent powers bundle their own hooks, redesigning the /model picker, and adding an ACP workspace-trust flag.",
+      "key_points_en": [
+        "Runs long-running shell commands and most subagents as background jobs without blocking active prompts.",
+        "Lets agent powers bring their own hooks and introduces a redesigned /model picker.",
+        "Adds a workspace-trust flag for ACP clients along with typing, sign-in, terminal, and session fixes."
+      ],
+      "importance_reason_en": "Enables non-blocking background execution and richer plugin extensibility in Kiro CLI.",
+      "published_at": "2026-12-07",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-10T14:41:00+00:00",
+      "updated_at": "2026-12-10T23:20:00+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/cli/3-9",
+          "url": "https://kiro.dev/changelog/cli/3-9",
+          "collected_at": "2026-12-10T14:41:00+00:00",
+          "material_scope": "partial_text"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-13",
   "plans": [
     {
       "id": "gpt-6-astra",
@@ -21,7 +21,7 @@
       "note_zh": "展示 Standard 短上下文价；长上下文每百万 tokens：输入 $20、输出 $75、缓存读取 $2、写入 $25。Batch / Flex 为 Standard 的 50%，Fast 为 2 倍；适用地域处理端点加价 10%，工具另计。 Astra Ultrafast 为对应 Standard 的 6 倍；短上下文输入 $60、输出 $300、缓存读取 $6、写入 $75。",
       "note_en": "Standard short-context rates. Long context per million tokens: input $20, output $75, cache reads $2, writes $25. Batch / Flex costs 50% of Standard and Fast costs 2×. Eligible regional-processing endpoints add 10%; tools bill separately. Astra Ultrafast costs 6× the applicable Standard rate: short-context input $60, output $300, cache reads $6 and writes $75.",
       "source_url": "https://developers.openai.com/api/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-27"
     },
     {
@@ -43,7 +43,7 @@
       "note_zh": "展示 Standard 短上下文价；长上下文每百万 tokens：输入 $4、输出 $15、缓存读取 $0.20、写入 $5。Batch / Flex 为 Standard 的 50%，Fast 为 2 倍；适用地域处理端点加价 10%，工具另计。 Ultrafast 为 Standard 的 6 倍；短上下文输入 $12、输出 $60、缓存读取 $0.60、写入 $15，长上下文为 $24/$90/$1.20/$30。",
       "note_en": "Standard short-context rates. Long context per million tokens: input $4, output $15, cache reads $0.20, writes $5. Batch / Flex costs 50% of Standard and Fast costs 2×. Eligible regional-processing endpoints add 10%; tools bill separately. Ultrafast costs 6× Standard: short-context input/output/cache reads/writes $12/$60/$0.60/$15; long-context $24/$90/$1.20/$30.",
       "source_url": "https://developers.openai.com/api/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-27"
     },
     {
@@ -65,7 +65,7 @@
       "note_zh": "展示 Standard 短上下文价；长上下文每百万 tokens：输入 $0.20、输出 $0.75、缓存读取 $0.02、写入 $0.25。Batch / Flex 为 Standard 的 50%，Fast 为 2 倍；适用地域处理端点加价 10%，工具另计。",
       "note_en": "Standard short-context rates. Long context per million tokens: input $0.20, output $0.75, cache reads $0.02, writes $0.25. Batch / Flex costs 50% of Standard and Fast costs 2×. Eligible regional-processing endpoints add 10%; tools bill separately.",
       "source_url": "https://developers.openai.com/api/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-27"
     },
     {
@@ -1194,12 +1194,13 @@
       "note_zh": "订阅额度随模型和任务消耗；使用 API Key 时按 API 单独计费。",
       "note_en": "Subscription quota depends on model and task. API-key usage is billed separately at API rates.",
       "source_url": "https://learn.chatgpt.com/docs/pricing",
-      "checked_at": "2026-12-10",
-      "updated_at": "2026-11-23",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "codex",
       "product_name": "Codex",
       "tier_name": "ChatGPT Plus",
       "supported_models": [
+        "GPT-6.3 Astra",
         "GPT-6.2 Astra",
         "GPT-6.2 Sol",
         "GPT-6.1 Sol",
@@ -1207,12 +1208,12 @@
         "GPT-6 Sol",
         "GPT-6 Luna"
       ],
-      "models_note_zh": "Codex / Work 订阅模型；用量随模型变化，API Key 消耗另计费。Pro $500 的 Ultrafast 权益不包含在这些档位中。 GPT-6.2 Astra / 6.2 Sol 已在 Plus 提供（ChatGPT Work 与 Codex 应用及 CLI；Enterprise/Edu 默认关闭，管理员可启用）。",
-      "models_note_en": "Codex / Work subscription models; usage varies by model. API keys bill separately. Pro $500 Ultrafast access is not included in these tiers. GPT-6.2 Astra / GPT-6.2 Sol are available on Plus (ChatGPT Work and the Codex app and CLI; off by default in Enterprise and Edu, where admins can enable them).",
+      "models_note_zh": "Codex / Work 订阅模型；用量随模型变化，API Key 消耗另计费。Pro $500 的 Ultrafast 权益不包含在这些档位中。2026-12-13 复核：GPT-6.3 Astra 已上线 Plus（ChatGPT Work 与 Codex 应用及 CLI；5 小时本地/云端消息预估 18–150 条，较 GPT-6.2 Astra 的 6–50 条提升至 3 倍用量；支持 2× Fast 倍率，不支持 Ultrafast）。",
+      "models_note_en": "Codex / Work subscription models; usage varies by model. API keys bill separately. Pro $500 Ultrafast access is not included in these tiers. Re-checked on 2026-12-13: GPT-6.3 Astra is available on Plus (ChatGPT Work and Codex app/CLI; 5-hour estimate of 18–150 local/cloud messages, 3× the 6–50 range of GPT-6.2 Astra; supports 2× Fast multiplier, no Ultrafast).",
       "models_source_urls": [
         "https://learn.chatgpt.com/docs/pricing"
       ],
-      "models_checked_at": "2026-12-10",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -1234,12 +1235,13 @@
       "note_zh": "Work 与 Codex 订阅额度已调整为原额度的 2 倍；实际用量仍受模型、任务和面板重置时间影响，不代表完成任务数翻倍。API Key 会话按 API 价格另计费。 2026-12-10 复核：Pro 100 与 Pro 500 均已获双倍 Work / Codex 用量，Pro 200 保留更高额度与 GPT-6.2 Sol Ultrafast（仅 Codex）。",
       "note_en": "Work and Codex included allowance is now twice the previous level; actual usage still depends on model, task, and dashboard reset times, and does not guarantee twice as many completed tasks. API-key sessions use separate API pricing. Re-checked on 2026-12-10: Pro 100 and Pro 500 retain doubled Work/Codex usage; Pro 200 retains the unified higher allowance and GPT-6.2 Sol Ultrafast (Codex only).",
       "source_url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-      "checked_at": "2026-12-10",
-      "updated_at": "2026-12-10",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "codex",
       "product_name": "Codex",
       "tier_name": "Pro $100",
       "supported_models": [
+        "GPT-6.3 Astra",
         "GPT-6.2 Astra",
         "GPT-6.2 Sol",
         "GPT-6.1 Sol",
@@ -1248,13 +1250,13 @@
         "GPT-6 Sol",
         "GPT-6 Luna"
       ],
-      "models_note_zh": "Codex / Work 订阅模型；GPT-6.1 Sol 与 GPT-6.1 Terra 不适用于 Chat。API Key 消耗另计费。Pro $100 不含 Ultrafast，购买 credits 也不会解锁。Fast 对 GPT-6.2 Astra / Sol 的订阅额度倍率存在官方冲突：Learn 计费表为 2 倍，帮助文档笼统写 2.5 倍；其他列出的 Fast 模型为 2.5 倍，购买 credits 为 2 倍。倍率是额度或费用消耗倍率，不是速度保证。",
-      "models_note_en": "Codex / Work subscription models; GPT-6.1 Sol and GPT-6.1 Terra are not available in Chat. API-key usage is billed separately. Pro $100 does not include Ultrafast, and buying credits does not unlock it. For GPT-6.2 Astra / Sol, official Fast included-usage multipliers conflict: the Learn pricing table says 2×, while the help article gives a general 2.5× rate. Other listed Fast models use 2.5× included usage, and purchased credits use 2×. Multipliers describe allowance or credit consumption, not speed guarantees.",
+      "models_note_zh": "Codex / Work 订阅模型；GPT-6.1 Sol 与 GPT-6.1 Terra 不适用于 Chat。API Key 消耗另计费。Pro $100 不含 Ultrafast，购买 credits 也不会解锁。Fast 对 GPT-6.2 Astra / Sol 的订阅额度倍率存在官方冲突：Learn 计费表为 2 倍，帮助文档笼统写 2.5 倍；其他列出的 Fast 模型为 2.5 倍，购买 credits 为 2 倍。倍率是额度或费用消耗倍率，不是速度保证。 2026-12-13 复核：已新增支持 GPT-6.3 Astra（支持 Fast 2× 倍率，不支持 Ultrafast）。",
+      "models_note_en": "Codex / Work subscription models; GPT-6.1 Sol and GPT-6.1 Terra are not available in Chat. API-key usage is billed separately. Pro $100 does not include Ultrafast, and buying credits does not unlock it. For GPT-6.2 Astra / Sol, official Fast included-usage multipliers conflict: the Learn pricing table says 2×, while the help article gives a general 2.5× rate. Other listed Fast models use 2.5× included usage, and purchased credits use 2×. Multipliers describe allowance or credit consumption, not speed guarantees. Re-checked on 2026-12-13: GPT-6.3 Astra is now supported (2× Fast multiplier supported; Ultrafast not available).",
       "models_source_urls": [
         "https://learn.chatgpt.com/docs/pricing",
         "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
       ],
-      "models_checked_at": "2026-12-10",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -1276,12 +1278,13 @@
       "note_zh": "新订阅已恢复，采用提高后的 Work / Codex 额度；2026-09-29 宣布的额度下调已取消。原较高额度保留，原较低额度已翻倍至相同水平；无需取消后重订。API Key 会话按 API 价格另计费。 2026-12-10 复核：Pro 100 与 Pro 500 均已获双倍 Work / Codex 用量，Pro 200 保留更高额度与 GPT-6.2 Sol Ultrafast（仅 Codex）。",
       "note_en": "Sign-ups are open with the increased Work and Codex allowance; the reduction announced September 29 was canceled. Existing higher allowances are retained and lower allowances have doubled to match; active subscribers do not need to cancel and resubscribe. API-key sessions use separate API pricing. Re-checked on 2026-12-10: Pro 100 and Pro 500 retain doubled Work/Codex usage; Pro 200 retains the unified higher allowance and GPT-6.2 Sol Ultrafast (Codex only).",
       "source_url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-      "checked_at": "2026-12-10",
-      "updated_at": "2026-12-10",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "codex",
       "product_name": "Codex",
       "tier_name": "Pro $200",
       "supported_models": [
+        "GPT-6.3 Astra",
         "GPT-6.2 Astra",
         "GPT-6.2 Sol",
         "GPT-6.1 Sol",
@@ -1290,13 +1293,13 @@
         "GPT-6 Sol",
         "GPT-6 Luna"
       ],
-      "models_note_zh": "Codex / Work 订阅模型；GPT-6.1 Sol 与 GPT-6.1 Terra 不适用于 Chat。Ultrafast 仅限 GPT-6.2 Sol 在 Codex 中使用，购买 credits 不会增加 Ultrafast 模型。GPT-6.2 Sol Ultrafast 的订阅额度消耗为 Standard 的 6 倍；符合条件的购买 credits 在 2027-02-28 前为 3 倍，自 2027-03-01（太平洋时间）起为 6 倍。Fast 对 GPT-6.2 Astra / Sol 的订阅额度倍率存在官方冲突：Learn 计费表为 2 倍，帮助文档笼统写 2.5 倍；其他列出的 Fast 模型为 2.5 倍，购买 credits 为 2 倍。倍率是额度或费用消耗倍率，不是速度保证。",
-      "models_note_en": "Codex / Work subscription models; GPT-6.1 Sol and GPT-6.1 Terra are not available in Chat. Ultrafast is limited to GPT-6.2 Sol in Codex, and buying credits does not add Ultrafast models. GPT-6.2 Sol Ultrafast consumes included usage at 6× Standard; eligible purchased-credit overages cost 3× through February 28, 2027 and 6× starting March 1, 2027 (Pacific time). For GPT-6.2 Astra / Sol, official Fast included-usage multipliers conflict: the Learn pricing table says 2×, while the help article gives a general 2.5× rate. Other listed Fast models use 2.5× included usage, and purchased credits use 2×. Multipliers describe allowance or credit consumption, not speed guarantees.",
+      "models_note_zh": "Codex / Work 订阅模型；GPT-6.1 Sol 与 GPT-6.1 Terra 不适用于 Chat。Ultrafast 仅限 GPT-6.2 Sol 在 Codex 中使用，购买 credits 不会增加 Ultrafast 模型。GPT-6.2 Sol Ultrafast 的订阅额度消耗为 Standard 的 6 倍；符合条件的购买 credits 在 2027-02-28 前为 3 倍，自 2027-03-01（太平洋时间）起为 6 倍。Fast 对 GPT-6.2 Astra / Sol 的订阅额度倍率存在官方冲突：Learn 计费表为 2 倍，帮助文档笼统写 2.5 倍；其他列出的 Fast 模型为 2.5 倍，购买 credits 为 2 倍。倍率是额度或费用消耗倍率，不是速度保证。 2026-12-13 复核：已新增支持 GPT-6.3 Astra（支持 Fast 2× 倍率，不支持 Ultrafast）。",
+      "models_note_en": "Codex / Work subscription models; GPT-6.1 Sol and GPT-6.1 Terra are not available in Chat. Ultrafast is limited to GPT-6.2 Sol in Codex, and buying credits does not add Ultrafast models. GPT-6.2 Sol Ultrafast consumes included usage at 6× Standard; eligible purchased-credit overages cost 3× through February 28, 2027 and 6× starting March 1, 2027 (Pacific time). For GPT-6.2 Astra / Sol, official Fast included-usage multipliers conflict: the Learn pricing table says 2×, while the help article gives a general 2.5× rate. Other listed Fast models use 2.5× included usage, and purchased credits use 2×. Multipliers describe allowance or credit consumption, not speed guarantees. Re-checked on 2026-12-13: GPT-6.3 Astra is now supported (2× Fast multiplier supported; Ultrafast not available).",
       "models_source_urls": [
         "https://learn.chatgpt.com/docs/pricing",
         "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
       ],
-      "models_checked_at": "2026-12-10",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -1318,12 +1321,13 @@
       "note_zh": "Work 与 Codex 订阅额度已调整为原额度的 2 倍，为 Pro 档位中最高。API Key 会话按 API 价格另计费；实际用量、模型额度与重置时间以面板为准。 2026-12-10 复核：Pro 100 与 Pro 500 均已获双倍 Work / Codex 用量，Pro 200 保留更高额度与 GPT-6.2 Sol Ultrafast（仅 Codex）。",
       "note_en": "Work and Codex included allowance is now twice the previous level and is the highest among Pro plans. API-key sessions use separate API pricing; actual usage, model allowances, and reset times follow the dashboard. Re-checked on 2026-12-10: Pro 100 and Pro 500 retain doubled Work/Codex usage; Pro 200 retains the unified higher allowance and GPT-6.2 Sol Ultrafast (Codex only).",
       "source_url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-      "checked_at": "2026-12-10",
-      "updated_at": "2026-12-10",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "codex",
       "product_name": "Codex",
       "tier_name": "Pro $500",
       "supported_models": [
+        "GPT-6.3 Astra",
         "GPT-6.2 Astra",
         "GPT-6.2 Sol",
         "GPT-6.1 Sol",
@@ -1332,13 +1336,13 @@
         "GPT-6 Sol",
         "GPT-6 Luna"
       ],
-      "models_note_zh": "包含 Codex / Work 订阅模型；GPT-6.1 Sol 与 GPT-6.1 Terra 不适用于 Chat。GPT-6.2 Astra / Sol 与 GPT-6 Astra / GPT-6.1 Sol 均可使用 Ultrafast。GPT-6.2 Astra / Sol 的订阅额度消耗为 Standard 的 6 倍，符合条件的购买 credits 在 2027-02-28 前为 3 倍，自 2027-03-01（太平洋时间）起为 6 倍；GPT-6 Astra / GPT-6.1 Sol 分别为订阅额度 8 倍、购买 credits 6 倍。先用订阅额度，再扣 credits。Fast 对 GPT-6.2 Astra / Sol 的订阅额度倍率存在官方冲突：Learn 计费表为 2 倍，帮助文档笼统写 2.5 倍；其他列出的 Fast 模型为 2.5 倍，购买 credits 为 2 倍。倍率是额度或费用消耗倍率，不是速度保证。",
-      "models_note_en": "Includes Codex / Work subscription models; GPT-6.1 Sol and GPT-6.1 Terra are not available in Chat. GPT-6.2 Astra / Sol and GPT-6 Astra / GPT-6.1 Sol support Ultrafast. GPT-6.2 Astra / Sol consume included usage at 6× Standard; eligible purchased-credit overages cost 3× through February 28, 2027 and 6× starting March 1, 2027 (Pacific time). GPT-6 Astra / GPT-6.1 Sol use 8× included usage and 6× purchased credits. Included usage is consumed before credits. For GPT-6.2 Astra / Sol, official Fast included-usage multipliers conflict: the Learn pricing table says 2×, while the help article gives a general 2.5× rate. Other listed Fast models use 2.5× included usage, and purchased credits use 2×. Multipliers describe allowance or credit consumption, not speed guarantees.",
+      "models_note_zh": "包含 Codex / Work 订阅模型；GPT-6.1 Sol 与 GPT-6.1 Terra 不适用于 Chat。GPT-6.2 Astra / Sol 与 GPT-6 Astra / GPT-6.1 Sol 均可使用 Ultrafast。GPT-6.2 Astra / Sol 的订阅额度消耗为 Standard 的 6 倍，符合条件的购买 credits 在 2027-02-28 前为 3 倍，自 2027-03-01（太平洋时间）起为 6 倍；GPT-6 Astra / GPT-6.1 Sol 分别为订阅额度 8 倍、购买 credits 6 倍。先用订阅额度，再扣 credits。Fast 对 GPT-6.2 Astra / Sol 的订阅额度倍率存在官方冲突：Learn 计费表为 2 倍，帮助文档笼统写 2.5 倍；其他列出的 Fast 模型为 2.5 倍，购买 credits 为 2 倍。倍率是额度或费用消耗倍率，不是速度保证。 2026-12-13 复核：已新增支持 GPT-6.3 Astra（支持 Fast 2× 倍率，不支持 Ultrafast）。",
+      "models_note_en": "Includes Codex / Work subscription models; GPT-6.1 Sol and GPT-6.1 Terra are not available in Chat. GPT-6.2 Astra / Sol and GPT-6 Astra / GPT-6.1 Sol support Ultrafast. GPT-6.2 Astra / Sol consume included usage at 6× Standard; eligible purchased-credit overages cost 3× through February 28, 2027 and 6× starting March 1, 2027 (Pacific time). GPT-6 Astra / GPT-6.1 Sol use 8× included usage and 6× purchased credits. Included usage is consumed before credits. For GPT-6.2 Astra / Sol, official Fast included-usage multipliers conflict: the Learn pricing table says 2×, while the help article gives a general 2.5× rate. Other listed Fast models use 2.5× included usage, and purchased credits use 2×. Multipliers describe allowance or credit consumption, not speed guarantees. Re-checked on 2026-12-13: GPT-6.3 Astra is now supported (2× Fast multiplier supported; Ultrafast not available).",
       "models_source_urls": [
         "https://learn.chatgpt.com/docs/pricing",
         "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
       ],
-      "models_checked_at": "2026-12-10",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -1477,8 +1481,8 @@
       "note_zh": "含 Cursor Models 与 Other Models 两个用量池；第三方模型按 API 费率扣用量，超额可选按量付费。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "Includes Cursor Models and Other Models pools; third-party usage is charged at API rates, with optional on-demand billing after limits. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
       "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-12-04",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Pro (legacy)",
@@ -1501,10 +1505,19 @@
         "Claude Fable 5.2",
         "Gemini 4 Carbon",
         "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Gemini 4 Neon",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna"
       ],
-      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://cursor.com/docs/models-and-pricing",
         "https://x.ai/news/x-subscription",
@@ -1513,7 +1526,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-12-08"
+      "models_checked_at": "2026-12-13"
     },
     {
       "id": "cursor-proplus",
@@ -1531,8 +1544,8 @@
       "note_zh": "含 Cursor Models 与 Other Models 两个用量池；第三方模型按 API 费率扣用量，超额可选按量付费。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "Includes Cursor Models and Other Models pools; third-party usage is charged at API rates, with optional on-demand billing after limits. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
       "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-12-04",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Pro+ / Pro Plus (legacy)",
@@ -1555,10 +1568,19 @@
         "Claude Fable 5.2",
         "Gemini 4 Carbon",
         "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Gemini 4 Neon",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna"
       ],
-      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://cursor.com/docs/models-and-pricing",
         "https://x.ai/news/x-subscription",
@@ -1567,7 +1589,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-12-08"
+      "models_checked_at": "2026-12-13"
     },
     {
       "id": "cursor-ultra",
@@ -1585,8 +1607,8 @@
       "note_zh": "含 Cursor Models 与 Other Models 两个用量池；第三方模型按 API 费率扣用量，超额可选按量付费。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "Includes Cursor Models and Other Models pools; third-party usage is charged at API rates, with optional on-demand billing after limits. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
       "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-12-04",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Ultra (legacy)",
@@ -1609,10 +1631,19 @@
         "Claude Fable 5.2",
         "Gemini 4 Carbon",
         "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Gemini 4 Neon",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna"
       ],
-      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://cursor.com/docs/models-and-pricing",
         "https://x.ai/news/x-subscription",
@@ -1621,7 +1652,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-12-08"
+      "models_checked_at": "2026-12-13"
     },
     {
       "id": "cursor-teams",
@@ -1639,8 +1670,8 @@
       "note_zh": "每用户每月 $40；含团队管理、用量分析与隐私模式。第三方模型请求在模型 API 价上加 $0.25 / 百万 tokens，适用于包含用量、超额及 BYOK；Grok / Composer 自有模型豁免。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "$40 per user per month with team administration, usage analytics and privacy mode. Third-party model requests add $0.25 per million tokens on top of API rates for included usage, on-demand and BYOK; first-party Grok and Composer are exempt. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
       "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-12-04",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Standard (legacy)",
@@ -1663,10 +1694,19 @@
         "Claude Fable 5.2",
         "Gemini 4 Carbon",
         "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Gemini 4 Neon",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna"
       ],
-      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://cursor.com/docs/models-and-pricing",
         "https://x.ai/news/x-subscription",
@@ -1675,7 +1715,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-12-08"
+      "models_checked_at": "2026-12-13"
     },
     {
       "id": "copilot-pro",
@@ -1945,8 +1985,8 @@
       "note_zh": "Go 订阅可选，Zen 按量付费；第三方 API 或已有订阅按原厂商规则计费。",
       "note_en": "Go is optional; Zen bills by usage. External APIs and existing subscriptions follow provider terms.",
       "source_url": "https://opencode.ai/",
-      "checked_at": "2026-12-10",
-      "updated_at": "2026-12-10",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "opencode",
       "product_name": "OpenCode",
       "tier_name": "Open source / BYOK",
@@ -1956,14 +1996,14 @@
         "Gemini",
         "Ollama / local models"
       ],
-      "models_note_zh": "客户端免费；Console（原 Zen）按量计费，免费端点为限时提供。2026-12-10 复核官方 Zen 文档与模型接口确认当前共 13 个免费端点：DeepSeek V4.1 Flash Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Big Pickle、Muse Ember 1.1 Free、Tidepool Alpha Free、Seaglass Alpha Free、Iceman Free、Flint 1.1 Free、Hy4 flash Free、SubQ Savant 1.4 Free 与 Jev 1.13 Free。其中 DeepSeek V4.1 Flash Free、Hy4 flash Free 与 SubQ Savant 1.4 Free 声明不用于模型训练；Muse Ember 1.1 Free 仅限部分地区并设每日请求上限；Big Pickle、Tidepool Alpha Free、Seaglass Alpha Free、Iceman Free、Flint 1.1 Free 等处于收集反馈期，具体保留与地区条款以官方文档为准。",
-      "models_note_en": "The client is free; Console (formerly Zen) bills by usage, and free endpoints are temporary. Re-checked on 2026-12-10 against official Zen docs and the models API, listing 13 free endpoints: DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free, Nemotron 3.5 Super VL Free, Big Pickle, Muse Ember 1.1 Free, Tidepool Alpha Free, Seaglass Alpha Free, Iceman Free, Flint 1.1 Free, Hy4 flash Free, SubQ Savant 1.4 Free, and Jev 1.13 Free. DeepSeek V4.1 Flash Free, Hy4 flash Free, and SubQ Savant 1.4 Free state no training on request data; Muse Ember 1.1 Free is region-restricted with a daily request limit; stealth/feedback models remain subject to official retention and regional terms.",
+      "models_note_zh": "客户端免费；Console（原 Zen）按量计费，免费端点为限时提供。2026-12-13 复核官方 Console 模型接口（/inference/v1/models）确认当前实时提供 10 个免费端点：DeepSeek V4.1 Flash Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Muse Ember 1.1 Free、Iceman Free、Flint 1.1 Free、Hy4 flash Free、SubQ Savant 1.4 Free 与 Jev 1.13 Free（此前列表的 Seaglass Alpha Free 已移除；Big Pickle 与 Tidepool Alpha Free 仅文档提及、当前未在模型接口返回）。其中 DeepSeek V4.1 Flash Free、Hy4 flash Free 与 SubQ Savant 1.4 Free 声明不用于模型训练；Muse Ember 1.1 Free 仅限部分地区并设每日请求上限。",
+      "models_note_en": "The client is free; Console (formerly Zen) bills by usage, and free endpoints are temporary. Re-checked on 2026-12-13 via /inference/v1/models and Console docs: 10 free endpoints are currently live in the model API—DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free, Nemotron 3.5 Super VL Free, Muse Ember 1.1 Free, Iceman Free, Flint 1.1 Free, Hy4 flash Free, SubQ Savant 1.4 Free, and Jev 1.13 Free (Seaglass Alpha Free has been removed; Big Pickle and Tidepool Alpha Free remain mentioned in docs only and are not returned by /inference/v1/models). DeepSeek V4.1 Flash Free, Hy4 flash Free, and SubQ Savant 1.4 Free state no training use; Muse Ember 1.1 Free is region-restricted with a daily request cap.",
       "models_source_urls": [
         "https://opencode.ai/docs/providers/",
         "https://opencode.ai/docs/zen/",
         "https://opencode.ai/inference/v1/models"
       ],
-      "models_checked_at": "2026-12-10",
+      "models_checked_at": "2026-12-13",
       "offers": [
         {
           "id": "zen-temporary-models",
@@ -1971,8 +2011,6 @@
           "kind": "limited-time",
           "status": "verified",
           "models": [
-            "Big Pickle",
-            "Tidepool Alpha Free",
             "Iceman Free",
             "DeepSeek V4.1 Flash Free",
             "Flint 1.1 Free",
@@ -1982,19 +2020,18 @@
             "Nemotron 3.5 Super VL Free",
             "Jev 1.13 Free",
             "Muse Ember 1.1 Free",
-            "Seaglass Alpha Free",
             "SubQ Savant 1.4 Free"
           ],
           "source_url": "https://opencode.ai/docs/zen/",
-          "checked_at": "2026-12-10",
-          "conditions_zh": "客户端免费；Console（原 Zen）按量计费，免费端点为限时提供。2026-12-10 复核官方 Zen 文档与模型接口确认当前共 13 个免费端点：DeepSeek V4.1 Flash Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Big Pickle、Muse Ember 1.1 Free、Tidepool Alpha Free、Seaglass Alpha Free、Iceman Free、Flint 1.1 Free、Hy4 flash Free、SubQ Savant 1.4 Free 与 Jev 1.13 Free。其中 DeepSeek V4.1 Flash Free、Hy4 flash Free 与 SubQ Savant 1.4 Free 声明不用于模型训练；Muse Ember 1.1 Free 仅限部分地区并设每日请求上限；Big Pickle、Tidepool Alpha Free、Seaglass Alpha Free、Iceman Free、Flint 1.1 Free 等处于收集反馈期，具体保留与地区条款以官方文档为准。",
-          "conditions_en": "The client is free; Console (formerly Zen) bills by usage, and free endpoints are temporary. Re-checked on 2026-12-10 against official Zen docs and the models API, listing 13 free endpoints: DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free, Nemotron 3.5 Super VL Free, Big Pickle, Muse Ember 1.1 Free, Tidepool Alpha Free, Seaglass Alpha Free, Iceman Free, Flint 1.1 Free, Hy4 flash Free, SubQ Savant 1.4 Free, and Jev 1.13 Free. DeepSeek V4.1 Flash Free, Hy4 flash Free, and SubQ Savant 1.4 Free state no training on request data; Muse Ember 1.1 Free is region-restricted with a daily request limit; stealth/feedback models remain subject to official retention and regional terms.",
+          "checked_at": "2026-12-13",
+          "conditions_zh": "客户端免费；Console（原 Zen）按量计费，免费端点为限时提供。2026-12-13 复核官方 Console 模型接口（/inference/v1/models）确认当前实时提供 10 个免费端点：DeepSeek V4.1 Flash Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Muse Ember 1.1 Free、Iceman Free、Flint 1.1 Free、Hy4 flash Free、SubQ Savant 1.4 Free 与 Jev 1.13 Free（此前列表的 Seaglass Alpha Free 已移除；Big Pickle 与 Tidepool Alpha Free 仅文档提及、当前未在模型接口返回）。其中 DeepSeek V4.1 Flash Free、Hy4 flash Free 与 SubQ Savant 1.4 Free 声明不用于模型训练；Muse Ember 1.1 Free 仅限部分地区并设每日请求上限。",
+          "conditions_en": "The client is free; Console (formerly Zen) bills by usage, and free endpoints are temporary. Re-checked on 2026-12-13 via /inference/v1/models and Console docs: 10 free endpoints are currently live in the model API—DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free, Nemotron 3.5 Super VL Free, Muse Ember 1.1 Free, Iceman Free, Flint 1.1 Free, Hy4 flash Free, SubQ Savant 1.4 Free, and Jev 1.13 Free (Seaglass Alpha Free has been removed; Big Pickle and Tidepool Alpha Free remain mentioned in docs only and are not returned by /inference/v1/models). DeepSeek V4.1 Flash Free, Hy4 flash Free, and SubQ Savant 1.4 Free state no training use; Muse Ember 1.1 Free is region-restricted with a daily request cap.",
           "eligibility_zh": "使用相应 Zen 免费模型端点；具体限制以官方为准",
           "eligibility_en": "Use the respective free Zen model endpoint; official restrictions apply",
           "card_required": "unknown",
           "ends_at": null,
-          "quota_zh": "13 个限时免费端点；官方未给出统一请求额度，部分模型设独立每日上限或地区限制",
-          "quota_en": "13 temporarily free endpoints; no uniform request quota is published, and some models have per-model daily caps or regional limits"
+          "quota_zh": "10 个限时免费端点；官方未给出统一请求额度，部分模型设独立每日上限或地区限制",
+          "quota_en": "10 limited-time free endpoints; no unified request quota published, with per-model daily caps or regional limits on some models"
         }
       ]
     },
@@ -2014,7 +2051,7 @@
       "note_zh": "各模型有独立的美元用量上限，按 5 小时、每周与月度窗口分别计算（官方请求量为估算，各模型比例不同）。可从 Console 购买 credit 并开启 Extra Usage，超过 Go 限额后请求改用余额计费。Go / Go Plus 覆盖订阅成员本人及 workspace 的 API key；被邀请的其他成员使用免费模型或 workspace 余额，可随时升级 Go Teams，升级时未用满的月度额度折算 credit。直接 API 端点按协议区分为 /inference/go/openai/v1、/inference/go/anthropic/v1 与 /inference/go/google/v1beta。当前各模型月度美元上限：Go $15–$200（GLM-5.3 为 $200，DeepSeek V4.1 Flash 1017 为 $100）；Go Plus $60–$400（GLM-5.3 为 $400）。",
       "note_en": "Each model has its own dollar-denominated allowance counted over 5-hour, weekly and monthly windows (published request counts are estimates and ratios vary by model). Buy credit in the Console and turn on Extra Usage so requests beyond Go limits bill against the balance. Go / Go Plus cover the subscribing member and the workspace's API keys; invited members use free models or the workspace balance and can upgrade to Go Teams any time, with the unused part of the month's allowance credited.Direct API endpoints vary by protocol: /inference/go/openai/v1, /inference/go/anthropic/v1 and /inference/go/google/v1beta. Current monthly dollar limits: Go $15–$200 (GLM-5.3 at $200, DeepSeek V4.1 Flash 1017 at $100); Go Plus $60–$400 (GLM-5.3 at $400).",
       "source_url": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-10",
       "product_id": "opencode-go",
       "product_name": "OpenCode Go",
@@ -2064,7 +2101,7 @@
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/inference/go/v1/models"
       ],
-      "models_checked_at": "2026-12-10"
+      "models_checked_at": "2026-12-13"
     },
     {
       "id": "opencode-go-plus",
@@ -2082,7 +2119,7 @@
       "note_zh": "各模型有独立的美元用量上限，按 5 小时、每周与月度窗口分别计算（官方请求量为估算，各模型比例不同）。可从 Console 购买 credit 并开启 Extra Usage，超过 Go 限额后请求改用余额计费。Go / Go Plus 覆盖订阅成员本人及 workspace 的 API key；被邀请的其他成员使用免费模型或 workspace 余额，可随时升级 Go Teams，升级时未用满的月度额度折算 credit。直接 API 端点按协议区分为 /inference/go/openai/v1、/inference/go/anthropic/v1 与 /inference/go/google/v1beta。当前各模型月度美元上限：Go $15–$200（GLM-5.3 为 $200，DeepSeek V4.1 Flash 1017 为 $100）；Go Plus $60–$400（GLM-5.3 为 $400）。",
       "note_en": "Each model has its own dollar-denominated allowance counted over 5-hour, weekly and monthly windows (published request counts are estimates and ratios vary by model). Buy credit in the Console and turn on Extra Usage so requests beyond Go limits bill against the balance. Go / Go Plus cover the subscribing member and the workspace's API keys; invited members use free models or the workspace balance and can upgrade to Go Teams any time, with the unused part of the month's allowance credited.Direct API endpoints vary by protocol: /inference/go/openai/v1, /inference/go/anthropic/v1 and /inference/go/google/v1beta. Current monthly dollar limits: Go $15–$200 (GLM-5.3 at $200, DeepSeek V4.1 Flash 1017 at $100); Go Plus $60–$400 (GLM-5.3 at $400).",
       "source_url": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-10",
       "product_id": "opencode-go",
       "product_name": "OpenCode Go",
@@ -2132,7 +2169,7 @@
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/inference/go/v1/models"
       ],
-      "models_checked_at": "2026-12-10"
+      "models_checked_at": "2026-12-13"
     },
     {
       "id": "opencode-go-teams",
@@ -2150,7 +2187,7 @@
       "note_zh": "Go Teams 覆盖 workspace 全体成员，最低 2 席（$40/月）。第二席免费覆盖下一位加入的成员；此后中途加入的成员按 $20 计费并获得完整月度额度。服务账号不在覆盖范围内。Go Teams 默认开启 Extra Usage；超过限额的用量改用 credit 计费。直接 API 端点按协议区分为 /inference/go/openai/v1、/inference/go/anthropic/v1 与 /inference/go/google/v1beta。当前各模型月度美元上限：Go $15–$200（GLM-5.3 为 $200，DeepSeek V4.1 Flash 1017 为 $100）；Go Plus $60–$400（GLM-5.3 为 $400）。Go Teams 每模型月度美元上限比 Go 高 $5。",
       "note_en": "Go Teams covers every member of the workspace, with a 2-member minimum ($40/month). The second seat covers the next member who joins at no extra charge; a member who joins mid-period is then charged $20 and gets a full monthly allowance. Service accounts are not covered. Go Teams starts with Extra Usage on; usage beyond limits bills against credit.Direct API endpoints vary by protocol: /inference/go/openai/v1, /inference/go/anthropic/v1 and /inference/go/google/v1beta. Current monthly dollar limits: Go $15–$200 (GLM-5.3 at $200, DeepSeek V4.1 Flash 1017 at $100); Go Plus $60–$400 (GLM-5.3 at $400). Go Teams adds $5/month per model over Go.",
       "source_url": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-10",
       "product_id": "opencode-go",
       "product_name": "OpenCode Go",
@@ -2200,7 +2237,7 @@
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/inference/go/v1/models"
       ],
-      "models_checked_at": "2026-12-10"
+      "models_checked_at": "2026-12-13"
     },
     {
       "id": "pi-free",
@@ -2976,7 +3013,7 @@
       "note_zh": "客户端免费，模型推理与云计算另计；Gateway 按量付费，Pass 可选。一次性与自动 credits 充值、月付 / 年付 Kilo Pass 收取不退还的 5% 处理费；Teams / Enterprise 席位订阅及 invoice、wire、ACH 付款豁免。",
       "note_en": "The client is free; inference and cloud compute bill separately. Gateway is metered and Pass is optional. A non-refundable 5% processing fee applies to one-off and automatic credit top-ups and monthly/annual Kilo Pass purchases. Teams/Enterprise seat subscriptions and invoice, wire or ACH payments are exempt.",
       "source_url": "https://kilo.ai/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-24",
       "product_id": "kilo-code",
       "product_name": "Kilo Code",
@@ -2995,7 +3032,7 @@
         "https://blog.kilo.ai/p/minimax-m31-flash-is-free-in-kilo",
         "https://kilo.ai/models/minimax-minimax-m3-1-flash-free"
       ],
-      "models_checked_at": "2026-12-06",
+      "models_checked_at": "2026-12-13",
       "offers": [
         {
           "id": "minimax-m31-flash-launch-free",
@@ -3006,7 +3043,7 @@
             "minimax/minimax-m3.1-flash:free"
           ],
           "source_url": "https://kilo.ai/models/minimax-minimax-m3-1-flash-free",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-12-13",
           "conditions_zh": "官方模型页确认该模型当前在 Kilo Code 无成本；不扩展至其他模型、MiniMax 官方 API 或 Kilo 云计算费用。",
           "conditions_en": "The official model page confirms this model is currently free in Kilo Code. This does not cover other models, the MiniMax API or Kilo cloud-compute charges.",
           "eligibility_zh": "通过 Kilo 使用活动模型，实际可用性以服务为准。",
@@ -3069,7 +3106,7 @@
       "note_zh": "官方提供 SSO / OIDC / SCIM、审计日志、SLA、专属支持、模型 / 提供商控制与 Shared Private Gateway BYOK；订阅金额需联系销售。AI usage、credits、Kilo Pass 与单独计费服务不包含在 Cursor Exodus 的 $0 订阅优惠中。一次性与自动 credits 充值、月付 / 年付 Kilo Pass 收取不退还的 5% 处理费；Teams / Enterprise 席位订阅及 invoice、wire、ACH 付款豁免。",
       "note_en": "Official features include SSO/OIDC/SCIM, audit logs, SLA, dedicated support, model/provider controls and Shared Private Gateway BYOK; subscription pricing requires sales. AI usage, credits, Kilo Pass and separately billed services are excluded from the $0 Cursor Exodus subscription offer. A non-refundable 5% processing fee applies to one-off and automatic credit top-ups and monthly/annual Kilo Pass purchases. Teams/Enterprise seat subscriptions and invoice, wire or ACH payments are exempt.",
       "source_url": "https://kilo.ai/pricing",
-      "checked_at": "2026-12-06",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-01",
       "product_id": "kilo-code",
       "product_name": "Kilo Code",
@@ -3086,7 +3123,7 @@
         "https://kilo.ai/pricing",
         "https://kilo.ai/cursor-exodus"
       ],
-      "models_checked_at": "2026-12-01",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -3104,7 +3141,7 @@
             "Eligible ChatGPT subscription models"
           ],
           "source_url": "https://kilo.ai/cursor-exodus",
-          "checked_at": "2026-12-01",
+          "checked_at": "2026-12-13",
           "conditions_zh": "获批后 Kilo Enterprise 订阅费为 $0，覆盖符合条件的有效付费 Cursor Enterprise 合同剩余期限，最长 12 个月；席位数按遮盖合同中的 Cursor 席位数 1:1 匹配。AI usage、usage credits、Kilo Pass 与单独计费服务不含在内。需签署有效合同声明并提交仅保留客户名、档位、席位数与合同结束日的遮盖证明；提交申请不等于自动批准，优惠可由官方修改或撤销，也不取消或报销 Cursor 合同。",
           "conditions_en": "For approved customers, the Kilo Enterprise subscription fee is $0 for the remainder of an eligible active paid Cursor Enterprise contract, up to 12 months, with seats matched 1:1 to the redacted Cursor contract. AI usage, usage credits, Kilo Pass and separately billed services are excluded. A signed active-contract attestation and redacted proof showing only customer name, tier, seat count and contract end date are required. Submission is not approval; the discretionary offer may be changed or withdrawn and does not cancel or reimburse Cursor.",
           "eligibility_zh": "持有效付费 Cursor Enterprise 合同的公司团队；须在 2026-11-30 前提交申请并满足官方审核，后续商业条款需另行确认。",
@@ -4088,8 +4125,8 @@
       "note_zh": "每用户每月 $120；含团队管理、用量分析与隐私模式。第三方模型请求在模型 API 价上加 $0.25 / 百万 tokens，适用于包含用量、超额及 BYOK；Grok / Composer 自有模型豁免。 此为旧订阅，已停止新购；已有订阅可保留现有价格及权益，包括第三方模型用量池。迁移至 The X Subscription 后改用新套餐规则，迁移入口依账号逐步开放。",
       "note_en": "$120 per user per month with team administration, usage analytics and privacy mode. Third-party model requests add $0.25 per million tokens on top of API rates for included usage, on-demand and BYOK; first-party Grok and Composer are exempt. Legacy subscription, closed to new sign-ups. Existing subscribers can keep current prices and benefits, including the third-party model pool. Switching to The X Subscription adopts new-tier rules as account migration rolls out.",
       "source_url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
-      "checked_at": "2026-12-04",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor",
       "product_name": "Cursor",
       "tier_name": "Premium (legacy)",
@@ -4112,10 +4149,19 @@
         "Claude Fable 5.2",
         "Gemini 4 Carbon",
         "Gemini 4 Hydrogen",
-        "Gemini 4 Neon"
+        "Gemini 4 Neon",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "GPT-6 Luna"
       ],
-      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。",
-      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published.",
+      "models_note_zh": "列出当前官方模型目录；Cursor 自有模型与第三方模型分用量池扣费，用量并非无限。团队可用性还受管理员策略限制。 Haiku 5.5 已列入官方目录；第三方模型费率与直连 API 可能不同，以 Cursor 表为准。 当前目录加入 Gemini 4 Argon；原订阅继续使用两个按月重置的用量池。 当前模型目录以 Muse Wonder 取代 Muse Spark 1.3；当前目录新增 Claude Fable 5.2 与 Gemini 4 Carbon / Hydrogen / Neon；它们属于可选第三方目录，不进入订阅内含的 Grok / Composer 周池。Cursor 表列 GPT-5.6 Sol 每百万 tokens 输入 $4、缓存写入 $5、缓存读取 $0.40、输出 $20；Cursor 仍标注促销至 2026-11-21，OpenAI 官方页则标至 2026-11-30。本轮以 $4/$20 为当前价，11 月 30 日后 Cursor 专属费率未核实。OpenAI 已临时延长 Cursor 访问，旧 11 月 12 日日期不是终止日，最终终止日尚未公布。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "Current official model catalog. Cursor and third-party models draw from separate usage pools; usage is limited. Team access also follows admin policies. Haiku 5.5 is in the official catalog; third-party model rates can differ from direct API rates, so use the Cursor pricing table. The current catalog adds Gemini 4 Argon; legacy subscriptions retain two monthly usage pools. The current catalog replaces Muse Spark 1.3 with Muse Wonder. The current catalog adds Claude Fable 5.2 and Gemini 4 Carbon/Hydrogen/Neon as selectable third-party models; they are outside the included Grok/Composer weekly pool. Cursor lists GPT-5.6 Sol at $4 input, $5 cache writes, $0.40 cache reads and $20 output per million tokens. Cursor still labels the promotion through 2026-11-21, while OpenAI lists it through 2026-11-30. The current $4/$20 rate is supported; the Cursor-specific rate after November 30 is unverified. OpenAI has temporarily extended Cursor access, so the old November 12 date is not a termination date, and no final termination date is published. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://cursor.com/docs/models-and-pricing",
         "https://x.ai/news/x-subscription",
@@ -4124,7 +4170,7 @@
         "https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor",
         "https://developers.openai.com/api/docs/pricing"
       ],
-      "models_checked_at": "2026-12-08"
+      "models_checked_at": "2026-12-13"
     },
     {
       "id": "siliconflow-deepseek-v4-flash",
@@ -4321,7 +4367,7 @@
       "note_zh": "中国电信星辰大模型千亿参数开源 MoE 模型（总参数 285B、激活 17B，1M 上下文）。2026-12-01 官方定价页在上线免费期内展示输入/输出/缓存均为免费（0 元）；官方上线公告确认 2026-12-01 至 2026-12-15 免费调用，2026-12-16 至 2026-12-20 享限时 2 折优惠。标准人民币原价尚未公开；未单列缓存写入价，不视为常规永久免费。",
       "note_en": "China Telecom TeleAI 285B-total / 17B-active open MoE model with 1M context. On Dec 1, 2026 the SiliconFlow pricing page lists input, output, and cached input as free during launch; the launch announcement sets free API usage through Dec 15, 2026, followed by 80% off (20% of standard price) from Dec 16 to Dec 20, 2026. Standard post-promo CNY rates are unpublished; cache_write is unlisted.",
       "source_url": "https://siliconflow.cn/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-01",
       "valid_until": "2026-12-15",
       "offers": [
@@ -4375,6 +4421,28 @@
       "source_url": "https://siliconflow.cn/pricing",
       "checked_at": "2026-12-10",
       "updated_at": "2026-10-10"
+    },
+    {
+      "id": "b-ai-gpt-6-3-astra",
+      "category": "api",
+      "provider": "B.AI",
+      "name": "GPT-6.3 Astra",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 8.0,
+        "output": 40.0,
+        "cached": 0.4,
+        "cache_write": 10.0
+      },
+      "scope_zh": "B.AI · 标准参考价 · ≤272K",
+      "scope_en": "B.AI · standard reference rate · ≤272K",
+      "note_zh": "展示 ≤272K 短上下文标准参考价（12 小时缓存写入为 $20/百万 tokens）；输入超 272K 时整次请求按长上下文计费：输入 $16、30 分钟写入 $20、12 小时写入 $40、缓存读取 $0.80、输出 $60 / 百万 tokens；Web 搜索 $0.01/次。按 1 USD = 1,000,000 Credits 结算。",
+      "note_en": "Standard reference rates for ≤272K short context ($20/M for 12-hour cache writes). Prompts over 272K bill the entire request at long-context rates: $16 input, $20 30m cache write, $40 12h cache write, $0.80 cache read, and $60 output per 1M tokens; web search $0.01/use. Settled at 1 USD = 1,000,000 Credits.",
+      "source_url": "https://docs.b.ai/llmservice/models/gpt-6-3-astra/",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13"
     },
     {
       "id": "b-ai-gpt-6-1-sol",
@@ -4461,7 +4529,7 @@
       "note_zh": "展示 B.AI 标准参考价；账户按 1 USD = 1,000,000 Credits 结算，活动折扣、充值赠送和账户权益可能影响实际费用。 高峰为北京时间周一至周五 09:00–12:00、14:00–18:00，中国法定节假日除外；其余时间每百万 tokens 输入 $0.15、输出 $0.60、缓存读取 $0.003、写入 $0.15。Chat 按非高峰价。2026-11-19 核验：符合条件的活动用量按对应标准价 50% 结算（2026-10-24 核验时为 60%，切换日期未单独公布），促销价随 DeepSeek 分时定价同步变化，结束时间未公开，以平台为准。",
       "note_en": "B.AI standard reference rates are shown. Accounts settle at 1 USD = 1,000,000 Credits; promotions, top-up bonuses and account benefits may affect actual charges. Peak is Monday–Friday 09:00–12:00 and 14:00–18:00 UTC+8, excluding Chinese public holidays. Off-peak input/output/cache read/write rates are $0.15/$0.60/$0.003/$0.15 per million tokens. Chat uses off-peak rates. As verified on 2026-11-19, eligible promotional usage costs 50% of the applicable standard rate (60% at the 2026-10-24 check; the switch date is not published separately), with promotional prices following DeepSeek time-based pricing; no end date is published and platform terms prevail.",
       "source_url": "https://docs.b.ai/llmservice/models/deepseek-v4-1-flash/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-19",
       "offers": [
         {
@@ -4473,7 +4541,7 @@
             "DeepSeek-V4.1-Flash"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "符合资格的用量按适用高峰或非高峰标准价的 50% 结算，促销价随 DeepSeek 分时定价同步变化。此处列高峰活动价；非高峰每百万 tokens 输入 / 写缓存 $0.075、输出 $0.30、缓存读取 $0.0015。高峰为周一至周五北京时间 09:00–12:00、14:00–18:00，中国法定节假日除外；其余时间非高峰。2026-10-24 核验时比例为 60%，切换日期未单独公布，以平台结算为准。",
           "conditions_en": "Eligible usage settles at 50% of the applicable peak or off-peak standard rate, with promotional prices following DeepSeek's time-based pricing. Peak promotional rates are shown here; off-peak input/cache writes cost $0.075, output $0.30 and cache reads $0.0015 per million tokens. Peak hours are Monday–Friday 09:00–12:00 and 14:00–18:00 Beijing time, excluding Chinese public holidays; all other hours are off-peak. The ratio was 60% at the October 24, 2026 check; the switch date is not published separately and platform billing prevails.",
           "eligibility_zh": "仅符合 B.AI 活动资格的 API 用量；最终账单以平台为准",
@@ -4499,7 +4567,7 @@
               "cache_write": 0.3
             },
             "source_url": "https://docs.b.ai/llmservice/models/deepseek-v4-1-flash/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同平台、型号、时段、币种及每百万 tokens 单位；非高峰另见条件",
             "comparison_en": "Same platform, model, time window, currency and per-million-token units; see conditions for off-peak rates"
           }
@@ -4569,7 +4637,7 @@
       "note_zh": "标准参考价：输入 $1.40、缓存写入 $1.40（1× 输入价）、缓存读取 $0.26、输出 $4.40 / 百万 tokens；按 1 USD = 1,000,000 Credits 结算。当前在促销页享有 8.5 折（15% OFF）限时优惠。",
       "note_en": "Standard reference rates: $1.40 input, $1.40 cache write (1× input), $0.26 cache read, and $4.40 output per million tokens, settled at 1 USD = 1,000,000 Credits. Currently listed at 15% OFF on B.AI's promotions page.",
       "source_url": "https://docs.b.ai/llmservice/models/glm-5-4/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-04",
       "offers": [
         {
@@ -4581,7 +4649,7 @@
             "GLM-5.4"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "2026-12-04 官方促销页确认 GLM-5.4 限时享 15% OFF（按标准参考价 85% 结算）；受平台每日/总优惠配额约束，未公布固定结束时间。",
           "conditions_en": "Confirmed on B.AI's official promotions page on 2026-12-04: GLM-5.4 receives a limited-time 15% OFF discount (85% of standard reference price), subject to daily and total promotional quotas with no fixed end time published.",
           "eligibility_zh": "通过 B.AI 使用 GLM-5.4 的符合条件用量；受每日与总促销配额约束。",
@@ -4607,7 +4675,7 @@
               "cache_write": 1.4
             },
             "source_url": "https://docs.b.ai/llmservice/models/glm-5-4/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的标准价与活动价比较",
             "comparison_en": "Same platform, model, currency and per-million-token units for standard and promotional rates"
           }
@@ -5116,7 +5184,7 @@
       "note_zh": "新购方案；免费档提供有限 Cursor Agent 与 Grok 用量，不是无限模型推理。 2026-12-04 核验：Cursor 现已更名为 Grok Build，价格与每周共享池口径不变。",
       "note_en": "New-purchase plan. The free tier provides limited Cursor Agent and Grok usage, not unlimited inference. Verified on 2026-12-04: Cursor has been renamed to Grok Build; pricing and shared weekly pool terms are unchanged.",
       "source_url": "https://docs.grok.com/x-subscription/pricing",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
@@ -5135,7 +5203,7 @@
         "https://developers.openai.com/api/docs/pricing",
         "https://grok.com/pricing"
       ],
-      "models_checked_at": "2026-12-08",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5178,7 +5246,7 @@
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $80；月费展示仍采用月付价格。 2026-12-04 核验：Cursor 现已更名为 Grok Build，价格与每周共享池口径不变。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $80; the displayed monthly fee uses monthly billing. Verified on 2026-12-04: Cursor has been renamed to Grok Build; pricing and shared weekly pool terms are unchanged.",
       "source_url": "https://docs.grok.com/x-subscription/pricing",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-04",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
@@ -5200,7 +5268,7 @@
         "https://developers.openai.com/api/docs/pricing",
         "https://grok.com/pricing"
       ],
-      "models_checked_at": "2026-12-08",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5222,8 +5290,8 @@
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $300；月费展示仍采用月付价格。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $300; the displayed monthly fee uses monthly billing.",
       "source_url": "https://docs.grok.com/x-subscription/pricing",
-      "checked_at": "2026-12-08",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Premium",
@@ -5249,10 +5317,12 @@
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Composer 2.5"
+        "Composer 2.5",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://docs.grok.com/build/agents-window/models-and-pricing",
         "https://docs.grok.com/x-subscription/pricing",
@@ -5260,7 +5330,7 @@
         "https://x.com/OpenAI/status/2128275305320399293",
         "https://grok.com/pricing"
       ],
-      "models_checked_at": "2026-12-08",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5282,8 +5352,8 @@
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $1000；月费展示仍采用月付价格。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $1000; the displayed monthly fee uses monthly billing.",
       "source_url": "https://docs.grok.com/x-subscription/pricing",
-      "checked_at": "2026-12-08",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Super",
@@ -5309,10 +5379,12 @@
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Composer 2.5"
+        "Composer 2.5",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://docs.grok.com/build/agents-window/models-and-pricing",
         "https://docs.grok.com/x-subscription/pricing",
@@ -5320,7 +5392,7 @@
         "https://x.com/OpenAI/status/2128275305320399293",
         "https://grok.com/pricing"
       ],
-      "models_checked_at": "2026-12-08",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5342,8 +5414,8 @@
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。 年付总额 $2000；月费展示仍采用月付价格。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool. Annual billing totals $2000; the displayed monthly fee uses monthly billing.",
       "source_url": "https://docs.grok.com/x-subscription/pricing",
-      "checked_at": "2026-12-08",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Ultra",
@@ -5369,10 +5441,12 @@
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Composer 2.5"
+        "Composer 2.5",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://docs.grok.com/build/agents-window/models-and-pricing",
         "https://docs.grok.com/x-subscription/pricing",
@@ -5380,7 +5454,7 @@
         "https://x.com/OpenAI/status/2128275305320399293",
         "https://grok.com/pricing"
       ],
-      "models_checked_at": "2026-12-08",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5402,8 +5476,8 @@
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 含 SSO、组织权限、集中账单和用量分析；各席位可混搭档位。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Includes SSO, organization controls, centralized billing and usage analytics; seat tiers can be mixed. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool.",
       "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
-      "checked_at": "2026-12-08",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Teams Premium",
@@ -5429,10 +5503,12 @@
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Composer 2.5"
+        "Composer 2.5",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://docs.grok.com/build/agents-window/models-and-pricing",
         "https://docs.grok.com/x-subscription/pricing",
@@ -5440,7 +5516,7 @@
         "https://x.com/OpenAI/status/2128275305320399293",
         "https://grok.com/pricing"
       ],
-      "models_checked_at": "2026-12-08",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5462,8 +5538,8 @@
       "note_zh": "新购方案；Grok 用量在 Cursor、Grok 与 X 的相关入口共享，按周刷新；用量随产品和任务变化，耗尽后可追加 top-offs 或等待刷新。价格不含税费。 含 SSO、组织权限、集中账单和用量分析；各席位可混搭档位。 Grok API 接入包含在付费档，但 API 用量按模型标准费率单独计费，不扣共享周用量池。",
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Includes SSO, organization controls, centralized billing and usage analytics; seat tiers can be mixed. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool.",
       "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
-      "checked_at": "2026-12-08",
-      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Teams Super",
@@ -5489,10 +5565,12 @@
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Composer 2.5"
+        "Composer 2.5",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://docs.grok.com/build/agents-window/models-and-pricing",
         "https://docs.grok.com/x-subscription/pricing",
@@ -5500,7 +5578,7 @@
         "https://x.com/OpenAI/status/2128275305320399293",
         "https://grok.com/pricing"
       ],
-      "models_checked_at": "2026-12-08",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5523,7 +5601,7 @@
       "note_en": "New-purchase plan. Grok usage is shared across relevant Cursor, Grok and X surfaces and refreshes weekly; consumption varies by product and task. Buy top-offs or wait after exhaustion. Prices exclude taxes and fees. Includes SSO, organization controls, centralized billing and usage analytics; seat tiers can be mixed. Paid tiers include Grok API access, but API usage bills separately at standard model rates and does not draw from the shared weekly pool.",
       "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
       "checked_at": "2026-12-08",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-13",
       "product_id": "cursor-x-subscription",
       "product_name": "The X Subscription · Cursor / Grok / X",
       "tier_name": "Teams Ultra",
@@ -5549,10 +5627,12 @@
         "Grok 4.7",
         "Grok 4.6",
         "Grok 4.5",
-        "Composer 2.5"
+        "Composer 2.5",
+        "GPT-6.3 Astra",
+        "Muse Ember 1.1"
       ],
-      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。",
-      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder.",
+      "models_note_zh": "订阅周池包含 Grok 4.7、4.6、4.5 与 Composer 2.5；第三方模型从首个请求起额外按 API 标价扣预付 credits，不含订阅额度（Teams / Enterprise 对 cache-read >= $0.10/M 的第三方模型另收 $0.25/M Grok Build Token Rate）。2026-12-04 核验：Cursor 已更名为 Grok Build；OpenAI 与 SpaceX 于 2026-12-03 达成新协议将包括 Astra 在内的 OpenAI 模型引入 Grok Build，当前目录包含 GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra、GPT-6、Claude 5.5 / Fable 5.2、Gemini 4 系列与 Muse Wonder（旧版 GPT-5.6 / Claude Fable 5.1 移出当前推荐目录）。 2026-12-13 复核：Grok Build 模型目录新增 GPT-6.3 Astra（$8/$40/M）与 Muse Ember 1.1（页列免费）。",
+      "models_note_en": "The weekly pool includes Grok 4.7, 4.6, 4.5, and Composer 2.5; third-party models bill from the first request at API list price against prepaid credits (Teams and Enterprise add a $0.25/M Grok Build Token Rate on eligible third-party models with cache reads >= $0.10/M). Verified on 2026-12-04: Cursor has been renamed to Grok Build; OpenAI and SpaceX reached a new agreement on 2026-12-03 bringing OpenAI models including Astra to Grok Build, and the current catalog lists GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, Claude 5.5 / Fable 5.2, Gemini 4 models, and Muse Wonder. Re-checked on 2026-12-13: Grok Build catalog added GPT-6.3 Astra ($8/$40 per 1M) and Muse Ember 1.1 (listed as Free).",
       "models_source_urls": [
         "https://docs.grok.com/build/agents-window/models-and-pricing",
         "https://docs.grok.com/x-subscription/pricing",
@@ -5560,7 +5640,7 @@
         "https://x.com/OpenAI/status/2128275305320399293",
         "https://grok.com/pricing"
       ],
-      "models_checked_at": "2026-12-08",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5582,7 +5662,7 @@
       "note_zh": "ChatGPT Work 与 Codex 共享订阅用量；该档位官方入口列出桌面应用，具体可用性依发布进度。使用 API Key 时按 API 单独计费。",
       "note_en": "ChatGPT Work and Codex share subscription usage. The official entry for this tier lists the desktop app, with access depending on rollout. API-key usage bills separately at API rates.",
       "source_url": "https://learn.chatgpt.com/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-10-13",
       "product_id": "codex",
       "product_name": "Codex",
@@ -5595,7 +5675,7 @@
       "models_source_urls": [
         "https://learn.chatgpt.com/docs/pricing"
       ],
-      "models_checked_at": "2026-12-10",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5638,7 +5718,7 @@
       "note_zh": "ChatGPT Work 与 Codex 共享订阅用量；该档位官方入口列出桌面应用，具体可用性依发布进度。使用 API Key 时按 API 单独计费。",
       "note_en": "ChatGPT Work and Codex share subscription usage. The official entry for this tier lists the desktop app, with access depending on rollout. API-key usage bills separately at API rates.",
       "source_url": "https://learn.chatgpt.com/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-10-13",
       "product_id": "codex",
       "product_name": "Codex",
@@ -5651,7 +5731,7 @@
       "models_source_urls": [
         "https://learn.chatgpt.com/docs/pricing"
       ],
-      "models_checked_at": "2026-12-10",
+      "models_checked_at": "2026-12-13",
       "use_cases": [
         "chat",
         "agent"
@@ -5676,7 +5756,7 @@
       "note_zh": "已弃用：2026-12-15 起不可在 Google AI Studio 选用，发往 gemini-4-argon 的 API 请求将自动路由至 Gemini 4 Carbon（gemini-4-carbon）并按 Carbon 费率计费；Contributor 资格不随重定向自动转移。现行付费层标准价仍为每百万 tokens 输入 $4.00、输出（含思考 tokens）$20.00、缓存读取 $0.20（2026-11-30 前介绍价为 $2/$10/$0.10）。仅支持隐式缓存，不支持显式缓存。Batch / Flex 为 Standard 的一半（$2 / $10 / $0.10），Priority 为 1.8 倍（$7.20 / $36 / $0.36）。Contributor 为受邀私密预览、价格为 Standard 的一半，但数据可用于改进产品；不与普通付费层混同。搜索另计，无免费 API 层。",
       "note_en": "Deprecated: Effective Dec 15, 2026, gemini-4-argon will no longer be selectable in Google AI Studio and API requests will automatically route to Gemini 4 Carbon (gemini-4-carbon) at Carbon rates; Contributor Tier eligibility does not transfer automatically. Current Standard paid-tier rates remain $4.00 input, $20.00 output (including thinking tokens), and $0.20 cached input per million tokens (introductory rates of $2/$10/$0.10 ended Nov 30, 2026). Implicit caching only; explicit caching is unsupported. Batch / Flex costs half of Standard ($2/$10/$0.10) and Priority costs 1.8x ($7.20/$36/$0.36). The invite-only Contributor private preview costs half of Standard but permits product-improvement data use; it is distinct from ordinary paid tiers. Search costs extra; no free API tier.",
       "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-06"
     },
     {
@@ -5781,7 +5861,7 @@
       "note_zh": "每百万 tokens；按 1 USD = 1,000,000 Credits 结算。标准参考价与活动价分开列出，最终资格与费用以平台为准。 模型详情的标准表列缓存写入 $0.16 / 百万 tokens，另明确显式缓存创建 $0.20 / 百万 tokens；不要将二者视为同一费用维度。",
       "note_en": "Per million tokens; settlement uses 1 USD = 1,000,000 Credits. Standard reference and promotional rates are separate; platform eligibility and final billing prevail. The model detail table lists cache writes at $0.16 per million tokens and separately specifies explicit cache creation at $0.20; these are not treated as the same billing dimension.",
       "source_url": "https://docs.b.ai/llmservice/pricing-and-usage/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-01",
       "offers": [
         {
@@ -5833,7 +5913,7 @@
             "Qwen3.8-Flash"
           ],
           "source_url": "https://docs.b.ai/llmservice/models/qwen3-8-flash/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "自 2026-10-22 17:00 北京时间起，B.AI API 与 Chat 用量按标准参考价的 80% 结算；开始前不生效。此处比较输入、输出和缓存读取，显式缓存创建按官方另列口径，不合并计算。",
           "conditions_en": "From October 22, 2026 at 17:00 Beijing time, B.AI API and Chat usage is billed at 80% of standard reference rates; it is not active before then. This compares input, output and cache reads; explicit cache creation follows its separately documented basis and is not combined.",
           "eligibility_zh": "活动开始后通过 B.AI API 或 Chat 使用 Qwen3.8-Flash；最终结算以平台为准。",
@@ -5859,7 +5939,7 @@
               "cached": 0.016
             },
             "source_url": "https://docs.b.ai/llmservice/models/qwen3-8-flash/",
-            "checked_at": "2026-12-10"
+            "checked_at": "2026-12-13"
           }
         }
       ]
@@ -5949,7 +6029,7 @@
       "note_zh": "每百万 tokens；按 1 USD = 1,000,000 Credits 结算。标准参考价与活动价分开列出，最终资格与费用以平台为准。",
       "note_en": "Per million tokens; settlement uses 1 USD = 1,000,000 Credits. Standard reference and promotional rates are separate; platform eligibility and final billing prevail.",
       "source_url": "https://docs.b.ai/llmservice/pricing-and-usage/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-19",
       "offers": [
         {
@@ -5961,7 +6041,7 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "通过 B.AI API 与 Chat 的符合资格用量按标准参考价的 60% 结算；该页未公布结束时间，活动与最终账单以平台为准。2026-10-24 核验时比例为 70%，切换日期未单独公布。",
           "conditions_en": "Eligible GLM-5.3-Flash usage through B.AI API and Chat is billed at 60% of the standard reference rate. No end date is published on this page; platform terms and final billing prevail. The ratio was 70% at the October 24, 2026 check; the switch date is not published separately.",
           "eligibility_zh": "仅符合 B.AI 活动资格的用量",
@@ -5987,7 +6067,7 @@
               "cache_write": 0.15
             },
             "source_url": "https://docs.b.ai/llmservice/pricing-and-usage/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同平台、型号、币种和每百万 tokens 单位的标准价与活动价比较",
             "comparison_en": "Same platform, model, currency and per-million-token units for standard and promotional rates"
           }
@@ -6397,7 +6477,7 @@
       "note_zh": "2026-12-04 复核 B.AI 图像定价页与促销页：文本输入 $2.30、参考图输入 $1.50、图像输出 $3.80 / 百万 tokens（按 1 USD = 1,000,000 Credits 结算）；当前享 20% OFF（8 折）限时优惠。",
       "note_en": "Verified on B.AI's image pricing and promotions pages on 2026-12-04: $2.30 text input, $1.50 reference image input, and $3.80 image output per million tokens (settled at 1 USD = 1,000,000 Credits), currently discounted 20% OFF.",
       "source_url": "https://docs.b.ai/llmservice/image-models/pricing/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-04",
       "offers": [
         {
@@ -6409,7 +6489,7 @@
             "MiniMax-H3-Image"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "2026-12-04 官方促销页确认 MiniMax-H3-Image 限时享 20% OFF（8 折）；受每日及总促销配额限制，未公布截止时间。参考图输入维度（标准 $1.50 → $1.20 / M）同享优惠，主价格表展示文本输入与图像输出维度。",
           "conditions_en": "Confirmed on B.AI's official promotions page on 2026-12-04: MiniMax-H3-Image receives a limited-time 20% OFF discount, subject to daily and total quotas with no published end time. Reference-image input ($1.50 -> $1.20/M) is also discounted; the table shows text input and image output dimensions.",
           "eligibility_zh": "通过 B.AI 使用 MiniMax-H3-Image 的符合条件用量。",
@@ -6431,7 +6511,7 @@
               "output": 3.8
             },
             "source_url": "https://docs.b.ai/llmservice/image-models/pricing/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的文本输入与图像输出对比",
             "comparison_en": "Same platform, model, currency and per-million-token units for text input and image output"
           }
@@ -6457,7 +6537,7 @@
       "note_zh": "2026-12-04 复核 B.AI 图像定价页与促销页：文本输入 $2.30、参考图输入 $3.00、图像输出 $7.60 / 百万 tokens（按 1 USD = 1,000,000 Credits 结算）；当前享 20% OFF（8 折）限时优惠。",
       "note_en": "Verified on B.AI's image pricing and promotions pages on 2026-12-04: $2.30 text input, $3.00 reference image input, and $7.60 image output per million tokens (settled at 1 USD = 1,000,000 Credits), currently discounted 20% OFF.",
       "source_url": "https://docs.b.ai/llmservice/image-models/pricing/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-04",
       "offers": [
         {
@@ -6469,7 +6549,7 @@
             "MiniMax-H3-Image-Highspeed"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "2026-12-04 官方促销页确认 MiniMax-H3-Image-Highspeed 限时享 20% OFF（8 折）；受每日及总促销配额限制，未公布截止时间。参考图输入维度（标准 $3.00 → $2.40 / M）同享优惠，主价格表展示文本输入与图像输出维度。",
           "conditions_en": "Confirmed on B.AI's official promotions page on 2026-12-04: MiniMax-H3-Image-Highspeed receives a limited-time 20% OFF discount, subject to daily and total quotas with no published end time. Reference-image input ($3.00 -> $2.40/M) is also discounted; the table shows text input and image output dimensions.",
           "eligibility_zh": "通过 B.AI 使用 MiniMax-H3-Image-Highspeed 的符合条件用量。",
@@ -6491,7 +6571,7 @@
               "output": 7.6
             },
             "source_url": "https://docs.b.ai/llmservice/image-models/pricing/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的文本输入与图像输出对比",
             "comparison_en": "Same platform, model, currency and per-million-token units for text input and image output"
           }
@@ -6517,7 +6597,7 @@
       "note_zh": "腾讯 Hy4 系列模型，面向多步 Agent 工作流，支持文本与图像输入、深度思考与函数调用。展示 B.AI 标准参考价；账户按 1 USD = 1,000,000 Credits 结算。上下文 1M tokens，最大输入 960,000、最大输出 64,000 tokens。促销仅适用于 hy4，不含 hy4-preview。活动、充值赠送与账户权益可能影响实际结算。",
       "note_en": "Tencent Hy4-series model for multi-step agent workflows with text and image input, deep thinking and function calling. B.AI standard reference rates are shown; accounts settle at 1 USD = 1,000,000 Credits. Context is 1M tokens with 960,000 maximum input and 64,000 maximum output tokens. The promotion applies only to hy4, not hy4-preview. Promotions, top-up bonuses and account benefits may affect settlement.",
       "source_url": "https://docs.b.ai/llmservice/models/hy4/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-19",
       "offers": [
         {
@@ -6529,7 +6609,7 @@
             "Hy4"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "活动期间输入、输出、缓存写入与缓存读取均按标准参考价的 50% 结算，仅适用于 hy4，不含 hy4-preview；每项促销价为官方目录价 50%，保留四位小数。结束时间未公布，促销期、实际结算价与最终账单以平台显示为准。",
           "conditions_en": "During the promotion, input, output, cache writes and cache reads are billed at 50% of the standard reference price, applying only to hy4 and not hy4-preview; each promotional price is 50% of the official list price shown to four decimal places. No end date is published; the promotion period, actual settlement prices and final billing follow the platform display.",
           "eligibility_zh": "仅通过 B.AI API 使用 hy4 的用量",
@@ -6555,7 +6635,7 @@
               "cache_write": 0.834
             },
             "source_url": "https://docs.b.ai/llmservice/models/hy4/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的标准价与活动价比较",
             "comparison_en": "Same platform, model, currency and per-million-token units for standard and promotional rates"
           }
@@ -6581,7 +6661,7 @@
       "note_zh": "腾讯 Hy4 系列轻量模型，面向日常办公与高吞吐任务，默认开启深度思考且可关闭。展示 B.AI 标准参考价；账户按 1 USD = 1,000,000 Credits 结算。上下文 1M tokens，最大输入 960,000、最大输出 64,000 tokens。活动、充值赠送与账户权益可能影响实际结算。",
       "note_en": "Tencent's lightweight Hy4-series model for everyday productivity and high-volume workloads, with deep thinking enabled by default and disableable. B.AI standard reference rates are shown; accounts settle at 1 USD = 1,000,000 Credits. Context is 1M tokens with 960,000 maximum input and 64,000 maximum output tokens. Promotions, top-up bonuses and account benefits may affect settlement.",
       "source_url": "https://docs.b.ai/llmservice/models/hy4-flash/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-01",
       "offers": [
         {
@@ -6633,7 +6713,7 @@
             "Hy4 Flash"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "2026-12-01 官方促销页确认，hy4-flash 输入、缓存写入、缓存读取与输出按标准参考价的 95% 结算（限时 5% OFF）。未公布固定结束时间，具体配额与实际结算以平台显示及账单为准。",
           "conditions_en": "Confirmed on the official promotions page on Dec 1, 2026: hy4-flash input, cache write, cache read, and output are billed at 95% of standard reference prices (Limited-Time Discount 5% OFF). No fixed end time is published; quotas and final charges follow platform display and billing records.",
           "eligibility_zh": "通过 B.AI 使用 hy4-flash 的符合条件用量；受平台每日/总优惠配额约束。",
@@ -6659,7 +6739,7 @@
               "cache_write": 0.07
             },
             "source_url": "https://docs.b.ai/llmservice/models/hy4-flash/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的标准价与活动价比较",
             "comparison_en": "Same platform, model, currency and per-million-token units for standard and promotional rates"
           }
@@ -6685,7 +6765,7 @@
       "note_zh": "阿里 Qwen4 系列首个发布的旗舰模型，支持思考/非思考模式、三档推理力度、原生视觉理解（文本、图像与视频）与并行工具调用。展示 B.AI 标准参考价，采用厂商新加坡国际目录价；账户按 1 USD = 1,000,000 Credits 结算。上下文 1M tokens；非思考模式最大输入 991,808、思考模式 983,616；输出非思考模式 131,072、思考模式含最终答案共 262,144 tokens。显式缓存写入分 5 分钟（$1.875）与 1 小时（$3.00）两档，price 中的 cache_write 为 5 分钟档；隐式与显式缓存读取均为 $0.075。活动、充值赠送与账户权益可能影响实际结算。",
       "note_en": "Alibaba's flagship model and first release in the Qwen4 family, with thinking/non-thinking modes, three reasoning effort levels, native visual understanding (text, images and video) and parallel tool calls. B.AI standard reference rates use the provider's Singapore international list prices; accounts settle at 1 USD = 1,000,000 Credits. Context is 1M tokens; maximum input is 991,808 in non-thinking and 983,616 in thinking mode; output is 131,072 in non-thinking and 262,144 tokens shared between thinking and the final answer in thinking mode. Explicit cache writes have 5-minute ($1.875) and 1-hour ($3.00) lifetimes; price.cache_write shows the 5-minute tier; implicit and explicit cache reads both cost $0.075. Promotions, top-up bonuses and account benefits may affect settlement.",
       "source_url": "https://docs.b.ai/llmservice/models/qwen4-max/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-19",
       "offers": [
         {
@@ -6697,7 +6777,7 @@
             "Qwen4-Max"
           ],
           "source_url": "https://docs.b.ai/llmservice/promotions-and-pricing-notices/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-13",
           "conditions_zh": "活动期间输入、输出、两档显式缓存写入与缓存读取均按标准参考价的 90% 结算。促销价：输入 $1.35、输出 $4.05、5 分钟显式缓存写入 $1.6875、1 小时显式缓存写入 $2.70、缓存读取 $0.0675；price 中 cache_write 为 5 分钟档。结束时间未公布，促销期与最终账单以平台显示为准。",
           "conditions_en": "During the promotion, input, output, both explicit cache write lifetimes and cache reads are billed at 90% of the standard reference price. Promotional rates: input $1.35, output $4.05, 5-minute explicit cache writes $1.6875, 1-hour explicit cache writes $2.70 and cache reads $0.0675; price.cache_write shows the 5-minute tier. No end date is published; the promotion period and final billing follow the platform display.",
           "eligibility_zh": "仅通过 B.AI 使用 Qwen4-Max 的用量",
@@ -6723,7 +6803,7 @@
               "cache_write": 1.875
             },
             "source_url": "https://docs.b.ai/llmservice/models/qwen4-max/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的标准价与活动价比较；显式缓存写入按 5 分钟档对照，1 小时档见条件",
             "comparison_en": "Same platform, model, currency and per-million-token units for standard and promotional rates; explicit cache writes compare the 5-minute tier, with the 1-hour tier in conditions"
           }
@@ -6906,6 +6986,28 @@
       ]
     },
     {
+      "id": "gpt-6-3-astra",
+      "category": "api",
+      "provider": "OpenAI",
+      "name": "GPT-6.3 Astra",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 8.0,
+        "output": 40.0,
+        "cached": 0.4,
+        "cache_write": 10.0
+      },
+      "scope_zh": "Standard · 短上下文",
+      "scope_en": "Standard · short context",
+      "note_zh": "展示 Standard 短上下文（≤272K）价；长上下文（>272K）每百万 tokens：输入 $16、输出 $60、缓存读取 $0.80、30 分钟缓存写入 $20、12 小时缓存写入 $40；12 小时缓存写入短上下文为 $20。Batch 为 Standard 的 50%（短上下文 $4/$20/$0.20，长上下文 $8/$30/$0.40），不支持 Flex；Fast 为 Standard 的 2 倍（短上下文 $16/$80/$0.80，长上下文 $32/$120/$1.60），不支持 Ultrafast。支持直接音频输入（输入 $8.00 / 缓存 $0.40，每分钟按 1,200 输入 tokens 计费）与医疗健康配置（同价）。",
+      "note_en": "Standard short-context (≤272K) rates. Long context (>272K) per million tokens: input $16, output $60, cache reads $0.80, 30-minute writes $20, and 12-hour writes $40; short-context 12-hour writes cost $20. Batch costs 50% of Standard ($4/$20/$0.20 short, $8/$30/$0.40 long), and Flex is not supported; Fast costs 2× Standard ($16/$80/$0.80 short, $32/$120/$1.60 long), and Ultrafast is not supported. Direct audio input ($8.00 input / $0.40 cached, billed at 1,200 input tokens/min) and Healthcare configurations (same token rates) are supported.",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "checked_at": "2026-12-13",
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "gpt-6-2-astra",
       "category": "api",
       "provider": "OpenAI",
@@ -6924,7 +7026,7 @@
       "note_zh": "展示 Standard 短上下文价；长上下文每百万 tokens：输入 $16、输出 $60、缓存读取 $0.80、30 分钟缓存写入 $20、12 小时缓存写入 $40。Batch / Flex 为 Standard 的 50%；Ultrafast 为 Standard 的 3 倍，短上下文输入 $24、输出 $120、缓存读取 $1.20、30 分钟写入 $30、12 小时写入 $60。适用地域处理端点加价 10%；符合条件的后台请求在 2 小时完成窗口按低于 Standard 30%、8 小时窗口按低于 Standard 40% 计费。 Ultrafast 优惠费率适用至 2027-02-28（Pacific time）；自 2027-03-01 起恢复 Standard 的 6 倍：短上下文输入 $48、输出 $240、缓存读取 $2.40、30 分钟写入 $60、12 小时写入 $120；长上下文 $96/$360/$4.80/$120/$240。",
       "note_en": "Standard short-context rates. Long context per million tokens: input $16, output $60, cache reads $0.80, 30-minute cache writes $20 and 12-hour writes $40. Batch / Flex cost 50% of Standard; Ultrafast costs 3× Standard with short-context input $24, output $120, cache reads $1.20 and 30m/12h writes of $30/$60. Eligible regional-processing endpoints add 10%; eligible background requests bill 30% below Standard within the 2-hour completion window and 40% below within 8 hours. Ultrafast promotional rates apply through February 28, 2027 (Pacific time). Starting March 1, 2027, list pricing returns to 6× Standard: short-context input $48, output $240, cache reads $2.40, 30-minute writes $60 and 12-hour writes $120; long context $96/$360/$4.80/$120/$240.",
       "source_url": "https://developers.openai.com/api/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-27"
     },
     {
@@ -6946,7 +7048,7 @@
       "note_zh": "展示 Standard 短上下文价；长上下文每百万 tokens：输入 $4、输出 $15、缓存读取 $0.20、30 分钟缓存写入 $5、12 小时缓存写入 $10。Batch / Flex 为 Standard 的 50%；Ultrafast 为 Standard 的 3 倍，短上下文输入 $6、输出 $30。适用地域处理端点加价 10%；符合条件的后台请求在 2 小时完成窗口按低于 Standard 30%、8 小时窗口按低于 Standard 40% 计费。 Ultrafast 优惠费率适用至 2027-02-28（Pacific time）；自 2027-03-01 起恢复 Standard 的 6 倍：短上下文输入 $12、输出 $60、缓存读取 $0.60、30 分钟写入 $15、12 小时写入 $30；长上下文 $24/$90/$1.20/$30/$60。",
       "note_en": "Standard short-context rates. Long context per million tokens: input $4, output $15, cache reads $0.20, 30-minute cache writes $5 and 12-hour writes $10. Batch / Flex cost 50% of Standard; Ultrafast costs 3× Standard with short-context input $6 and output $30. Eligible regional-processing endpoints add 10%; eligible background requests bill 30% below Standard within the 2-hour completion window and 40% below within 8 hours. Ultrafast promotional rates apply through February 28, 2027 (Pacific time). Starting March 1, 2027, list pricing returns to 6× Standard: short-context input $12, output $60, cache reads $0.60, 30-minute writes $15 and 12-hour writes $30; long context $24/$90/$1.20/$30/$60.",
       "source_url": "https://developers.openai.com/api/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-27"
     },
     {
@@ -6968,7 +7070,7 @@
       "note_zh": "展示 Standard 短上下文价；长上下文每百万 tokens：输入 $2、输出 $7.50、缓存读取 $0.10、30 分钟缓存写入 $2.50、12 小时缓存写入 $5。Batch / Flex 为 Standard 的 50%。适用地域处理端点加价 10%；符合条件的后台请求在 2 小时完成窗口按低于 Standard 30%、8 小时窗口按低于 Standard 40% 计费。",
       "note_en": "Standard short-context rates. Long context per million tokens: input $2, output $7.50, cache reads $0.10, 30-minute cache writes $2.50 and 12-hour writes $5. Batch / Flex cost 50% of Standard. Eligible regional-processing endpoints add 10%; eligible background requests bill 30% below Standard within the 2-hour completion window and 40% below within 8 hours.",
       "source_url": "https://developers.openai.com/api/docs/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-11-27"
     },
     {
@@ -7254,7 +7356,7 @@
       "note_zh": "官网/文档署名 SpaceX Super Intelligence (SpaceXSI)。支持 500K 上下文；提示词达 200K tokens 时整次请求按长上下文计费：输入 $4.00、输出 $12.00、缓存读取 $1.00/百万 tokens。Batch API 享 8 折（20% off）；Priority Processing 为标准价 2 倍；美国区域端点（us.api.x.ai）按全球价 1.1 倍计费；Grok 4.7 Fast（仅 Cursor / Grok Build 套餐内按 2x/<200K 或 1.5x/≥200K 计费）不开放公网 API。文档页面最新更新于 2026-11-25。",
       "note_en": "Published under SpaceX Super Intelligence (SpaceXSI). 500K context window; requests reaching 200K prompt tokens bill the entire request at long-context rates: $4.00 input, $12.00 output, $1.00 cached per 1M tokens. Batch API offers 20% off; Priority Processing bills at 2x standard rates; US regional endpoint (us.api.x.ai) bills at 1.1x global rates; Grok 4.7 Fast (2x below 200K or 1.5x from 200K, billed only inside Cursor / Grok Build) is not on the public Grok API. Pricing doc last updated 2026-11-25.",
       "source_url": "https://docs.grok.com/developers/pricing",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-08",
       "offers": [
         {
@@ -7266,7 +7368,7 @@
             "Grok 4.7"
           ],
           "source_url": "https://docs.grok.com/developers/pricing",
-          "checked_at": "2026-12-08",
+          "checked_at": "2026-12-13",
           "conditions_zh": "Batch API 异步批处理通常 24 小时内返回，对输入、输出、缓存及推理 token 统一享标准价 8 折（节省 20%）；不与 Priority Processing 叠加。",
           "conditions_en": "Batch API processes asynchronous requests typically within 24 hours at 20% off standard token rates across input, output, cached, and reasoning tokens; cannot combine with Priority Processing.",
           "eligibility_zh": "使用 Batch API 端点的所有 Grok API 开发者（长上下文阶梯同样适用 8 折）。",
@@ -7290,7 +7392,7 @@
               "cached": 0.5
             },
             "source_url": "https://docs.grok.com/developers/pricing",
-            "checked_at": "2026-12-08",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同型号、全球标准端点与 < 200K 短上下文下的每百万 tokens 单价对比",
             "comparison_en": "Same model, global standard endpoint, and < 200K short-context per-million-token comparison"
           }
@@ -7316,7 +7418,7 @@
       "note_zh": "官网/文档署名 SpaceX Super Intelligence (SpaceXSI)。支持 500K 上下文；提示词达 200K tokens 时整次请求按长上下文计费：输入 $4.00、输出 $12.00、缓存读取 $1.00/百万 tokens。Batch API 享 8 折（20% off）；Priority Processing 为标准价 2 倍；美国区域端点（us.api.x.ai）按全球价 1.1 倍计费。文档页面最新更新于 2026-11-25。",
       "note_en": "Published under SpaceX Super Intelligence (SpaceXSI). 500K context window; requests reaching 200K prompt tokens bill the entire request at long-context rates: $4.00 input, $12.00 output, $1.00 cached per 1M tokens. Batch API offers 20% off; Priority Processing bills at 2x standard rates; US regional endpoint (us.api.x.ai) bills at 1.1x global rates. Pricing doc last updated 2026-11-25.",
       "source_url": "https://docs.grok.com/developers/pricing",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-08",
       "offers": [
         {
@@ -7328,7 +7430,7 @@
             "Grok 4.6"
           ],
           "source_url": "https://docs.grok.com/developers/pricing",
-          "checked_at": "2026-12-08",
+          "checked_at": "2026-12-13",
           "conditions_zh": "Batch API 异步批处理通常 24 小时内返回，对输入、输出、缓存及推理 token 统一享标准价 8 折（节省 20%）；不与 Priority Processing 叠加。",
           "conditions_en": "Batch API processes asynchronous requests typically within 24 hours at 20% off standard token rates across input, output, cached, and reasoning tokens; cannot combine with Priority Processing.",
           "eligibility_zh": "使用 Batch API 端点的所有 Grok API 开发者（长上下文阶梯同样适用 8 折）。",
@@ -7352,7 +7454,7 @@
               "cached": 0.5
             },
             "source_url": "https://docs.grok.com/developers/pricing",
-            "checked_at": "2026-12-08",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同型号、全球标准端点与 < 200K 短上下文下的每百万 tokens 单价对比",
             "comparison_en": "Same model, global standard endpoint, and < 200K short-context per-million-token comparison"
           }
@@ -7378,7 +7480,7 @@
       "note_zh": "官网/文档署名 SpaceX Super Intelligence (SpaceXSI)。支持 500K 上下文；提示词达 200K tokens 时整次请求按长上下文计费：输入 $4.00、输出 $12.00、缓存读取 $0.60/百万 tokens。Batch API 享 8 折（20% off）；Priority Processing 为标准价 2 倍。文档页面最新更新于 2026-11-25。",
       "note_en": "Published under SpaceX Super Intelligence (SpaceXSI). 500K context window; requests reaching 200K prompt tokens bill the entire request at long-context rates: $4.00 input, $12.00 output, $0.60 cached per 1M tokens. Batch API offers 20% off; Priority Processing bills at 2x standard rates. Pricing doc last updated 2026-11-25.",
       "source_url": "https://docs.grok.com/developers/pricing",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-08",
       "offers": [
         {
@@ -7390,7 +7492,7 @@
             "Grok 4.5"
           ],
           "source_url": "https://docs.grok.com/developers/pricing",
-          "checked_at": "2026-12-08",
+          "checked_at": "2026-12-13",
           "conditions_zh": "Batch API 异步批处理通常 24 小时内返回，对输入、输出、缓存及推理 token 统一享标准价 8 折（节省 20%）；不与 Priority Processing 叠加。",
           "conditions_en": "Batch API processes asynchronous requests typically within 24 hours at 20% off standard token rates across input, output, cached, and reasoning tokens; cannot combine with Priority Processing.",
           "eligibility_zh": "使用 Batch API 端点的所有 Grok API 开发者（长上下文阶梯同样适用 8 折）。",
@@ -7414,7 +7516,7 @@
               "cached": 0.3
             },
             "source_url": "https://docs.grok.com/developers/pricing",
-            "checked_at": "2026-12-08",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同型号、全球标准端点与 < 200K 短上下文下的每百万 tokens 单价对比",
             "comparison_en": "Same model, global standard endpoint, and < 200K short-context per-million-token comparison"
           }
@@ -7440,7 +7542,7 @@
       "note_zh": "官网/文档署名 SpaceX Super Intelligence (SpaceXSI)。支持 1M 上下文；提示词达 200K tokens 时整次请求按长上下文计费：输入 $2.50、输出 $5.00、缓存读取 $0.40/百万 tokens。Batch API 享 8 折（20% off）；Priority Processing 为标准价 2 倍。文档页面最新更新于 2026-11-25。",
       "note_en": "Published under SpaceX Super Intelligence (SpaceXSI). 1M context window; requests reaching 200K prompt tokens bill the entire request at long-context rates: $2.50 input, $5.00 output, $0.40 cached per 1M tokens. Batch API offers 20% off; Priority Processing bills at 2x standard rates. Pricing doc last updated 2026-11-25.",
       "source_url": "https://docs.grok.com/developers/pricing",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-13",
       "updated_at": "2026-12-08",
       "offers": [
         {
@@ -7452,7 +7554,7 @@
             "Grok 4.3"
           ],
           "source_url": "https://docs.grok.com/developers/pricing",
-          "checked_at": "2026-12-08",
+          "checked_at": "2026-12-13",
           "conditions_zh": "Batch API 异步批处理通常 24 小时内返回，对输入、输出、缓存及推理 token 统一享标准价 8 折（节省 20%）；不与 Priority Processing 叠加。",
           "conditions_en": "Batch API processes asynchronous requests typically within 24 hours at 20% off standard token rates across input, output, cached, and reasoning tokens; cannot combine with Priority Processing.",
           "eligibility_zh": "使用 Batch API 端点的所有 Grok API 开发者（长上下文阶梯同样适用 8 折）。",
@@ -7476,7 +7578,7 @@
               "cached": 0.2
             },
             "source_url": "https://docs.grok.com/developers/pricing",
-            "checked_at": "2026-12-08",
+            "checked_at": "2026-12-13",
             "comparison_zh": "相同型号、全球标准端点与 < 200K 短上下文下的每百万 tokens 单价对比",
             "comparison_en": "Same model, global standard endpoint, and < 200K short-context per-million-token comparison"
           }

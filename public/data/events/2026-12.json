@@ -1,7 +1,1727 @@
 {
   "schema_version": "1.1",
-  "snapshot_id": "747480d8f0da617e",
+  "snapshot_id": "d010c48f122fb481",
   "events": [
+    {
+      "id": "tibo-gpt-6-3-astra-pro-100-codes-20261213",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "Tibo 面向用户发放 500 个 ChatGPT Pro 100 单月免费体验码以试用 GPT-6.3 Astra",
+      "summary_zh": "OpenAI 负责人 Tibo 在 X 发文称，手中有 500 个单月免费 ChatGPT Pro 100 兑换码，觉得自己订错档位或想体验 GPT-6.3 Astra 的用户可私信申领。",
+      "key_points_zh": [
+        "提供 500 个 1 个月期 Pro 100 免费赠送兑换码，用于体验 GPT-6.3 Astra。",
+        "需通过 X 私信联系其本人申领（未说明先到先得还是随机筛选规则及兑换截止日）。"
+      ],
+      "importance_reason_zh": "负责人亲自发放限量 Pro 100 免费试用福利。",
+      "title_en": "Tibo Offers 500 Free One-Month ChatGPT Pro 100 Codes to Try GPT-6.3 Astra",
+      "summary_en": "OpenAI lead Tibo posted on X that he has 500 codes for a free month of ChatGPT Pro 100 and invited users who want to try GPT-6.3 Astra to DM him.",
+      "key_points_en": [
+        "Offering 500 codes for a free one-month Pro 100 subscription to try GPT-6.3 Astra.",
+        "Distributed via X direct messages (selection rules and redemption expiration are not stated)."
+      ],
+      "importance_reason_en": "Limited free Pro 100 trial code giveaway directly from OpenAI's Codex and ChatGPT lead.",
+      "published_at": "2026-12-13T13:21:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:01+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2131982894872789205",
+          "url": "https://x.com/thsottiaux/status/2131982894872789205",
+          "collected_at": "2026-12-13T08:01:01+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "openai-gpt-6-3-astra-20261212"
+      ]
+    },
+    {
+      "id": "tibo-gpt-6-3-astra-feedback-and-demos-20261213",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "capability",
+        "feature"
+      ],
+      "title_zh": "Tibo 分享 GPT-6.3 Astra 实测表现：征集硬核工程案例并演示模型自动剪辑配乐视频",
+      "summary_zh": "OpenAI 负责人 Tibo 围绕 GPT-6.3 Astra 连发三帖分享能力反馈与实测玩法：回应此前 11 月对 GPT-6.2 Astra 的夸张评价并称“当时还不是真的，如今 GPT-6.3 Astra 让它成真”；向开发者征集物理、数学、优化与硬核工程等非视觉新颖案例；随后让 Astra 从该征集帖的回复中挑出 10 个非游戏/动画案例并自动制作了一段配乐视频。",
+      "key_points_zh": [
+        "引用 11 月网友称赞 GPT-6.2 Astra 跃升的帖子，称当时并非现实而 GPT-6.3 Astra 现已实现。",
+        "公开征集物理、数学、优化及高难度工程等非视觉领域的 GPT-6.3 Astra 真实案例。",
+        "演示直接让 Astra 浏览其帖子回复串、筛选 10 个多样化案例并生成带音乐的视频剪辑发布回 X。"
+      ],
+      "importance_reason_zh": "负责人展示 GPT-6.3 Astra 的端到端多媒体编辑工作流并引导硬核工程能力评测。",
+      "title_en": "Tibo Highlights GPT-6.3 Astra Capabilities, Solicits Hard-Engineering Cases, and Demos Model-Edited Video",
+      "summary_en": "OpenAI lead Tibo shared three posts showcasing GPT-6.3 Astra: quoting an earlier November post about GPT-6.2 Astra to say 'This was not real, but now it's real with GPT-6.3 Astra'; soliciting non-visual results across physics, math, optimization, and hard engineering; and instructing Astra to read through that thread, pick 10 diverse non-game/animation examples, and edit a music-backed video.",
+      "key_points_en": [
+        "Comments on an earlier Astra leap post, stating that GPT-6.3 Astra now makes that level of leap real.",
+        "Asks users for novel non-visual results achieved with GPT-6.3 Astra in physics, math, optimization, and hard engineering.",
+        "Demonstrates instructing Astra to browse the reply thread, select 10 diverse examples, and produce a video edit with music."
+      ],
+      "importance_reason_en": "First-hand product demonstrations and community call for hard-engineering benchmarks from OpenAI's lead.",
+      "published_at": "2026-12-13T10:47:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:01+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2131853249791828287",
+          "url": "https://x.com/thsottiaux/status/2131853249791828287",
+          "collected_at": "2026-12-13T08:01:01+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2131857045674680493",
+          "url": "https://x.com/thsottiaux/status/2131857045674680493",
+          "collected_at": "2026-12-13T08:01:01+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2131944016975696273",
+          "url": "https://x.com/thsottiaux/status/2131944016975696273",
+          "collected_at": "2026-12-13T08:01:01+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "openai-gpt-6-3-astra-20261212"
+      ]
+    },
+    {
+      "id": "hermes-v1-0-1-to-v1-0-3-canary-20261213",
+      "entity_ids": [
+        "hermes"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Hermes Agent Canary 连续迭代（v1.0.1–v1.0.3）：新增网关 `--listen`、声明式用量策略与 `/compress` 拼接",
+      "summary_zh": "12 月 11 日至 13 日 Hermes Agent Canary 预览通道持续迭代：网关新增 `--listen` 覆盖并弃用旧环境变量 `HERMES_GATEWAY_LISTEN`；支持提供商配置文件声明账号用量策略；接入内置 Gemini Transcribe 1 与 CLI/TUI/Desktop `/compress`（`session.mutate`）预生成摘要拼接；扩展插件目录并修复 Windows Store 认证与网关迁移问题。",
+      "key_points_zh": [
+        "网关增加 `--listen` 与 `config.yaml` 配置（取代 `HERMES_GATEWAY_LISTEN`），并禁止 Store 安装在 Windows 上自动迁移目录。",
+        "支持 provider 声明式账号用量策略，新增内置 Gemini Transcribe 1 语音识别与 `/compress` 摘要拼接，减少未变更侧栏刷新对列表文件的重复写入。",
+        "扩充插件目录（1lev1、qiksy-bridge、hail-hermes 等），修复 Windows PowerShell 认证路径引号转义与模型回退提示。"
+      ],
+      "importance_reason_zh": "反映 Hermes Agent 预览通道在网关配置、插件生态与语音压缩能力上的最新演进。",
+      "title_en": "Hermes Agent Canary Builds (v1.0.1–v1.0.3) Add Gateway --listen, Declarative Usage Policies, and /compress Splicing",
+      "summary_en": "From Dec 11 to Dec 13, Hermes Agent Canary preview builds introduced `--listen` gateway overrides (replacing `HERMES_GATEWAY_LISTEN`), declarative account-usage policies for provider profiles, built-in Gemini Transcribe 1 STT, `/compress` (`session.mutate`) summary splicing across CLI/TUI/Desktop, new plugin-catalog entries, and Windows PowerShell sign-in quoting fixes.",
+      "key_points_en": [
+        "Adds `--listen` and `config.yaml` gateway controls while preventing automatic Windows moves on Microsoft Store installs.",
+        "Adds declarative provider account-usage policies, built-in Gemini Transcribe 1 STT, `/compress` summary splicing, and skips redundant sidebar file writes.",
+        "Expands plugin catalog entries and fixes Windows PowerShell literal quoting during sign-in plus init-time fallback reporting."
+      ],
+      "importance_reason_en": "Tracks active preview development of gateway, plugin, and voice/compression capabilities in Hermes Agent.",
+      "published_at": "2026-12-13T07:30:07Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261211T065518Z-v1.0.1",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261211T065518Z-v1.0.1",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261213T065224Z-v1.0.3",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261213T065224Z-v1.0.3",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "hermes-v1-0-3-20261212"
+      ]
+    },
+    {
+      "id": "tibo-gpt-6-3-astra-speeds-restored-20261213",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "critical_fix"
+      ],
+      "title_zh": "Tibo 通报 GPT-6.3 Astra 套餐响应速度已恢复至目标水平",
+      "summary_zh": "继通报 GPT-6.3 Astra 套餐默认与 Fast 速度轻微降级约三小时半后，OpenAI 负责人 Tibo 引用原帖宣布“速度已恢复至目标区间（Speeds are back within target）”。",
+      "key_points_zh": [
+        "引用此前速度降级与算力调配通报帖，确认 GPT-6.3 Astra 套餐速度已恢复正常目标水平。"
+      ],
+      "importance_reason_zh": "明确确认旗舰模型上线算力波动已修复完成。",
+      "title_en": "Tibo Confirms GPT-6.3 Astra Subscription Speeds Restored to Target Levels",
+      "summary_en": "Roughly three and a half hours after noting slight speed degradation on GPT-6.3 Astra plans, OpenAI lead Tibo quoted the status post to confirm that speeds are back within target.",
+      "key_points_en": [
+        "Quotes the earlier speed-degradation notice to confirm GPT-6.3 Astra speeds on plans have returned to target levels."
+      ],
+      "importance_reason_en": "Confirmation that plan-tier latency for the new flagship model has recovered.",
+      "published_at": "2026-12-13T05:50:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:01+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2131869234397696476",
+          "url": "https://x.com/thsottiaux/status/2131869234397696476",
+          "collected_at": "2026-12-13T08:01:01+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "tibo-gpt-6-3-astra-speed-degradation-20261213"
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-126-series-20261213",
+      "entity_ids": [
+        "copilot",
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot CLI 1.0.126 系列发布：模型选择器上线 GPT-6.3 Astra、新增推理摘要控制与沙箱凭据隔离",
+      "summary_zh": "GitHub Copilot CLI 连续发布 1.0.126-0 至 1.0.126-3：为具备权限的账号在模型选择器中上线 GPT-6.3 Astra；新增 `reasoningSummary` 设置控制推理摘要详略；编程式工具调用提示支持 JS 语法高亮；全平台沙箱强制隔离 `GH_CONFIG_DIR` 并允许读取已激活技能包中的文本参考文件，同时修复 MCP 工具卡死超时、`/add-dir` 目录保留及 `--yolo` 安全回退。",
+      "key_points_zh": [
+        "模型选择器新增 `GPT-6.3 Astra`，新增 `reasoningSummary` 配置支持选择自动、简明、详细或关闭推理摘要；Copilot Fusion 可复用早期工具结果避免重复启动任务。",
+        "编程式工具调用在权限弹窗与时间线中支持 JS 语法高亮；沙箱全平台强制隔离 `GH_CONFIG_DIR`（需设 `sandbox.auth.gh: true` 才放行 GitHub CLI 登录态）并允许读取技能附带的参考文本。",
+        "修复停滞的 MCP 工具无限等待问题、保持 `/add-dir` 在 `/clear`/`/new`/`/resume`/`/restart` 后继续生效，以及托管设置刷新失败时禁用 `--yolo` 自动审批。"
+      ],
+      "importance_reason_zh": "在 Copilot CLI 中首发接入 GPT-6.3 Astra，并加固沙箱隔离与 MCP/权限稳定性。",
+      "title_en": "GitHub Copilot CLI 1.0.126-0 to 1.0.126-3 Add GPT-6.3 Astra, reasoningSummary Setting, and Sandbox GH_CONFIG_DIR Isolation",
+      "summary_en": "GitHub Copilot CLI 1.0.126-0 through 1.0.126-3 add GPT-6.3 Astra to the model picker, introduce `reasoningSummary` verbosity controls, highlight JavaScript in programmatic tool call prompts, isolate `GH_CONFIG_DIR` in sandboxes across all platforms, allow reading text reference files in active plugin skills, and fix stalled MCP timeouts and `--yolo` failsafes.",
+      "key_points_en": [
+        "Adds GPT-6.3 Astra to the model picker and `reasoningSummary` controls (automatic, concise, detailed, or none); Copilot Fusion reuses earlier tool results to avoid duplicate workers.",
+        "Highlights programmatic tool-call JS in prompts/timelines, isolates `GH_CONFIG_DIR` across all sandboxed shells (requiring `sandbox.auth.gh: true`), and permits reading bundled plugin skill reference files.",
+        "Adds timeouts for stalled MCP tool calls, preserves `/add-dir` paths across session commands, keeps `--yolo` disabled if managed settings fail to refresh, and fixes Windows PowerShell/venv sandbox edge cases."
+      ],
+      "importance_reason_en": "Delivers GPT-6.3 Astra in Copilot CLI alongside important sandbox-isolation and reliability fixes.",
+      "published_at": "2026-12-13T05:00:03Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-0",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-0",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-1",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-1",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-2",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-2",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-3",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-3",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "copilot-gpt-6-3-astra-20261212"
+      ]
+    },
+    {
+      "id": "tibo-gpt-6-3-astra-speed-degradation-20261213",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability"
+      ],
+      "title_zh": "OpenAI 负责人 Tibo 通报 GPT-6.3 Astra 采用创纪录致套餐速度轻微降级，API 不受影响",
+      "summary_zh": "OpenAI Codex 与 ChatGPT 负责人 Tibo 在 X 发文表示，GPT-6.3 Astra 的采用增长速度前所未有、流量在常规峰值时段仍持续攀升，导致订阅套餐上的默认速度与 Fast 模式出现轻微降级，团队正迅速调配大量算力修复；API 服务不受影响。",
+      "key_points_zh": [
+        "称从未见过增长如此迅速的模型采用曲线，常规流量峰值位置仍在持续上升。",
+        "仅影响订阅套餐下的默认速度与 Fast 速度，API 未出现问题，正在快速调配算力修复。"
+      ],
+      "importance_reason_zh": "官方负责人对新旗舰模型上线初期套餐限速/降级状况及 API 稳定性的实时通报。",
+      "title_en": "OpenAI's Tibo Reports Slight GPT-6.3 Astra Speed Degradation on Plans Amid Record Adoption; API Unaffected",
+      "summary_en": "OpenAI's Codex and ChatGPT lead Tibo posted on X that GPT-6.3 Astra's adoption growth has surpassed anything they have seen, causing traffic to keep climbing past normal peaks. As a result, GPT-6.3 Astra speeds are slightly degraded on both default and fast modes for subscription plans while the team rapidly shifts compute to fix it; API requests are unaffected.",
+      "key_points_en": [
+        "Reports unprecedented adoption growth with traffic continuing to climb beyond typical peak periods.",
+        "Slight speed degradation affects both default and fast tiers on subscription plans while compute is shuffled; the API has no issues."
+      ],
+      "importance_reason_en": "First-hand operational status update from OpenAI's product lead regarding plan-tier latency.",
+      "published_at": "2026-12-13T02:12:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:01+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "tibo-x",
+          "content_id": "https://x.com/thsottiaux/status/2131814510151516209",
+          "url": "https://x.com/thsottiaux/status/2131814510151516209",
+          "collected_at": "2026-12-13T08:01:01+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "openai-gpt-6-3-astra-20261212",
+        "tibo-gpt-6-3-astra-speeds-restored-20261213"
+      ]
+    },
+    {
+      "id": "elon-musk-grok-bot-shopping-20261213",
+      "entity_ids": [
+        "grok"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "feature"
+      ],
+      "title_zh": "Elon Musk 推荐消费前向 Grok @bot 调研商品与比价",
+      "summary_zh": "Elon Musk 在 X 发文推荐用户在企业采购或家庭购物前先让 Grok @bot 调研最佳商品与价格，称可立即节省数千美元。",
+      "key_points_zh": [
+        "直接面向 Grok @bot 消费与比价检索场景的负责人推广表态（未披露具体电商或工具接入口径）。"
+      ],
+      "importance_reason_zh": "负责人针对 Grok Bot 实用采购调研场景的一手发言。",
+      "title_en": "Elon Musk Recommends Asking Grok @bot to Research Products and Prices Before Buying",
+      "summary_en": "Elon Musk posted on X recommending that users ask Grok @bot to research the best products and prices before making business or home purchases, claiming it can save thousands of dollars immediately.",
+      "key_points_en": [
+        "Promotes Grok @bot for pre-purchase product and price research across business and personal buying."
+      ],
+      "importance_reason_en": "First-hand endorsement from Elon Musk highlighting Grok Bot's shopping-research use case.",
+      "published_at": "2026-12-13T01:33:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:02+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "elon-musk-x",
+          "content_id": "https://x.com/elonmusk/status/2131804590106431526",
+          "url": "https://x.com/elonmusk/status/2131804590106431526",
+          "collected_at": "2026-12-13T08:01:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "deeptutor-1-7-7-20261213",
+      "entity_ids": [
+        "deeptutor"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "DeepTutor v1.7.7 发布：流式回复期间排队追问、EPUB/PDF 笔记导入与 GLM-5.3/5.4 推理映射",
+      "summary_zh": "DeepTutor 发布 v1.7.7，支持在回答流式生成期间排队发送下一条追问并保留分支编辑；对话支持附加 EPUB 电子书并在旁侧预览引用 PDF；学习笔记本支持导入 Word、Markdown 与含文本层 PDF 生成可编辑页面；同时新增为 GLM-5.3 和 GLM-5.4 映射推理强度、MinerU 3.x 公式/表格/OCR 参数配置及 Fake-IP 代理支持。",
+      "key_points_zh": [
+        "流式回答时支持消息排队，切换会话仍保留原对话回复，重新加载可恢复待处理提问；编辑/重试/删除严格按当前分支生效。",
+        "对话支持附件 EPUB 与并排预览引用 PDF，学习笔记本可导入 Word/Markdown/含文本层 PDF（扫描件需先 OCR）；MinerU 3.x 支持传入公式、表格、OCR 与语言选项。",
+        "适配 GLM-5.3 与 GLM-5.4 推理等级映射，新增 `llm_stream_idle_timeout_seconds` 与动画代码修复独立超时设置，并支持 Fake-IP 虚拟网段。"
+      ],
+      "importance_reason_zh": "提升 DeepTutor 多模态学习文档流、模型推理适配与长流式稳定性。",
+      "title_en": "DeepTutor v1.7.7 Adds Queued Follow-Ups During Streaming, EPUB/PDF Imports, and GLM-5.3/5.4 Reasoning Mapping",
+      "summary_en": "DeepTutor v1.7.7 lets learners queue follow-up messages while replies stream, attach EPUBs and view cited PDFs side-by-side, import Word/Markdown/text-layer PDFs into editable notebook pages, maps reasoning levels for GLM-5.3 and GLM-5.4, passes formula/table/OCR options to local MinerU 3.x, and adds Fake-IP proxy ranges plus configurable stream idle timeouts.",
+      "key_points_en": [
+        "Supports queueing follow-ups while streaming with branch-aware editing, retrying, and reload recovery.",
+        "Adds EPUB attachments, side-by-side cited PDF previews, editable notebook imports (Word, Markdown, text-layer PDFs), and MinerU 3.x pipeline settings.",
+        "Maps reasoning levels for GLM-5.3 and GLM-5.4, adds stream idle and Math Animator repair timeouts, and lowers LlamaIndex keyword-index peak memory."
+      ],
+      "importance_reason_en": "Upgrades DeepTutor's interactive study workflow, document ingestion, and model/OCR configuration.",
+      "published_at": "2026-12-13T01:00:01Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "deeptutor-releases",
+          "content_id": "https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.7",
+          "url": "https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.7",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "hermes-v1-0-3-20261212",
+      "entity_ids": [
+        "hermes",
+        "openai",
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Hermes Agent v1.0.3 发布：接入 GPT-6.3 Astra 与 Gemini Transcribe 1、增强实时语音与 /compress 预摘要",
+      "summary_zh": "NousResearch 发布 Hermes Agent v1.0.3 稳定更新，在 OpenRouter 与 Nous Portal 选择器上线 `openai/gpt-6.3-astra`，新增内置 `Gemini Transcribe 1` 语音识别、`ElevenLabs Realtime` 与 `Grok` 实时语音引擎及 ChatGPT 订阅登录 `GPT-Live`，并带来语音播报进展、预备式 `/compress` 摘要及 Windows Store 应用自动排空后台网关升级修复。",
+      "key_points_zh": [
+        "OpenRouter 与 Nous Portal 模型选择器新增 `openai/gpt-6.3-astra`；内置 `Gemini Transcribe 1` STT 提供商，并新增 ElevenLabs Realtime / Grok 实时语音与 GPT-Live。",
+        "语音对话支持口头播报进度与语音审批；默认提前生成下次压缩摘要供 `/compress` 复用；目标任务受阻可自检恢复，更新插件平台适配器支持热重载。",
+        "修复 Windows Store 版 v1.0.0–v1.0.2 在后台网关运行时的应用内升级报错（`0x80073D02`），自此版本起升级自动排空网关。"
+      ],
+      "importance_reason_zh": "Hermes 稳定版率先集成 GPT-6.3 Astra 与 Gemini Transcribe 1 并重磅升级实时语音和 Windows 升级机制。",
+      "title_en": "Hermes Agent v1.0.3 Adds GPT-6.3 Astra, Gemini Transcribe 1 STT, Live Voice Engines, and Windows Update Fix",
+      "summary_en": "NousResearch released Hermes Agent v1.0.3 across desktop, Store, CLI, Docker, and Cloud, adding `openai/gpt-6.3-astra` in OpenRouter/Nous Portal pickers, built-in `Gemini Transcribe 1` speech-to-text, ElevenLabs Realtime and Grok live voice engines, GPT-Live via ChatGPT subscription sign-in, pre-prepared `/compress` summaries, and automatic gateway draining for Windows Store updates.",
+      "key_points_en": [
+        "Adds `openai/gpt-6.3-astra` in OpenRouter and Nous Portal pickers alongside built-in `Gemini Transcribe 1` STT, ElevenLabs Realtime/Grok live voice, and GPT-Live.",
+        "Adds spoken progress lines and voice approvals, pre-computed compaction summaries for `/compress`, self-resuming goal blockers, and hot-reload for updated plugin adapters.",
+        "Fixes Windows Store in-app update failures (`0x80073D02`) caused by background gateway processes starting with this release."
+      ],
+      "importance_reason_en": "Integrates GPT-6.3 Astra and Gemini Transcribe 1 into stable Hermes releases while overhauling live voice and self-updating.",
+      "published_at": "2026-12-12T20:35:40Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "openai-gpt-6-3-astra-20261212",
+        "google-deepmind-gemini-transcribe-1-20261210"
+      ]
+    },
+    {
+      "id": "copilot-decision-models-preview-20261212",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "api",
+        "compatibility"
+      ],
+      "title_zh": "GitHub Copilot 公测推出 Decision models：单次请求批量完成最多 32 项结构化判定",
+      "summary_zh": "GitHub Copilot 在全套餐及 Copilot SDK 中开启 Decision models 公测，支持编程接口与无头命令行模式，让智能体和自动化流水线在不消耗完整对话轮次的前提下，单次并列完成是非、多选或评分分类并附带概率输出。",
+      "key_points_zh": [
+        "Copilot SDK 新增 decisions.ask RPC，可基于共享上下文单次提问最多 32 个结构化问题；可通过 models.list 发现 gpt-6-luna-decisions 与 microsoft-decision-1-1。",
+        "任意 Copilot 客户端可通过 `copilot -p --decision` 结合标准输入无头调用，返回简洁文本或 JSONL 结果；该类模型不出现在交互式模型选择器中。"
+      ],
+      "importance_reason_zh": "为智能体工作流路由、分类和评分提供低延迟原生结构化决策接口。",
+      "title_en": "GitHub Copilot Enters Public Preview for Programmatic Decision Models",
+      "summary_en": "GitHub Copilot launched Decision models in public preview across all Copilot plans for programmatic and headless use. Instead of spending a full chat turn, agents and automation workflows can evaluate yes/no, multiple-choice, and scoring questions with probabilities in a single pass.",
+      "key_points_en": [
+        "Copilot SDK introduces the decisions.ask RPC for up to 32 structured questions over shared context in one request, discovering models such as gpt-6-luna-decisions and microsoft-decision-1-1 via models.list.",
+        "Any Copilot workflow can invoke decision models headlessly via `copilot -p --decision` with piped stdin for text or JSONL output; models are hidden from interactive pickers."
+      ],
+      "importance_reason_en": "Enables fast, single-pass structured classification and routing in Copilot SDK and CLI workflows.",
+      "published_at": "2026-12-12T20:14:56+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:20+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "collected_at": "2026-12-13T07:47:20+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "b-ai-gpt-6-3-astra-20261212",
+      "entity_ids": [
+        "b-ai",
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "api"
+      ],
+      "title_zh": "GPT-6.3 Astra 同步上线 B.AI API 与 Chat 双端，支持 1.05M 上下文与五档推理",
+      "summary_zh": "B.AI 宣布已正式接入 OpenAI 旗舰推理模型 GPT-6.3 Astra，同步开放 B.AI API 与 Chat 对话入口，支持 1,050,000 token 上下文窗口、五档推理强度及最长 24 小时持续推理窗口。",
+      "key_points_zh": [
+        "覆盖软件工程代码迁移、视觉原型设计与音视频理解等场景。",
+        "同时提供 API 接入与 chat.b.ai/chat 在线体验，并附带标准参考文档说明。"
+      ],
+      "importance_reason_zh": "主流 API 聚合平台同步上线最新旗舰推理模型 GPT-6.3 Astra。",
+      "title_en": "GPT-6.3 Astra Launches on B.AI API and Chat with 1.05M Context and 24-Hour Reasoning",
+      "summary_en": "B.AI announced that OpenAI's flagship reasoning model GPT-6.3 Astra is now live on both B.AI API and B.AI Chat, supporting a 1,050,000-token context window, five reasoning effort levels, and up to a 24-hour continuous reasoning window.",
+      "key_points_en": [
+        "Targets software engineering code migration, visual prototyping, and audio-video understanding.",
+        "Available simultaneously across the B.AI API and chat.b.ai/chat."
+      ],
+      "importance_reason_en": "Immediate third-party API and chat availability for GPT-6.3 Astra on B.AI.",
+      "published_at": "2026-12-12T14:07:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:02+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2131631925181763896",
+          "url": "https://x.com/BAI_AGI/status/2131631925181763896",
+          "collected_at": "2026-12-13T08:01:02+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2131631911965728875",
+          "url": "https://x.com/BAI_AGI/status/2131631911965728875",
+          "collected_at": "2026-12-13T08:01:02+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "openai-gpt-6-3-astra-20261212"
+      ]
+    },
+    {
+      "id": "deepseek-harness-0-3-0-preview-20261212",
+      "entity_ids": [
+        "deepseek-harness",
+        "deepseek"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "DeepSeek Harness v0.3.0 预览（alpha.1 / rc.1）：上线代码审阅页、国产 IM/办公连接器与 DeepSeek 账号导入",
+      "summary_zh": "DeepSeek Harness 连续发布 `v0.3.0-alpha.1` 与首个候选版 `v0.3.0-rc.1`，带来全套协作与生态连接能力：新增集中式代码审阅页面与连接器管理中心（涵盖 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议与钉钉，支持从 Codex/Claude Code 导入 MCP）；支持导入已登录 DeepSeek 账号历史会话与“聊天模式”；新增 Web 远程配对、私有 Git 插件源以及语音输入/朗读、时间线、侧栏 `/side` 对话和 QQ/Telegram/飞书/Lark IM 插件。",
+      "key_points_zh": [
+        "新增代码审阅页面处理 PR 与协作评审，支持 MCP/CLI 连接器中心（含飞书、企微、钉钉、腾讯文档/会议、Linear、Notion）及从 Codex/Claude Code 导入。",
+        "支持导入 DeepSeek 账号会话并提供“聊天模式”，新增 DeepSeek 云端语音识别输入、Web 远程二维码/链接配对及会话状态面板与已读/未读切换。",
+        "新增实验性语音朗读、断点续跑、时间线任务树、`/side` 侧栏派生对话与 QQ/Telegram/飞书/Lark 机器人 IM 插件，并支持私有 Git 仓库插件源。"
+      ],
+      "importance_reason_zh": "DeepSeek Harness 0.3.0 候选版带来代码评审、深度本土办公与 IM 连接生态以及语音和侧栏交互大升级。",
+      "title_en": "DeepSeek Harness v0.3.0 Preview (alpha.1 / rc.1) Adds Code Review Page, Office/IM Connectors, and Account Import",
+      "summary_en": "DeepSeek Harness shipped `v0.3.0-alpha.1` and `v0.3.0-rc.1`, introducing a dedicated Code Review page, an MCP/CLI connector manager (Linear, Notion, Tencent Docs/Meeting, Feishu, WeCom, DingTalk) with Codex/Claude Code MCP import, DeepSeek account chat import and Chat Mode, Web remote pairing, cloud speech input, private Git plugin repos, and experimental voice TTS, timeline, `/side` side-chats, and QQ/Telegram/Feishu/Lark IM plugins.",
+      "key_points_en": [
+        "Adds a centralized PR Code Review page and official MCP/CLI connectors (Linear, Notion, Feishu, WeCom, DingTalk, Tencent Docs/Meeting) with Codex/Claude Code import.",
+        "Supports importing signed-in DeepSeek account sessions with Chat Mode, cloud speech input, Web QR/link remote pairing, and session unread/status panels.",
+        "Adds private Git plugin sources plus experimental voice TTS, session resume, timeline, `/side` side-chats, and QQ/Telegram/Feishu/Lark IM bot plugins alongside workspace/terminal fixes."
+      ],
+      "importance_reason_en": "Major v0.3.0 release candidate expanding code review, enterprise/IM connectors, and multimodal/side-chat workflows.",
+      "published_at": "2026-12-12T12:10:04Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:10+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "deepseek-harness-releases",
+          "content_id": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
+          "collected_at": "2026-12-13T07:47:10+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "deepseek-harness-releases",
+          "content_id": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+          "collected_at": "2026-12-13T07:47:10+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "demis-hassabis-gemini-glasses-20261212",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "feature"
+      ],
+      "title_zh": "Demis Hassabis 祝贺 Gemini 智能眼镜上市：称眼镜是体验 Gemini 最自然的方式之一",
+      "summary_zh": "Google DeepMind 负责人 Demis Hassabis 转发 @GeminiApp 公告（宣布 Google 与 Gentle Monster、Warby Parker 及 Samsung Mobile 合作打造的智能眼镜即日起陆续上架销售），并表示眼镜一直是他心目中体验 Gemini 最自然的方式之一。",
+      "key_points_zh": [
+        "引用 @GeminiApp 确认搭载免提 Gemini 体验的智能眼镜（合作方 Gentle Monster、Warby Parker、Samsung Mobile）开始上架发售。",
+        "Demis Hassabis 肯定跨团队与合作伙伴成果，认为眼镜形态契合多模态 AI 交互。"
+      ],
+      "importance_reason_zh": "DeepMind 负责人对 Gemini 硬件载体（智能眼镜）上市的一手产品表态与确认。",
+      "title_en": "Demis Hassabis Celebrates Launch of Gemini Intelligent Eyewear",
+      "summary_en": "Google DeepMind CEO Demis Hassabis quoted @GeminiApp's announcement that intelligent eyewear built with Gentle Monster, Warby Parker, and Samsung Mobile is hitting shelves, noting that glasses have always felt like one of the most natural ways to experience Gemini.",
+      "key_points_en": [
+        "Quotes @GeminiApp confirming the retail rollout of hands-free Gemini intelligent eyewear with Gentle Monster, Warby Parker, and Samsung Mobile.",
+        "Highlights eyewear as one of the most natural hardware form factors for Gemini."
+      ],
+      "importance_reason_en": "Executive confirmation and commentary on the retail rollout of Gemini-powered smart glasses.",
+      "published_at": "2026-12-12T07:12:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:02+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "demis-hassabis-x",
+          "content_id": "https://x.com/demishassabis/status/2131527487356285028",
+          "url": "https://x.com/demishassabis/status/2131527487356285028",
+          "collected_at": "2026-12-13T08:01:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "gemini-cli-0-75-0-nightly-20261212",
+      "entity_ids": [
+        "gemini-cli",
+        "google"
+      ],
+      "kind": "preview",
+      "topics": [
+        "critical_fix",
+        "compatibility"
+      ],
+      "title_zh": "Gemini CLI v0.75.0-nightly 迭代：加固 Git 安全分类器、支持符号链接 Agent 文件与校验 Vertex 区域",
+      "summary_zh": "Gemini CLI 12 月 11 日至 12 日 Nightly 构建（`v0.75.0-nightly.20261211`、`v0.75.0-nightly.20261212`）带来多项安全与核心修复：加固嵌套 Git 策略检查与 Git 安全分类器、错误报告不再写入共享临时目录、识别符号链接形式的 Agent Markdown 文件、校验 Vertex AI 区域格式及工作区 `.env` 加载，并阻止 `InvalidStream` 或 Hook 终止的轮次继续触发 `checkNextSpeaker`。",
+      "key_points_zh": [
+        "加固 wrapped Git 策略检查与安全分类器，将错误报告移出共享 temp 目录，并在 POSIX 路径归一化中保留字面反斜杠。",
+        "支持识别符号链接的 Agent Markdown 定义文件，校验 Vertex 区域格式与工作区 `.env` 加载，并修复流错误/Hook 终止后的多余轮次延续。"
+      ],
+      "importance_reason_zh": "加固 Gemini CLI Git 安全策略拦截、多环境路径及 Vertex 校验。",
+      "title_en": "Gemini CLI v0.75.0-nightly Hardens Git Safety Classifiers, Symlinked Agents, and Vertex Region Validation",
+      "summary_en": "Gemini CLI's Dec 11–12 nightly builds (`v0.75.0-nightly.20261211` and `20261212`) hardened wrapped Git policy checks and safety classifiers, kept error reports out of shared temp directories, added recognition for symlinked agent Markdown files, validated Vertex region formats and `.env` loading, and stopped `InvalidStream` or hook-terminated turns from advancing to `checkNextSpeaker`.",
+      "key_points_en": [
+        "Hardens wrapped Git policy checks/safety classifiers, moves error reports out of shared temp directories, and preserves literal backslashes in POSIX paths.",
+        "Recognizes symlinked agent Markdown files, validates Vertex region formats and `.env` loading, and prevents hook-terminated or invalid-stream turns from triggering `checkNextSpeaker`."
+      ],
+      "importance_reason_en": "Enhances security checks, symlink agent discovery, and Vertex configuration validation in Gemini CLI nightly builds.",
+      "published_at": "2026-12-12T01:16:46Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:10+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "gemini-cli-releases",
+          "content_id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada",
+          "collected_at": "2026-12-13T07:47:10+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "gemini-cli-releases",
+          "content_id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
+          "collected_at": "2026-12-13T07:47:10+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-gpt-6-3-astra-20261212",
+      "entity_ids": [
+        "copilot",
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "compatibility",
+        "feature"
+      ],
+      "title_zh": "GitHub Copilot 全面上线 GPT-6.3 Astra（Pro+、Max、Business 与 Enterprise 可用）",
+      "summary_zh": "GitHub 宣布 OpenAI 最新模型 GPT-6.3 Astra 现已在 GitHub Copilot 全面可用，面向 Copilot Pro+、Max、Business 与 Enterprise 用户逐步推送，覆盖 VS Code、Visual Studio、Copilot CLI、编码智能体、Copilot App、github.com、GitHub Mobile、JetBrains、Xcode 与 Eclipse，并按提供商标价走按量计费。",
+      "key_points_zh": [
+        "早期测试显示 GPT-6.3 Astra 在终端任务上的表现持平或优于 GPT-6.2 Astra 且显著减少 token 与步数，代码审查中发现的真实问题接近 GPT-6.1 Sol 的两倍。",
+        "支持 10 个以上 Copilot 表面与 IDE 客户端，按提供商官方标价执行按量计费（Enterprise/Business 受管理员模型策略控制）。"
+      ],
+      "importance_reason_zh": "主流 AI 编程平台在发布首日即全面接入 GPT-6.3 Astra 并披露代码审查对比结果。",
+      "title_en": "GPT-6.3 Astra Now Generally Available in GitHub Copilot",
+      "summary_en": "GitHub announced that OpenAI's GPT-6.3 Astra is now generally available in GitHub Copilot across Pro+, Max, Business, and Enterprise plans. Rolling out gradually across VS Code, Visual Studio, Copilot CLI, coding agent, the Copilot app, github.com, GitHub Mobile, JetBrains IDEs, Xcode, and Eclipse, it is billed at provider list pricing under usage-based billing.",
+      "key_points_en": [
+        "Early testing shows GPT-6.3 Astra matching or beating GPT-6.2 Astra on terminal tasks with significantly fewer tokens and steps, and catching nearly twice as many real issues as GPT-6.1 Sol in code review.",
+        "Available across Copilot's web, mobile, CLI, coding agent, and major IDE surfaces under provider list usage-based pricing (managed via Business/Enterprise model policies)."
+      ],
+      "importance_reason_en": "Day-one general availability of GPT-6.3 Astra across GitHub Copilot clients with code-review benchmarks.",
+      "published_at": "2026-12-12T00:36:06+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:20+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "collected_at": "2026-12-13T07:47:20+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "openai-gpt-6-3-astra-20261212"
+      ]
+    },
+    {
+      "id": "copilot-usage-reporting-fixes-20261212",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "critical_fix",
+        "feature"
+      ],
+      "title_zh": "GitHub Copilot 修复用量统计偏差：代码审查不再计入云端 Agent 活动且仅计一次会话",
+      "summary_zh": "GitHub 修复了两项 Copilot 用量报告统计缺陷，自 2026 年 12 月 10 日报告数据起生效：Copilot 代码审查不再被重复归入云端编码 Agent（used_copilot_cloud_agent / used_copilot_coding_agent）活跃度，且每次代码审查仅计作 1 次会话；实际账单、token 总数与 ai_credits_used 不受影响。",
+      "key_points_zh": [
+        "此前代码审查迁移至云端 Agent 同一平台后被一并计为云端 Agent 用量，修复后两者指标严格分离。",
+        "单次代码审查内部拆分的多个子会话现合并计作 1 次 session_count；历史已生成日期的旧数据保持不变。"
+      ],
+      "importance_reason_zh": "修正企业管理员在评估 Copilot 云端 Agent 采纳率与审查次数时的核心统计失真。",
+      "title_en": "GitHub Fixes Copilot Usage Reporting for Cloud Agent and Code Review Counts",
+      "summary_en": "GitHub fixed two bugs in Copilot usage reporting effective for reports starting December 10, 2026: Copilot code reviews are no longer counted as Copilot cloud agent activity (used_copilot_cloud_agent / used_copilot_coding_agent), and each code review now counts as a single session_count rather than multiple behind-the-scenes sessions. Billing, token totals, and ai_credits_used are unaffected.",
+      "key_points_en": [
+        "Separates Copilot code review metrics from cloud agent active-user counts following earlier platform consolidation.",
+        "Counts each code review once in session_count and requires a usable session ID; historical daily reports remain unchanged."
+      ],
+      "importance_reason_en": "Corrects enterprise Copilot adoption and code-review session metrics without affecting billing.",
+      "published_at": "2026-12-12T00:11:13+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:20+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "collected_at": "2026-12-13T07:47:20+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-2-1-346-20261212",
+      "entity_ids": [
+        "claude-code",
+        "anthropic"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Claude Code 2.1.346 发布：macOS 沙箱允许新建 Git 仓库、超 5 万字符 MCP 结果落盘与系统 bwrap 强制变更",
+      "summary_zh": "Anthropic 发布 Claude Code 2.1.346，为 macOS 新增 `sandbox.allowNewRepositories` 允许沙箱内克隆或初始化 Git 仓库；将超 50,000 字符的后台 MCP 工具输出转存文件以节省上下文；网关请求 `metadata.user_id` 携带 `cc_entrypoint`；Linux 沙箱作出破坏性变更默认优先使用系统 `bwrap` 与 `socat`，同时增强 OpenTelemetry 追踪与 VS Code MCP 认证跳转。",
+      "key_points_zh": [
+        "macOS 新增 `sandbox.allowNewRepositories`，沙箱内代码库自身程序在 macOS/Linux 上保持只读；Linux 沙箱默认改用系统 `bwrap` 与 `socat`（破坏性变更）。",
+        "超 50,000 字符的后台 MCP 工具结果改为写入文件以降低上下文占用；`claude mcp get` 自动隐藏鉴权秘钥为 `[REDACTED]`；`claude -p` 提示词构建失败返回退出码 1。",
+        "OpenTelemetry 支持 `OTEL_LOG_SYSTEM_PROMPTS` 与错误状态 span；auto 模式增加对 `PreToolUse` / `PermissionRequest` Hook 所调用脚本编辑的检查；VS Code 支持需弹窗登录的 MCP 服务。"
+      ],
+      "importance_reason_zh": "优化大体积 MCP 输出上下文控制与沙箱安全性，并包含 Linux 沙箱依赖行为的破坏性变更。",
+      "title_en": "Claude Code 2.1.346 Adds macOS sandbox.allowNewRepositories, File-Spilled Large MCP Results, and System bwrap Change",
+      "summary_en": "Anthropic released Claude Code 2.1.346, adding `sandbox.allowNewRepositories` on macOS, spilling background MCP outputs over 50,000 characters to files, redacting secrets in `claude mcp get`, adding `OTEL_LOG_SYSTEM_PROMPTS` and `cc_entrypoint` gateway attribution, checking Hook-script edits in auto mode, and switching Linux sandboxing to prefer system `bwrap` and `socat` (breaking).",
+      "key_points_en": [
+        "Adds `sandbox.allowNewRepositories` on macOS, keeps Claude Code binaries read-only in sandboxes, and switches Linux sandboxes to system `bwrap` and `socat` by default (breaking).",
+        "Saves background MCP results >50,000 chars to files, redacts secrets in `claude mcp get`, and exits status 1 on `claude -p` prompt-build failures.",
+        "Adds `OTEL_LOG_SYSTEM_PROMPTS`, `cc_entrypoint` in gateway metadata, auto-mode inspection of Hook script edits, and VS Code MCP sign-in link support."
+      ],
+      "importance_reason_en": "Improves MCP context efficiency, OTel observability, and sandbox hardening with a Linux runtime change.",
+      "published_at": "2026-12-12T00:09:59+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "claude-code-changelog",
+          "content_id": "https://code.claude.com/docs/en/changelog#2-1-346",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-346",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "codex-0-177-3-gpt-6-3-astra-20261211",
+      "entity_ids": [
+        "codex",
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "availability",
+        "compatibility"
+      ],
+      "title_zh": "OpenAI Codex CLI 0.177.3 将 GPT-6.3 Astra 设为默认模型并同步登陆 Bedrock 与 Vertex AI",
+      "summary_zh": "OpenAI 发布 Codex 0.177.3，正式将内置模型目录的默认模型切换为 GPT-6.3 Astra，并同步支持在 Amazon Bedrock 与 Google Vertex AI 上调用该模型，同时隐藏各云平台尚未支持的 Persistent 推理或 Vertex AI Fast 模式选项。",
+      "key_points_zh": [
+        "内置模型目录默认模型切换为 `GPT-6.3 Astra`，同时上线 Amazon Bedrock 与 Google Vertex AI 平台支持。",
+        "隐藏 Bedrock 与 Vertex AI 上暂不支持的 Persistent 推理模式选项，并在 Vertex AI 上隐藏 Fast 模式选项。"
+      ],
+      "importance_reason_zh": "Codex CLI 正式将默认模型升级为 GPT-6.3 Astra 并同步开放云厂商接入。",
+      "title_en": "OpenAI Codex CLI 0.177.3 Makes GPT-6.3 Astra the Default Model and Adds Bedrock & Vertex AI Support",
+      "summary_en": "OpenAI released Codex 0.177.3, setting GPT-6.3 Astra as the default model in the bundled catalog and enabling availability on Amazon Bedrock and Google Vertex AI, while hiding unsupported Persistent reasoning options on Bedrock/Vertex AI and Fast mode on Vertex AI.",
+      "key_points_en": [
+        "Promotes GPT-6.3 Astra to default in the bundled model catalog with day-one support on Amazon Bedrock and Google Vertex AI.",
+        "Hides unsupported Persistent reasoning options on Bedrock and Vertex AI, as well as Fast mode on Vertex AI."
+      ],
+      "importance_reason_en": "Switches Codex CLI's default model to GPT-6.3 Astra and enables enterprise cloud providers.",
+      "published_at": "2026-12-11T23:28:18Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:10+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "codex-releases",
+          "content_id": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+          "collected_at": "2026-12-13T07:47:10+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "openai-gpt-6-3-astra-20261212"
+      ]
+    },
+    {
+      "id": "pi-1-10-0-20261211",
+      "entity_ids": [
+        "pi",
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Pi Agent Harness v1.10.0 发布：接入 GPT-6.3 Astra、5 万行记录渲染提速 7 倍",
+      "summary_zh": "Pi 发布 v1.10.0，在 `openai` 与 `openai-codex` 提供商中新增支持 `GPT-6.3 Astra`（`gpt-6.3-astra`，拒绝 `none`/`minimal` 推理强度，故不可关闭思考）；支持从 `llama.cpp` 聊天模板自动读取推理档位；常规模式下 5 万行长记录单帧渲染从 57ms 降至 8ms 并省下约 40MB 内存；同时新增 `pi.registerPendingNamespace()` 优化慢连接 MCP 启动阻塞（破坏性变更）。",
+      "key_points_zh": [
+        "支持 `GPT-6.3 Astra`（`openai` / `openai-codex`）及 `llama.cpp` 模板推理档位映射（支持在 server 默认关闭时按需开启思考）。",
+        "长会话渲染复用未变更行，5 万行单帧耗时由 57ms 降至 8ms；`codemode` 改为按需等待连接中的异步命名空间工具（破坏性移除 `reachesTools` 旧返回）。",
+        "修复扩展热切模后系统提示词模型名滞后、Copilot 等返回异名模型 ID 误报缓存未命中及符号链接重复加载 `AGENTS.md` 等问题。"
+      ],
+      "importance_reason_zh": "Pi 迅速接入 GPT-6.3 Astra 并带来显著的终端长会话渲染性能与异步 MCP 加载优化。",
+      "title_en": "Pi Agent Harness v1.10.0 Adds GPT-6.3 Astra, 7x Faster 50k-Line Transcript Rendering, and Async Pending Namespaces",
+      "summary_en": "Pi v1.10.0 added `GPT-6.3 Astra` (`gpt-6.3-astra`) to the `openai` and `openai-codex` providers, added `llama.cpp` chat-template reasoning levels, sped up 50,000-line transcript rendering from ~57 ms to ~8 ms (~40 MB less memory), and introduced `pi.registerPendingNamespace()` so `codemode` scripts no longer block startup on slow MCP servers (breaking `reachesTools` behavior).",
+      "key_points_en": [
+        "Adds `GPT-6.3 Astra` (rejecting `none`/`minimal` thinking levels) and reads `llama.cpp` template `reasoning_effort_levels` in `/thinking`.",
+        "Cuts 50k-line frame render time from ~57 ms to ~8 ms and lets `codemode` scripts start without waiting for every connecting MCP server.",
+        "Fixes Copilot/provider returned-model cache-miss warnings, symlinked `AGENTS.md` double-loading, and Qwen/DeepSeek/Kimi thinking toggles."
+      ],
+      "importance_reason_en": "Adds day-one GPT-6.3 Astra support plus major transcript rendering and MCP startup optimizations.",
+      "published_at": "2026-12-11T22:48:19Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "pi-releases",
+          "content_id": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
+          "url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "openai-gpt-6-3-astra-20261212"
+      ]
+    },
+    {
+      "id": "opencode-native-0-1-0-preview-6-20261211",
+      "entity_ids": [
+        "opencode"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "OpenCode Rust 原生客户端 opencode-native 0.1.0-preview.6：引入四标签悬浮子智能体弹窗",
+      "summary_zh": "OpenCode 发布 Rust 原生终端预览版 `opencode-native 0.1.0-preview.6`，将原本底部内联抽屉升级为包含 Subagents、Shell、Scripts 与 Terminals 四个标签页的悬浮子智能体控制弹窗（支持实时输入筛选、失败筛选与两击 `ctrl+d` 终止），子会话顶部展示面包屑导航并支持从任意嵌套深度向上弹出权限与表单请求，同时修复底部行布局与突增 token 速率抖动。",
+      "key_points_zh": [
+        "新增四标签悬浮弹窗管理子智能体、Shell、脚本与终端，支持 `ctrl+f` 筛选失败任务、空格折叠与 `ctrl+b` 后台运行脚本任务。",
+        "子会话采用 `Parent › Title` 面包屑与底部摘要胶囊，支持任意深度嵌套子智能体的权限与表单请求向上聚合。",
+        "迁移脚本插件至 `psychoscript 0.6.0`，修复滚回会话底部的空白行残留及隐式推理期间的 tok/s 速率飙升。"
+      ],
+      "importance_reason_zh": "Rust 原生终端在多子智能体调度监控与嵌套权限交互体验上的重要预览升级。",
+      "title_en": "OpenCode Native Rust Client 0.1.0-preview.6 Introduces 4-Tab Floating Subagent Popup",
+      "summary_en": "OpenCode released `opencode-native 0.1.0-preview.6` (tested on Linux x64), replacing the bottom drawer with a floating 4-tab popup (Subagents, Shell, Scripts, Terminals) with live filtering, hoisting permission prompts from nested child sessions at any depth, fixing footer layout and tok/s burst spikes, and moving script plugins onto `psychoscript 0.6.0`.",
+      "key_points_en": [
+        "Introduces a 4-tab floating popup for Subagents, Shell, Scripts, and Terminals with live filtering and `ctrl+b` backgrounding.",
+        "Adds `Parent › Title` child-session breadcrumbs and hoists permission/form requests from arbitrarily deep nested subagents.",
+        "Moves script plugins to `psychoscript 0.6.0` and fixes phantom blank bottom rows and tok/s spikes during hidden reasoning."
+      ],
+      "importance_reason_en": "Advances OpenCode's Rust TUI rewrite with richer multi-agent orchestration and nested permission controls.",
+      "published_at": "2026-12-11T19:49:29Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "opencode-releases",
+          "content_id": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "opencode-native-0-1-0-preview-3-to-5-20261210"
+      ]
+    },
+    {
+      "id": "openai-gpt-6-3-astra-20261212",
+      "entity_ids": [
+        "openai",
+        "codex"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability",
+        "api",
+        "availability"
+      ],
+      "title_zh": "OpenAI 发布 GPT-6.3 Astra：原生音视频感知与持久推理模式，Plus/Pro/Business 用量翻三倍",
+      "summary_zh": "OpenAI 正式推出新一代旗舰推理模型 GPT-6.3 Astra，面向软件工程、视觉设计与专业工作场景，首次支持直接感知画面运动与声音并联合处理视频帧，同时强化前端布局与排版能力，并在 Persistent 持久模式下支持单次请求持续运行超过一天。该模型即日起在 ChatGPT Work 与 Codex 向 Plus、Pro、Business、Enterprise 及 Edu 用户推送，其中 Plus、Pro 与 Business 套餐可用量较同档位的 GPT-6.2 Astra 提升至 3 倍；API 端 gpt-6.3-astra 保持与 GPT-6.2 Astra 相同的标准单价。",
+      "key_points_zh": [
+        "首次直接感知运动与声音，能把语气变化或画外音与屏幕画面关联分析，通过视频帧联合处理降低 token 消耗，并明显提升视频与动画创作编辑能力。",
+        "据 OpenAI 披露，在 Terminal-Bench 4.1 评测上得分高于 Gemini 4 Neon、Opus 5.5 与 Fable 5.2，且单任务预估成本为 Opus 的三分之一（另有视频简介称较竞品单任务成本降幅最高达 91%）。",
+        "新增 Persistent 持久推理模式可围绕单次请求持续探索与实验超一天；前端界面布局、间距与排版能力进一步增强。",
+        "即日起向 ChatGPT Work 与 Codex 付费套餐（Plus/Pro/Business/Enterprise/Edu）推送，Plus/Pro/Business 用量较 GPT-6.2 Astra 提升至 3 倍；API（gpt-6.3-astra）与 Responses / Agents API 维持 GPT-6.2 Astra 同等标准定价。"
+      ],
+      "importance_reason_zh": "OpenAI 新一代主力推理与编程模型发布，带来原生音视频理解、持久推理模式与订阅端 3 倍用量提升。",
+      "title_en": "OpenAI Launches GPT-6.3 Astra with Native Audio-Video Perception, Persistent Mode, and 3x Plan Usage",
+      "summary_en": "OpenAI introduced GPT-6.3 Astra, its new flagship model for coding, visual design, and professional work. For the first time, Astra perceives motion and sound directly by processing video frames alongside audio, improves frontend layouts, and adds a Persistent mode that can work on a single request for over a day. Rolling out to Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex, it offers 3x the usage of GPT-6.2 Astra on Plus, Pro, and Business, while gpt-6.3-astra keeps GPT-6.2 Astra's standard API pricing.",
+      "key_points_en": [
+        "Perceives motion and sound directly, connecting tone shifts or off-camera audio to on-screen events while processing video frames together for faster, lower-token analysis and stronger video/animation editing.",
+        "OpenAI reports higher Terminal-Bench 4.1 scores than Gemini 4 Neon, Opus 5.5, and Fable 5.2 at one-third of Opus's estimated per-task cost (with video metadata noting up to 91% lower task cost vs. competing models).",
+        "Adds Persistent mode to spend over a day iterating on a single request, alongside cleaner frontend layouts, spacing, and typography.",
+        "Rolling out in ChatGPT Work and Codex for Plus, Pro, Business, Enterprise, and Edu users with 3x usage vs. GPT-6.2 Astra on Plus/Pro/Business; API model gpt-6.3-astra keeps the same standard pricing as GPT-6.2 Astra."
+      ],
+      "importance_reason_en": "Major flagship release introducing native audio-video reasoning, day-long persistent execution, and 3x subscription usage.",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:46:57+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "collected_at": "2026-12-13T07:46:57+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-x",
+          "content_id": "https://x.com/OpenAI/status/2131466959531442389",
+          "url": "https://x.com/OpenAI/status/2131466959531442389",
+          "collected_at": "2026-12-13T08:01:01+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "openai-youtube",
+          "content_id": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+          "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+          "collected_at": "2026-12-13T08:11:07+00:00",
+          "material_scope": "metadata_only"
+        },
+        {
+          "source_id": "openai-youtube",
+          "content_id": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+          "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+          "collected_at": "2026-12-13T08:11:07+00:00",
+          "material_scope": "metadata_only"
+        },
+        {
+          "source_id": "openai-youtube",
+          "content_id": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+          "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+          "collected_at": "2026-12-13T08:11:07+00:00",
+          "material_scope": "metadata_only"
+        },
+        {
+          "source_id": "openai-youtube",
+          "content_id": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+          "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+          "collected_at": "2026-12-13T08:11:07+00:00",
+          "material_scope": "metadata_only"
+        },
+        {
+          "source_id": "openai-youtube",
+          "content_id": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+          "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+          "collected_at": "2026-12-13T08:11:07+00:00",
+          "material_scope": "metadata_only"
+        },
+        {
+          "source_id": "openai-youtube",
+          "content_id": "https://www.youtube.com/watch?v=jgPRijtENYI",
+          "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+          "collected_at": "2026-12-13T08:11:07+00:00",
+          "material_scope": "metadata_only"
+        }
+      ],
+      "related_event_ids": [
+        "copilot-gpt-6-3-astra-20261212",
+        "b-ai-gpt-6-3-astra-20261212",
+        "tibo-gpt-6-3-astra-pro-100-codes-20261213"
+      ]
+    },
+    {
+      "id": "zcode-weekend-glm-5-4-tokens-20261211",
+      "entity_ids": [
+        "zcode",
+        "zhipu"
+      ],
+      "kind": "update",
+      "topics": [
+        "pricing",
+        "availability"
+      ],
+      "title_zh": "ZCode 开启周末双轮福利：每轮可领 1 亿 GLM-5.4 免费额度（限量领完即止）",
+      "summary_zh": "ZCode 宣布于本周末开放两轮限时免费额度领取：分别为 UTC 时间 12 月 11 日 13:00（北京时间 21:00）与 12 月 12 日 16:00（北京时间 12 月 13 日 00:00），每次成功领取可得 1 亿 GLM-5.4 tokens，可在 UTC 12 月 11 日 15:00 至 12 月 14 日 01:00 期间通过 Start Plan 提供商使用，每账号限领一次。",
+      "key_points_zh": [
+        "两轮领取起点为 Dec 11 13:00 UTC 与 Dec 12 16:00 UTC，限量供应领完即止。",
+        "需升级至新版 ZCode 从应用内弹窗领取并切换至 Start Plan 提供商使用。"
+      ],
+      "importance_reason_zh": "ZCode 本周末大额旗舰模型免费 token 限时发放活动。",
+      "title_en": "ZCode Runs Two Weekend Drops of 100M Free GLM-5.4 Tokens",
+      "summary_en": "ZCode announced two weekend token drops—claiming at Dec 11 13:00 UTC and Dec 12 16:00 UTC while supplies last—offering 100M GLM-5.4 tokens per claim for use between Dec 11 15:00 UTC and Dec 14 01:00 UTC via the Start Plan provider (one per account).",
+      "key_points_en": [
+        "Two claim drops on Dec 11 (13:00 UTC) and Dec 12 (16:00 UTC), while supplies last.",
+        "Requires updating ZCode, claiming from the in-app pop-up, and switching to the Start Plan provider."
+      ],
+      "importance_reason_en": "Limited-supply free GLM-5.4 token allowance in ZCode for the Dec 11–14 weekend.",
+      "published_at": "2026-12-11T18:49:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:02+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "zcode-x",
+          "content_id": "https://x.com/zcode_ai/status/2131340573563081076",
+          "url": "https://x.com/zcode_ai/status/2131340573563081076",
+          "collected_at": "2026-12-13T08:01:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-cli-1-0-125-20261211",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "GitHub Copilot CLI 1.0.125 正式发布：支持 ACP 轮中追问、无交互会话列表与只读 Shell 审批收紧",
+      "summary_zh": "GitHub Copilot CLI 1.0.125 合并 1.0.125-2 至 1.0.125-5 更新正式发布：支持 ACP 客户端在当前轮次运行期间发送追问而不取消或重启会话；新增 `copilot sessions list --json` 命令行查询；macOS 沙箱支持按前缀放行 Mach 服务；HydraFusion 后台刷新模型加速后续轮次，并收紧多项 Bash/PowerShell 边界语法的只读自动审批。",
+      "key_points_zh": [
+        "ACP 客户端可在执行中直接发送跟进消息，无需中断或重启任务；新增 `copilot sessions list`（支持 `--json`）无交互列出会话。",
+        "在 `/config mcp` 按 `i` 可查看连接器文档与上游端点；HydraFusion 与 HydraFusion Max 后台预刷新模型列表加快续轮启动。",
+        "严格收紧自动只读 Shell 审批（Bash heredoc、case、花括号展开与不安全 PowerShell 调用均须审批），修复 Gemini 复杂 MCP Schema 报 HTTP 400 与回溯后 `/chronicle reindex` 重复记录问题。"
+      ],
+      "importance_reason_zh": "全面提升 Copilot CLI 多轮交互、自动化脚本能力与沙箱/命令审批安全性。",
+      "title_en": "GitHub Copilot CLI 1.0.125 Adds Mid-Turn ACP Follow-Ups, JSON Session Listing, and Stricter Shell Approvals",
+      "summary_en": "GitHub Copilot CLI 1.0.125 consolidates 1.0.125-2 through 1.0.125-5: ACP clients can now send follow-up messages mid-turn without cancelling, `copilot sessions list --json` lists sessions non-interactively, macOS sandboxing supports Mach service prefixes, HydraFusion refreshes model lists in the background, and automatic read-only shell approval is tightened.",
+      "key_points_en": [
+        "Lets ACP clients send mid-turn follow-ups without restarting and adds `copilot sessions list` with `--json` for scripts.",
+        "Adds `i` shortcut in `/config mcp` for connector docs/endpoints and speeds up follow-up turns for HydraFusion and HydraFusion Max.",
+        "Requires permission review for complex Bash/PowerShell constructs and fixes Gemini MCP HTTP 400 schema errors, Claude stream completion delays, and `/chronicle reindex` duplicates."
+      ],
+      "importance_reason_en": "Strengthens Copilot CLI scripting, ACP mid-turn steering, and shell-sandbox security.",
+      "published_at": "2026-12-11T17:38:52Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-2",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-2",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-3",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-3",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-4",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-4",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-5",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-5",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "copilot-releases",
+          "content_id": "https://github.com/github/copilot-cli/releases/tag/v1.0.125",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "b-ai-domestic-model-token-weekly-1204-1210-20261211",
+      "entity_ids": [
+        "b-ai",
+        "deepseek",
+        "zhipu",
+        "tencent",
+        "minimax",
+        "qwen",
+        "moonshot"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "B.AI 发布 12.04–12.10 国产模型 Token 周榜并上线模型优惠排行榜",
+      "summary_zh": "B.AI 公布 12 月 4 日至 12 月 10 日国产模型品牌 Token 调用周榜：DeepSeek 稳居榜首且单周总量暴涨 172.89% 逼近 1T（939.80B）；智谱周用量环比增长 26.45% 升至第二；腾讯混元实现连续 5 周正增长（本周 +39.00%）；MiniMax 请求次数激增 134.67% 升入前五；Qwen、Kimi 与豆包用量全线环比增长。同时 B.AI 上线模型优惠排行榜聚合折扣模型。",
+      "key_points_zh": [
+        "DeepSeek 新增 API 用户环比 +28.85%、周总量 +172.89% 达 939.80B 居首；智谱环比 +26.45% 升至第二。",
+        "腾讯混元连续 5 周正增长（+39.00%），MiniMax 请求次数 +134.67% 跻身前五；B.AI 同步上线 chat.b.ai/leaderboard#discounts 优惠排行榜。"
+      ],
+      "importance_reason_zh": "反映主流国产模型 API 调用趋势并新增聚合折扣入口。",
+      "title_en": "B.AI Releases Dec 4–10 Domestic Model Token Leaderboard and Discount Rankings",
+      "summary_en": "B.AI published its Dec 4–10 Chinese model token leaderboard: DeepSeek stayed #1 with weekly volume surging 172.89% to 939.80B tokens (+28.85% new API users), Zhipu rose to #2 (+26.45% WoW), Tencent Hunyuan posted five straight weeks of growth (+39.00%), and MiniMax entered the top 5 (+134.67% requests), while Qwen, Kimi, and ByteDance Seed also grew. B.AI also launched a model discount leaderboard.",
+      "key_points_en": [
+        "DeepSeek led at 939.80B weekly tokens (+172.89% WoW), followed by Zhipu at #2 (+26.45% WoW).",
+        "Hunyuan grew 39.00% for a fifth straight week and MiniMax jumped 134.67% in requests into the top 5; discount leaderboard launched at chat.b.ai/leaderboard#discounts."
+      ],
+      "importance_reason_en": "Weekly API demand snapshot across Chinese model providers and a new discount discovery page.",
+      "published_at": "2026-12-11T16:11:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:02+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "b-ai-x",
+          "content_id": "https://x.com/BAI_AGI/status/2131300763137933768",
+          "url": "https://x.com/BAI_AGI/status/2131300763137933768",
+          "collected_at": "2026-12-13T08:01:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-deepmind-canos-grid-congestion-20261211",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability"
+      ],
+      "title_zh": "Google DeepMind 推出电网阻塞优化模型 CANOS-PST 与 CANOS-Switch，实现毫秒级潮流与拓扑重路由",
+      "summary_zh": "Google DeepMind 推出两款电力网络机器学习模型 CANOS-PST 与 CANOS-Switch，在真实电网仿真中可在毫秒级找到潮流调节（移相变压器）与变电站拓扑开关切换方案，大幅快于传统交流潮流优化器，从而避免高昂的发电侧临时调减成本。",
+      "key_points_zh": [
+        "针对电网部分线路过载而相邻线路尚有余量的阻塞痛点，CANOS-PST 与 CANOS-Switch 分别优化移相变压器潮流控制与网架拓扑开关切换。",
+        "据文章引用数据，美国 2025 年电网阻塞成本超 170 亿美元、欧洲 2024 年约 89 亿欧元，新模型在毫秒级得出重路由方案。"
+      ],
+      "importance_reason_zh": "AI 科学计算在能源基础设施实时调度上的重要工程突破。",
+      "title_en": "Google DeepMind Introduces CANOS-PST and CANOS-Switch for Millisecond Power Grid Congestion Relief",
+      "summary_en": "Google DeepMind introduced two machine learning models—CANOS-PST for phase-shifting transformer power flow control and CANOS-Switch for substation topology switching—that compute congestion-relief routing options in milliseconds on realistic grid simulations, orders of magnitude faster than traditional AC optimizers.",
+      "key_points_en": [
+        "Targets grid bottlenecks where overloaded lines force costly generation adjustments despite headroom on neighboring lines.",
+        "Demonstrates millisecond-scale routing decisions across both power flow control and topology optimization."
+      ],
+      "importance_reason_en": "Applies ML models to real-time power grid routing, a major bottleneck for energy infrastructure.",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:52:25+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-official",
+          "content_id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "collected_at": "2026-12-13T07:52:25+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "hermes-v1-0-1-v1-0-2-20261211",
+      "entity_ids": [
+        "hermes"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Hermes Agent v1.0.1 / v1.0.2 连续发布：补齐全平台桌面安装包并引入纯 MCP 安装与按需 llama.cpp",
+      "summary_zh": "NousResearch 连续发布 Hermes Agent v1.0.1 与 v1.0.2，在 v1.0.2 中补齐 macOS、Windows 与 Linux AppImage 桌面安装包，汇总千余次提交改进，涵盖跨桌面/TUI/CLI 的纯 MCP 安装管理、插件能力授权审查、ChatGPT 接入通道、`llama.cpp` 引擎按需安装、Stable/Canary/Main 更新通道切换及导入回滚安全。",
+      "key_points_zh": [
+        "v1.0.2 补齐全平台桌面安装包与 CLI/Docker/Store 版本对齐，并修复桌面端切换对话闪烁、实时听写字幕遮挡及 Portal Simple 控件不可达问题。",
+        "引入统一状态管理的纯 MCP 安装/禁用/卸载、插件安装能力同意审查、统一 Settings › Models 面板与 ChatGPT 连接支持。",
+        "`llama.cpp` 引擎改为按需安装而非打入桌面大包；`hermes import` 严格限制外部路径恢复范围并为 `--keep-host` 保留精确撤销点。"
+      ],
+      "importance_reason_zh": "Hermes Agent v1.0 稳定线连续补齐跨平台桌面包与 MCP/插件权限安全底座。",
+      "title_en": "Hermes Agent v1.0.1 and v1.0.2 Ship Cross-Platform Desktop Builds, Plain MCP Installs, and On-Demand llama.cpp",
+      "summary_en": "NousResearch released Hermes Agent v1.0.1 and v1.0.2, delivering matching macOS, Windows, and Linux AppImage desktop builds in v1.0.2 alongside plain MCP install/disable/remove management across Desktop, TUI, and CLI, plugin capability consent review, Stable/Canary/Main update-channel switching, ChatGPT connection support, and on-demand llama.cpp engine installation.",
+      "key_points_en": [
+        "v1.0.2 brings desktop builds up to parity with CLI/Docker/Store and fixes desktop chat-switch flickering and dictation transcript layout.",
+        "Adds unified plain MCP management, plugin capability consent prompts, a unified Settings › Models panel, and ChatGPT Connections.",
+        "Installs `llama.cpp` engines on demand instead of bundling them, and adds path-scoped restore and undo checkpoints to `hermes import`."
+      ],
+      "importance_reason_en": "Delivers cross-platform desktop binaries and key MCP, security, and packaging improvements.",
+      "published_at": "2026-12-11T08:05:57Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "hermes-releases",
+          "content_id": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "demis-hassabis-nano-banana-3-hidden-text-20261211",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "opinion",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "Demis Hassabis 点赞社区用 Nano Banana 3 实现的场景隐藏文字生成效果",
+      "summary_zh": "Demis Hassabis 转发开发者 @fofrAI 展示 Nano Banana 3 在建筑场景图像中巧妙隐藏“nano banana”文字的提示词与生成效果，评价称“太惊艳了，非常酷”。",
+      "key_points_zh": [
+        "引用社区对 Nano Banana 3 的隐写排版（hidden text in a scene）能力实测并给予肯定。"
+      ],
+      "importance_reason_zh": "负责人对近期发布图像模型 Nano Banana 3 社区创意能力的直接背书。",
+      "title_en": "Demis Hassabis Highlights Community Hidden-Text Generation with Nano Banana 3",
+      "summary_en": "Demis Hassabis quoted developer @fofrAI's demonstration of Nano Banana 3 embedding hidden 'nano banana' text into architectural scenes, calling the capability 'amazing' and 'so cool.'",
+      "key_points_en": [
+        "Endorses a community prompt demonstration showcasing Nano Banana 3's precise hidden-text visual integration."
+      ],
+      "importance_reason_en": "Executive spotlight on Nano Banana 3's fine-grained visual text integration.",
+      "published_at": "2026-12-11T05:54:00+08:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T08:01:02+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "demis-hassabis-x",
+          "content_id": "https://x.com/demishassabis/status/2131145670371270857",
+          "url": "https://x.com/demishassabis/status/2131145670371270857",
+          "collected_at": "2026-12-13T08:01:02+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kimi-code-cli-2-11-0-canary-20261211",
+      "entity_ids": [
+        "kimi-code",
+        "moonshot"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature"
+      ],
+      "title_zh": "Kimi Code CLI 2.11.0-canary 发布：kap-server 新增技能列表与开关路由",
+      "summary_zh": "Moonshot 发布 Kimi Code CLI `2.11.0-canary.20261211020145-b2bed32` 预览构建，为 `kap-server` 新增技能（skill）列表与启停开关路由（#6236），并补充工作区创建重试边界测试与端到端覆盖率统计修复。",
+      "key_points_zh": [
+        "在 `kap-server` 中新增 skill 列表查询与开关切换路由（#6236）。",
+        "补充工作区创建重试及工具结果边界测试（#6249）与 E2E 用例覆盖评分修复（#6255）。"
+      ],
+      "importance_reason_zh": "为 Kimi Code CLI 服务端提供动态技能管理路由能力（Canary 预览）。",
+      "title_en": "Kimi Code CLI 2.11.0-canary Adds kap-server Skill List and Toggle Routes",
+      "summary_en": "Moonshot published Kimi Code CLI `2.11.0-canary.20261211020145-b2bed32`, adding skill list and toggle routes to `kap-server` (#6236) alongside workspace-creation retry tests and CI E2E coverage fixes.",
+      "key_points_en": [
+        "Adds skill list and toggle HTTP routes to `kap-server` (#6236).",
+        "Adds boundary tests for workspace creation retries (#6249) and fixes CI E2E coverage scoring (#6255)."
+      ],
+      "importance_reason_en": "Preview update introducing programmatic skill management endpoints in Kimi Code CLI's server.",
+      "published_at": "2026-12-11T02:19:10Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:20+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "kimi-code-releases",
+          "content_id": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261211020145-b2bed32",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261211020145-b2bed32",
+          "collected_at": "2026-12-13T07:47:20+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "codex-0-177-0-20261211",
+      "entity_ids": [
+        "codex",
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "OpenAI Codex CLI 0.177.0 发布：支持 `/plugins` 搜索插件、Vim 数字计数与托管网关 OTel 导出",
+      "summary_zh": "OpenAI 发布 Codex 0.177.0，支持在 Cloud 中通过 `/plugins` 搜索并用自动补全引用已安装的 ChatGPT 插件；在对话、侧栏对话与 Command Center 任务间切换时保留实时输出与输入状态；增强 Vim 模式（如 `3w`、`2dd` 与 `P`/`X`/`S`）；支持在 Dot 对话查看自动化审阅卡片并通过托管网关导出 OpenTelemetry 信号。",
+      "key_points_zh": [
+        "支持在 Cloud 用 `/plugins` 检索 ChatGPT 插件并自动补全引用；切换对话或 Command Center 任务不再丢失流式输出与编辑器草稿。",
+        "Vim 模式新增数字计数与新快捷键，Dot 对话支持展示自动化审查卡片与任务状态，并支持复用凭据经托管网关导出 OTel 遥测。",
+        "修复自动压缩期间 steering 指令未送达、Hook 脚本泄露敏感参数至模型元数据等隐患，并将项目指令加载超时放宽至 5 分钟。"
+      ],
+      "importance_reason_zh": "强化 Codex 插件联动、多任务切换体验与安全/可观测性。",
+      "title_en": "OpenAI Codex CLI 0.177.0 Adds /plugins Cloud Search, Vim Counts, and Managed-Gateway OTel Export",
+      "summary_en": "Codex 0.177.0 adds `/plugins` search and autocomplete mentions for installed ChatGPT plugins in Cloud, preserves live output and editor state across conversations and Command Center tasks, introduces Vim numeric counts (`3w`, `2dd`) and `P`/`X`/`S` bindings, surfaces automation review cards in Dot conversations, and exports OpenTelemetry signals through managed gateways.",
+      "key_points_en": [
+        "Adds `/plugins` search and mentions in Cloud and keeps live output and editor state intact when switching conversations or tasks.",
+        "Expands Vim navigation/editing bindings, brings automation review cards into Dot conversations, and routes OTel exports via managed gateways.",
+        "Fixes steering delivery during compaction, prevents hook shell/patch argument leaks into model metadata, and extends project-instruction load timeout to five minutes."
+      ],
+      "importance_reason_en": "Improves Codex Cloud plugin discovery, multi-task state preservation, and telemetry/security hardening.",
+      "published_at": "2026-12-11T00:33:58Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:10+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "codex-releases",
+          "content_id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+          "collected_at": "2026-12-13T07:47:10+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "siliconflow-xingchengsr-v1-0-sunset-20261211",
+      "entity_ids": [
+        "siliconflow"
+      ],
+      "kind": "update",
+      "topics": [
+        "availability"
+      ],
+      "title_zh": "硅基流动公告：XingChenAGI/XingChenGSR-V1.0 将于 12 月 25 日下线",
+      "summary_zh": "硅基流动发布模型服务调整公告，宣布为优化资源配置，将于 2026 年 12 月 25 日（周五）下线语音模型 `XingChenAGI/XingChenGSR-V1.0`，建议仍在使用的开发者尽快迁移至其他可用模型。",
+      "key_points_zh": [
+        "下线模型为 `XingChenAGI/XingChenGSR-V1.0`，计划停服日期为 2026-12-25。",
+        "该模型同时已从原 12-07 公告的 12-14 转付费名单中移出。"
+      ],
+      "importance_reason_zh": "明确标注平台模型下线日期与迁移提醒。",
+      "title_en": "SiliconFlow Announces Dec 25 Retirement of XingChenAGI/XingChenGSR-V1.0",
+      "summary_en": "SiliconFlow announced that `XingChenAGI/XingChenGSR-V1.0` will be retired on Friday, December 25, 2026 to optimize resource allocation, advising active users to migrate to other models.",
+      "key_points_en": [
+        "Retires `XingChenAGI/XingChenGSR-V1.0` on 2026-12-25.",
+        "Separately removed from the Dec 14 paid-billing transition list announced on Dec 7."
+      ],
+      "importance_reason_en": "Scheduled model retirement notice requiring user migration.",
+      "published_at": "2026-12-11",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-13T07:52:26+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "siliconflow-updates",
+          "content_id": "https://docs.siliconflow.cn/docs/release-notes/overview#模型服务调整xingchengsr-v10-模型将下线",
+          "url": "https://docs.siliconflow.cn/docs/release-notes/overview#模型服务调整xingchengsr-v10-模型将下线",
+          "collected_at": "2026-12-13T07:52:26+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "siliconflow-xingchen-asr-billing-20261207"
+      ]
+    },
+    {
+      "id": "qoder-0-6-9-20261211",
+      "entity_ids": [
+        "qoder"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Qoder 0.6.9 发布：自定义团队模型参数变更自动生效并支持弹窗内重试加载",
+      "summary_zh": "Qoder 发布 0.6.9 更新，优化团队与自定义模型管理体验：已添加团队模型的名称与可用上下文长度变更现可自动生效，无需手动确认；若团队模型列表加载失败，支持在当前弹窗内直接重试，并修复主屏 `@` 菜单闪烁及语言标签错误问题。",
+      "key_points_zh": [
+        "团队自定义模型的名称与上下文长度变更现可自动同步生效，加载失败支持原弹窗重试同时保留本地个人配置。",
+        "修复后台刷新期间主屏输入框 `@` 菜单闪烁回跳问题，以及添加自定义模型时“Cloud connection”标签语言错位问题。"
+      ],
+      "importance_reason_zh": "完善 Qoder 团队自定义模型管理与界面稳定性。",
+      "title_en": "Qoder 0.6.9 Released with Automatic Team Model Updates and In-Dialog Retry",
+      "summary_en": "Qoder 0.6.9 rolled out improvements to custom team model management—automatically applying updates to model names and context lengths without manual confirmation and letting users retry failed team model list fetches in-place—alongside fixes for `@` menu flickering and localization.",
+      "key_points_en": [
+        "Changes to custom team model names and context lengths apply automatically; failed team list fetches can be retried in the same dialog without losing settings.",
+        "Fixes `@` menu flickering during background refreshes and an incorrect-language 'Cloud connection' label."
+      ],
+      "importance_reason_en": "Improves enterprise team-model synchronization and UI reliability in Qoder.",
+      "published_at": "2026-12-11",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-13T07:52:25+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "qoder-official",
+          "content_id": "https://docs.qoder.com/release-notes/qoder#december-11-2026::0.6.9",
+          "url": "https://docs.qoder.com/release-notes/qoder#december-11-2026",
+          "collected_at": "2026-12-13T07:52:25+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-ide-1-7-25-20261211",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Kiro IDE 1.7.25 发布：应用内提交反馈、导入前记忆审查与递归删除安全检查",
+      "summary_zh": "Kiro IDE 发布 1.7.25 更新，新增应用内 Give Feedback 反馈表单与导入记忆前的审查确认步骤；当始终生效的 steering 规则过大时发出提醒；解释“Approve for me”将操作交还人工审批的原因，并在执行递归删除命令前进行安全校验。",
+      "key_points_zh": [
+        "新增内置 Give Feedback 表单与记忆导入前置审查步骤，便于筛选和控制导入内容。",
+        "增加 always-included steering 体积过大提示、“Approve for me”回退原因说明以及递归删除前安全检查。"
+      ],
+      "importance_reason_zh": "增强 Kiro IDE 记忆导入控制与危险文件删除防护。",
+      "title_en": "Kiro IDE 1.7.25 Adds In-App Feedback, Memory Import Review, and Recursive Delete Checks",
+      "summary_en": "Kiro IDE 1.7.25 added an in-app Give Feedback form, a pre-import review step for memories, warnings when always-included steering files are too large, explanations when 'Approve for me' hands actions back, and pre-execution checks for recursive deletes.",
+      "key_points_en": [
+        "Adds a Give Feedback form and a review step before importing memories.",
+        "Warns on oversized always-included steering, explains 'Approve for me' handbacks, and checks recursive deletes before execution."
+      ],
+      "importance_reason_en": "Improves memory governance, context hygiene, and destructive-action safety in Kiro IDE.",
+      "published_at": "2026-12-11",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/ide/1-7-25",
+          "url": "https://kiro.dev/changelog/ide/1-7-25",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-2-1-345-20261210",
+      "entity_ids": [
+        "claude-code",
+        "anthropic"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "Claude Code 2.1.345 发布：支持恢复失败工作流、自动规避密码分析模型护栏与企业身份登录",
+      "summary_zh": "Anthropic 发布 Claude Code 2.1.345，支持在 `/workflows` 按 `p` 恢复失败或中断的工作流；当消息触发密码分析安全护栏时自动将 Fable 5.2 切换至 Fable 5.1、Opus 5.5 切换至 Opus 5；为企业管理控制台新增 Vertex AI Workforce Identity 与 Foundry Microsoft Entra ID `/login` 支持；将 `/release-notes` 更名为 `/changelog`，并调整 auto 模式与自托管 runner 的多项安全与破坏性规则。",
+      "key_points_zh": [
+        "新增 `/workflows` 断点恢复（按 `p` 跳过已完成子智能体）、全屏 Shift-click 选区及 Fast 模式额度消耗启动提醒。",
+        "触发密码分析安全标志时自动降级切换模型（Fable 5.2→5.1、Opus 5.5→Opus 5）；支持 Workforce Identity（Vertex AI）与 Microsoft Entra ID（Foundry）登录。",
+        "OpenTelemetry 新增 `canonical_model`、单次请求成本与上下文大小；`/release-notes` 更名为 `/changelog`；auto 模式不再绕过沙箱 Bash 检查或采信技能/命令 Hook 审批，非法托管沙箱配置不再被静默忽略。"
+      ],
+      "importance_reason_zh": "带来工作流断点恢复、企业联邦登录、密码分析自动切模与重要的沙箱/auto 权限收紧变更。",
+      "title_en": "Claude Code 2.1.345 Adds Workflow Resume, Safeguard Model Fallback, and Workforce Identity / Entra ID Login",
+      "summary_en": "Anthropic released Claude Code 2.1.345, letting users resume failed or stopped workflows via `p` in `/workflows`, automatically switching Fable 5.2→5.1 or Opus 5.5→Opus 5 when messages trip cryptanalysis safeguards, adding Workforce Identity and Microsoft Entra ID `/login`, renaming `/release-notes` to `/changelog`, and tightening auto mode and managed sandbox/runner policies.",
+      "key_points_en": [
+        "Adds `/workflows` resume (`p`), fullscreen Shift-click text selection, VS Code recent-terminal/tab inspection tools, and Remote Control Fast mode menu toggles.",
+        "Automatically falls back from Fable 5.2 to 5.1 and Opus 5.5 to Opus 5 on cryptanalysis safeguard flags; adds Vertex Workforce Identity and Foundry Entra ID sign-in.",
+        "Adds `canonical_model` and cost/context metrics to OTel; tightens auto mode against sandboxed Bash and skill/agent hooks, and enforces stricter validation on managed sandbox and runner settings."
+      ],
+      "importance_reason_en": "Substantial update introducing workflow resumability, enterprise SSO, safeguard routing, and breaking security tightenings.",
+      "published_at": "2026-12-10T22:11:56+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "claude-code-changelog",
+          "content_id": "https://code.claude.com/docs/en/changelog#2-1-345",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-345",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "pi-1-9-1-20261210",
+      "entity_ids": [
+        "pi"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "pricing",
+        "critical_fix"
+      ],
+      "title_zh": "Pi Agent Harness v1.9.1 发布：上线 Radius 会员体系（默认 DeepSeek V4.1 Flash）",
+      "summary_zh": "Pi 发布 v1.9.1，正式上线 Radius 会员服务（从推理接入起步扩展 Pi 生态，默认模型切换为 `deepseek-v4.1-flash` 并退役原 `balanced` 虚拟模型）；系统提示词现在显式标注当前模型名称以避免模型切换后（如 Qwen4 35B A3B）跳过推理，同时修复导出费用统计遗漏、长文本 CJK 渲染慢与 Windows 下 MCP 子进程残留问题。",
+      "key_points_zh": [
+        "推出 Radius 会员体系扩展 Pi 能力，Radius 默认模型设为 `deepseek-v4.1-flash` 并下线 `balanced` 虚拟模型。",
+        "系统提示词动态加入当前模型名称段，修复 Qwen4 35B A3B 在切模后约半数轮次跳过思考的问题；修复 `/export` 与 `--export` 统计补全工具结果和缓存预热成本。"
+      ],
+      "importance_reason_zh": "Pi 推出官方 Radius 会员推理入口并修复多模型切换思考丢失及 MCP 进程回收问题。",
+      "title_en": "Pi Agent Harness v1.9.1 Ships Radius Memberships Defaulting to DeepSeek V4.1 Flash",
+      "summary_en": "Pi v1.9.1 launched Radius memberships extending Pi with Inference (defaulting to `deepseek-v4.1-flash` while retiring the balanced virtual model), dynamically named the active model in the system prompt so switched models such as Qwen4 35B A3B retain reasoning, and fixed export usage accounting, long-transcript CJK rendering, and lingering Windows MCP child processes.",
+      "key_points_en": [
+        "Launches Radius memberships starting with Inference, defaulting to `deepseek-v4.1-flash` and retiring the balanced virtual model.",
+        "Includes active model names in system prompts across switches, aligns `/export` usage accounting with `/session`, and speeds up CJK/box-drawing transcript redraws."
+      ],
+      "importance_reason_en": "Introduces Pi's Radius inference membership alongside key rendering, accounting, and MCP shutdown fixes.",
+      "published_at": "2026-12-10T21:52:39Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "pi-releases",
+          "content_id": "https://github.com/earendil-works/pi/releases/tag/v1.9.1",
+          "url": "https://github.com/earendil-works/pi/releases/tag/v1.9.1",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "codex-0-176-0-20261210",
+      "entity_ids": [
+        "codex",
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility",
+        "critical_fix"
+      ],
+      "title_zh": "OpenAI Codex CLI 0.176.0 发布：恢复人工默认审批、归档会话搜索恢复与多图粘贴",
+      "summary_zh": "OpenAI 发布 Codex 0.176.0，将审批请求默认恢复为直接发送给用户（仍可通过 approvals_reviewer 启用自动审阅），新增在 Agents 概览中搜索并按 R 键恢复已归档对话、一次性粘贴多张图片、动态调整推理强度与子智能体上限、终端重开恢复本地对话，以及 `codex exec --json` 报告消息阶段与子智能体事件。",
+      "key_points_zh": [
+        "审批请求默认直达用户确认，同时保留 `approvals_reviewer` 自动审查配置选项。",
+        "Agents 概览支持检索已归档对话并按 R 键恢复；支持多图同时粘贴及在记录分页器中看图；终端恢复支持重开本地 Codex 会话。",
+        "修复并发切换线程丢失流式输出、Cloud 会话重连与旧版 MCP 服务器拒绝探测握手等连接稳定性问题。"
+      ],
+      "importance_reason_zh": "调整 Codex 默认安全审批链路并增强多会话检索、恢复与并发稳定性。",
+      "title_en": "OpenAI Codex CLI 0.176.0 Restores Direct Approval Prompts by Default and Adds Archived Chat Search",
+      "summary_en": "OpenAI released Codex 0.176.0, routing approval requests directly to users by default (with automatic review still available via approvals_reviewer), adding search and restore (R) for archived chats in the Agents overview, multi-image pasting, live config_tools overrides, terminal session restore, and message-phase/subagent JSON events in codex exec.",
+      "key_points_en": [
+        "Approval requests go directly to the user by default, while `approvals_reviewer` retains optional automatic review.",
+        "Adds search and R-key restoration for archived chats, multi-image pasting with transcript image viewing, and terminal restoration of local Codex conversations.",
+        "Fixes streaming drops on thread switching, Cloud session reconnection recovery, and fallback connections for legacy MCP servers."
+      ],
+      "importance_reason_en": "Resets default Codex approval safety behavior and improves archived session recovery and streaming reliability.",
+      "published_at": "2026-12-10T19:55:03Z",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:10+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "codex-releases",
+          "content_id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+          "collected_at": "2026-12-13T07:47:10+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-programmatic-tool-calling-preview-20261210",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "GitHub Copilot 公测编程式工具调用（Programmatic tool calling）：受限 JS 本地编排多步调用",
+      "summary_zh": "GitHub Copilot 在 CLI (v1.0.123+)、App (v1.7.0+)、VS Code (v1.150.0+) 与 SDK (v2.0.11+) 公测推出编程式工具调用（默认关闭），允许模型编写短 JavaScript 代码经 run_program 工具在本地受限环境中串联工具调用、循环处理与过滤大输出，减少模型往返并降低 token 消耗。",
+      "key_points_zh": [
+        "脚本运行于 Copilot 内置受限 JS 环境，无法直接绕过既有工具访问文件系统、网络或 Shell，每次调用仍严格遵循既有权限提示、钩子与沙箱规则。",
+        "面向全部 Copilot 套餐开放公测（Business 与 Enterprise 受组织策略控制），需用户手动在设置或 `/settings programmaticToolCalling on` 中开启。"
+      ],
+      "importance_reason_zh": "以受限本地代码编排取代逐轮模型交互，显著降低多步 Agent 工具调用延迟与上下文消耗。",
+      "title_en": "Programmatic Tool Calling Enters Public Preview Across GitHub Copilot",
+      "summary_en": "GitHub Copilot introduced opt-in programmatic tool calling in public preview across Copilot CLI (v1.0.123+), the Copilot app (v1.7.0+), VS Code (v1.150.0+), and the Copilot SDK (v2.0.11+). Models can emit short JavaScript programs executed via run_program to chain calls, loop, and filter large outputs locally before returning final results.",
+      "key_points_en": [
+        "Programs run in a restricted JS runtime without direct filesystem, network, or shell access outside Copilot's existing tools, preserving normal permission prompts, hooks, and sandbox policies.",
+        "Available opt-in across all Copilot plans during preview (subject to org policies on Business and Enterprise)."
+      ],
+      "importance_reason_en": "Reduces model round trips, context bloat, and token spend in multi-step Copilot tool workflows.",
+      "published_at": "2026-12-10T19:34:24+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:20+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+          "collected_at": "2026-12-13T07:47:20+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "github-desktop-4-0-copilot-commits-20261210",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "availability"
+      ],
+      "title_zh": "GitHub Desktop 4.0 发布：全套餐开放 Copilot 辅助自动拆分提交与多账号提交身份隔离",
+      "summary_zh": "GitHub Desktop 4.0 正式上线两项主要更新：面向所有 Copilot 套餐用户开放 Copilot-assisted commits，可由 Copilot 将选中改动规划、拆分为多个聚焦提交并生成提交信息；同时为每个已登录账号配置独立的提交姓名与邮箱，自动跟随仓库关联账号生效。",
+      "key_points_zh": [
+        "Copilot-assisted commits 可一次性分析选中变更、拆分为多笔独立提交并撰写信息，保留用户对 Git 操作的控制与回退能力。",
+        "Account-aware commit authorship 为个人与工作账号分别绑定提交身份，避免跨库误用邮箱（可选同步至外部 Git 工具）。"
+      ],
+      "importance_reason_zh": "将 Copilot 辅助代码整理拆包引入 GitHub 桌面客户端并解决多账号提交身份混用问题。",
+      "title_en": "GitHub Desktop 4.0 Launches Copilot-Assisted Commits and Account-Aware Authorship",
+      "summary_en": "GitHub Desktop 4.0 launched with two major additions: Copilot-assisted commits across all Copilot plans, letting Copilot plan, split, and generate messages for focused commits from selected changes; and account-aware commit authorship so each repository commits using its assigned account's identity.",
+      "key_points_en": [
+        "Copilot-assisted commits analyze selected changes, split them into focused commits with generated messages, and keep Git control and recovery in the user's hands.",
+        "Each account gets its own commit name and email without altering external Git settings unless opted in."
+      ],
+      "importance_reason_en": "Brings multi-commit AI planning and per-account commit identity management to GitHub Desktop.",
+      "published_at": "2026-12-10T17:56:49+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:20+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+          "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+          "collected_at": "2026-12-13T07:47:20+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "copilot-image-generation-ga-20261210",
+      "entity_ids": [
+        "copilot"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "availability",
+        "pricing"
+      ],
+      "title_zh": "GitHub Copilot 图像生成全面正式上线（基于 GPT Image 2.5 Flare）",
+      "summary_zh": "GitHub 宣布 Copilot 内置图像生成功能正式 GA，面向 Copilot Pro、Pro+、Business 与 Enterprise 用户在 VS Code、Copilot App、Copilot CLI 及 github.com 云端可用。该功能调用 GPT Image 2.5 Flare 在对话中生成并直接保存图片至项目，费用按 AI credits 单独计量。",
+      "key_points_zh": [
+        "使用 GPT Image 2.5 Flare 生成并在同一对话中继续编辑细化图像，支持可选开启可见“Made with AI”水印。",
+        "图像生成独立于当前会话模型单独计费，计入 AI credits 用量。"
+      ],
+      "importance_reason_zh": "Copilot 全端原生集成文生图与图像编辑能力并明确单独计费口径。",
+      "title_en": "Image Generation in GitHub Copilot Reaches General Availability",
+      "summary_en": "GitHub announced general availability of image generation in Copilot for Pro, Pro+, Business, and Enterprise users across VS Code, the Copilot app, Copilot CLI, and github.com. Powered by GPT Image 2.5 Flare, it generates, refines, and saves images directly into projects and bills separately against AI credits.",
+      "key_points_en": [
+        "Uses GPT Image 2.5 Flare with conversational iterative editing and an opt-in visible 'Made with AI' watermark.",
+        "Billed separately from the session's chat model and counted toward AI credits."
+      ],
+      "importance_reason_en": "Brings native project mockup and illustration generation directly into Copilot workflows.",
+      "published_at": "2026-12-10T17:42:01+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:47:20+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "copilot-changelog",
+          "content_id": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+          "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+          "collected_at": "2026-12-13T07:47:20+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
     {
       "id": "b-ai-b2a-economy-agent-payment-rails-20261210",
       "entity_ids": [
@@ -45,6 +1765,46 @@
           "content_id": "https://x.com/BAI_AGI/status/2130959135998906401",
           "url": "https://x.com/BAI_AGI/status/2130959135998906401",
           "collected_at": "2026-12-10T15:09:34+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-deepmind-gemini-transcribe-1-20261210",
+      "entity_ids": [
+        "google"
+      ],
+      "kind": "update",
+      "topics": [
+        "model_release",
+        "capability"
+      ],
+      "title_zh": "Google DeepMind 发布新一代音频转写模型 Gemini Transcribe Live 1 与 Gemini Transcribe 1",
+      "summary_zh": "Google DeepMind 宣布推出采用全新命名体系的音频转写模型 Gemini Transcribe Live 1（面向实时流式语音代理与 8kHz 电话场景）和 Gemini Transcribe 1（面向最长 8 小时音频批处理及 15 分钟内最多 8 说话人分离），两款模型均支持单次传入最多 1,000 个自定义专业词汇进行上下文偏置。",
+      "key_points_zh": [
+        "Gemini Transcribe Live 1 面向实时流式语音智能体与嘈杂电话短语/字母数字识别，在 Voice Arena 流式字错率与实体准确率排名第一、Artificial Analysis 流式字错率达 2.6%。",
+        "Gemini Transcribe 1 支持最长 8 小时音频一次性转写与词级时间戳，在 15 分钟内录音支持最多 8 位说话人分离，Artificial Analysis 非流式字错率降至 2.2%（前代为 2.6%）。",
+        "两款模型均支持最多 1,000 个自定义术语偏置，显著提升医疗药品名、金融代码与法律条文等专有名词拼写准确率。"
+      ],
+      "importance_reason_zh": "Google 推出全新命名体系的一代专用语音转写模型，显著提升长音频、多人分离与热词偏置能力。",
+      "title_en": "Google DeepMind Introduces Gemini Transcribe Live 1 and Gemini Transcribe 1",
+      "summary_en": "Google DeepMind announced Gemini Transcribe Live 1 for real-time streaming voice agents and 8kHz telephony, and Gemini Transcribe 1 for batch transcription up to 8 hours with word-level timestamps and diarization for up to 8 speakers on recordings under 15 minutes. Both support up to 1,000 custom vocabulary terms for contextual biasing.",
+      "key_points_en": [
+        "Gemini Transcribe Live 1 ranks #1 on Voice Arena for streaming WER and entity accuracy and hits 2.6% streaming WER on Artificial Analysis.",
+        "Gemini Transcribe 1 supports up to 8-hour audio files and 8-speaker diarization (<15m recordings), lowering non-streaming WER on Artificial Analysis from 2.6% to 2.2%.",
+        "Both models accept up to 1,000 domain-specific custom terms in a single request."
+      ],
+      "importance_reason_en": "Launches Google's new Gemini Audio naming era with major accuracy and custom-vocabulary gains.",
+      "published_at": "2026-12-10T17:06:40+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:52:25+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-official",
+          "content_id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "collected_at": "2026-12-13T07:52:25+00:00",
           "material_scope": "full_text"
         }
       ]
@@ -119,13 +1879,20 @@
       "published_at": "2026-12-10T13:59:25+00:00",
       "date_precision": "datetime",
       "first_collected_at": "2026-12-10T14:57:35+00:00",
-      "updated_at": "2026-12-10T23:20:00+08:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
       "sources": [
         {
           "source_id": "google-official",
           "content_id": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
           "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
           "collected_at": "2026-12-10T14:57:35+00:00",
+          "material_scope": "full_text"
+        },
+        {
+          "source_id": "demis-hassabis-x",
+          "content_id": "https://x.com/demishassabis/status/2131052223035810213",
+          "url": "https://x.com/demishassabis/status/2131052223035810213",
+          "collected_at": "2026-12-13T08:01:02+00:00",
           "material_scope": "full_text"
         }
       ]
@@ -235,6 +2002,50 @@
           "content_id": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0",
           "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0",
           "collected_at": "2026-12-10T14:41:08+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "openai-cryoanalysisbench-gpt-6-2-astra-20261210",
+      "entity_ids": [
+        "openai"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability"
+      ],
+      "title_zh": "OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench：GPT-6.2 Astra 数小时完成冷冻电镜三维重建",
+      "summary_zh": "OpenAI 宣布与 Ligo Biosciences 合作构建覆盖 100 项冷冻电镜（cryo-EM）任务的基准测试 CryoAnalysisBench，用于评估 AI 从原始显微镜数据重建详细三维分子与原子位置模型的能力。演示中，GPT-6.2 Astra 自编分析软件在数小时内完成了通常需耗时数周的蛋白质三维图谱构建，在部分较简单结构上达到专家水准。",
+      "key_points_zh": [
+        "CryoAnalysisBench 包含 100 项任务，涵盖三维密度图重建到定位单个原子的分子建模。",
+        "GPT-6.2 Astra 可自行编写软件处理原始冷冻电镜图像，在部分简单结构上匹配人类专家结果，加速药物靶点研究。"
+      ],
+      "importance_reason_zh": "展示前沿 AI 自主编写科研软件处理生物结构显微数据的基准与实测成果。",
+      "title_en": "OpenAI and Ligo Biosciences Introduce CryoAnalysisBench as GPT-6.2 Astra Reconstructs Protein Maps in Hours",
+      "summary_en": "OpenAI and Ligo Biosciences introduced CryoAnalysisBench, a 100-task benchmark evaluating AI on reconstructing 3D molecular structures and atomic placements from raw cryo-EM data. In testing, GPT-6.2 Astra wrote its own analysis software to generate 3D protein maps in hours rather than weeks, matching expert results on simpler structures.",
+      "key_points_en": [
+        "CryoAnalysisBench covers 100 tasks from 3D map reconstruction to atomic-level modeling.",
+        "GPT-6.2 Astra autonomously wrote software to process raw cryo-EM images and matched expert performance on simpler molecular structures."
+      ],
+      "importance_reason_en": "New scientific benchmark demonstrating autonomous software generation for structural biology.",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "date_precision": "datetime",
+      "first_collected_at": "2026-12-13T07:46:57+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai-official",
+          "content_id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "collected_at": "2026-12-13T07:46:57+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "openai-x",
+          "content_id": "https://x.com/OpenAI/status/2131129311134650805",
+          "url": "https://x.com/OpenAI/status/2131129311134650805",
+          "collected_at": "2026-12-13T08:01:01+00:00",
           "material_scope": "full_text"
         }
       ]
@@ -589,6 +2400,170 @@
           "url": "https://docs.siliconflow.cn/docs/release-notes/overview#账户安全关于-siliconflowcn-平台-api-key-风险处置及密钥体系升级公告",
           "collected_at": "2026-12-10T14:57:38+00:00",
           "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "google-ax-kubernetes-agent-control-plane-20261210",
+      "entity_ids": [
+        "google",
+        "antigravity"
+      ],
+      "kind": "preview",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "Google 开源 AI Agent 控制平面 AX（v0.4 预览），支持 Antigravity 等智能体从本地一键迁移至 GKE",
+      "summary_zh": "Google 开发者博客发文介绍开源 AI Agent 工作负载控制平面 AX（Agent Executor，v0.4 开发者预览，基于 Agent Substrate）。开发者只需通过 Workspace、Gateway 与 Task 三份声明式 YAML 清单定义智能体文件环境、凭证代注入出口与沙箱任务，即可在本地集群验证后用 `ax promote` 直接迁移到 GKE 集群。",
+      "key_points_zh": [
+        "提供类似 kubectl 的 CLI 与声明式清单，将沙箱内占位符 API 密钥与实际 Secret 隔离，由 Gateway 出口代理自动注入真实密钥并拦截未授权域名。",
+        "文内以 Antigravity CLI（agy）修复测试为例，演示本地 kind 集群与 GKE 1.37.3 集群复用完全一致的清单运行；计划路线图含预算、会话、记忆与共享快照。"
+      ],
+      "importance_reason_zh": "为生产级 AI Agent 提供了从笔记本到本地测试再平滑迁移至 Kubernetes 集群的开源控制平面。",
+      "title_en": "Google Showcases Open-Source AX v0.4 Control Plane to Run AI Agents From Laptop to GKE",
+      "summary_en": "Google Developers Blog detailed AX (Agent Executor) v0.4 developer preview, an open-source control plane built on Agent Substrate. By declaring a Workspace, Gateway (which injects real API keys outside the sandbox), and Task in YAML, teams can run agents such as Antigravity CLI locally and promote the exact same manifests to Google Kubernetes Engine.",
+      "key_points_en": [
+        "Gateway egress proxies keep real credentials (such as GEMINI_API_KEY) in Kubernetes Secrets outside the sandbox and block unlisted domains.",
+        "Demonstrated with Antigravity CLI (agy) running identically on local kind clusters and GKE; roadmap includes budgets, sessions, memory, and shared snapshots."
+      ],
+      "importance_reason_en": "Standardizes portable sandboxing, credential isolation, and Kubernetes promotion for coding agents.",
+      "published_at": "2026-12-10",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-13T08:01:01+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "google-developers-blog",
+          "content_id": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+          "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+          "collected_at": "2026-12-13T08:01:01+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-august-risk-report-updates-20261210",
+      "entity_ids": [
+        "anthropic"
+      ],
+      "kind": "update",
+      "topics": [
+        "capability",
+        "availability"
+      ],
+      "title_zh": "Anthropic 更新 8 月风险报告：AI 自动研发风险调为“不确定”，推迟下代模型预训练至明年 1 月",
+      "summary_zh": "Anthropic 发布对齐与 AI 自动研发（AI R&D）风险评估更新，反映内部最新“Model 7”能力跃升带来的影响：虽然对齐灾难风险仍评为“low”（证据较 8 月“very low”上升），但因安全防御尚不足以抵御顶尖威胁行为者窃取模型权重且已观测到模型端到端自主产生产出级改进，AI 自动研发风险从“low”调整为“uncertain”。为此，Anthropic 将下一代前沿模型预训练推迟至明年 1 月，并试行新前沿模型内部研发 14 天等待期。",
+      "key_points_zh": [
+        "对内部最新“Model 7”评估后，认为能力大幅跃升使准确评估对齐与自主研发风险变得更加困难。",
+        "已观测到部分案例中模型能够端到端自主提出可直接投入生产的改进，故将自动化 AI R&D 风险评定调整为“uncertain”。",
+        "缓解措施包括推迟下一代前沿模型预训练至明年 1 月（加强权重安全与对齐，不满意则继续推迟）、试用高度受限权重保护算力集群、清理 RL 环境防投机取巧（reward hacking），以及在 RL 前与内部部署前引入 RSO 审批评估。"
+      ],
+      "importance_reason_zh": "直接披露前沿模型内部能力跃升对研发节奏与安全护栏的实际影响（延后预训练、收紧算力集群隔离）。",
+      "title_en": "Anthropic Updates Risk Report: Automated AI R&D Risk Moves to 'Uncertain,' Next Frontier Pretraining Delayed to January",
+      "summary_en": "Anthropic published two updates to its August Risk Report reflecting capability gains in its internal 'Model 7.' While misalignment catastrophic risk remains 'low' (up from 'very low' evidence in August), automated AI R&D risk was changed from 'low' to 'uncertain' amid weight-security limitations and cases where models independently built production-grade improvements. Anthropic delayed pretraining for its next frontier model until January and is experimenting with a 14-day waiting period before internal capabilities research.",
+      "key_points_en": [
+        "Following evaluation of internal 'Model 7,' Anthropic notes that substantially stronger capabilities make alignment assessments harder to evaluate with high confidence.",
+        "Reports initial cases where models independently built production-usable improvements end to end, shifting automated AI R&D risk from 'low' to 'uncertain.'",
+        "Mitigations include delaying next-generation frontier pretraining until January for stronger weight security and alignment, deploying highly restricted compute clusters, cleaning RL environments against reward hacking, and requiring RSO sign-off before RL and deployments."
+      ],
+      "importance_reason_en": "Concrete governance disclosure detailing paused frontier pretraining and elevated AI R&D uncertainty.",
+      "published_at": "2026-12-10",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-13T07:52:25+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "anthropic-official",
+          "content_id": "https://www.anthropic.com/news/risk-report-updates",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "collected_at": "2026-12-13T07:52:25+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "devin-windsurf-updates-20261210",
+      "entity_ids": [
+        "devin"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "Devin / Windsurf 更新（12-10）：市场插件默认跟随更新、Computer 支持手柄透传、Devin Review 支持 GitHub 团队审阅",
+      "summary_zh": "Cognition 公布 12 月 10 日 Devin / Windsurf 更新：官方市场插件安装后默认跟随后续更新（可随时锁定版本）；Computer 视图支持最多 4 个游戏手柄输入透传与震动反馈；Devin Review 支持请求或移除 GitHub 团队作为 PR 审阅人及企业级 Autofix 开关；扫描自动化按安全与通用代码扫描拆分为独立触发器。",
+      "key_points_zh": [
+        "市场插件自动跟随更新并支持按需锁定；企业管理员可限定 Bot 分享权限仅限管理员操作。",
+        "Devin Review 新增 GitHub 团队审阅人支持，并在无预设偏好时默认用会话内 Devin Review 面板打开 PR 链接；导出渗透测试报告展示修复与复测状态。",
+        "Slack 与 Microsoft Teams 进一步拉齐消息链接展开与线程回复行为。"
+      ],
+      "importance_reason_zh": "强化 Devin 插件生命周期管理、企业权限管控与 PR 审查协作流。",
+      "title_en": "Devin / Windsurf Updates (Dec 10): Auto-Updating Marketplace Plugins, GitHub Team Reviewers, and Controller Passthrough",
+      "summary_en": "Cognition's Dec 10 Devin/Windsurf update makes marketplace plugin installs follow updates by default (with optional version pinning), adds GitHub team reviewer support and enterprise Autofix controls to Devin Review, passes up to four game controllers with rumble to the Computer viewer, and splits security vs. general code-scan automation triggers.",
+      "key_points_en": [
+        "Marketplace plugins follow updates by default unless pinned; enterprise admins can restrict Bot sharing to admins.",
+        "Devin Review supports GitHub teams as PR reviewers and opens PR links in-session by default; exported pentest reports include fix and retest status.",
+        "Adds Teams message-link unfurling, per-profile Teams thread overrides, and in-thread replies in Slack Code channels."
+      ],
+      "importance_reason_en": "Enhances Devin's plugin lifecycle, enterprise governance, and Teams/Slack collaboration parity.",
+      "published_at": "2026-12-10",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-13T07:52:25+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "devin-changelog",
+          "content_id": "https://docs.devin.ai/release-notes/overview#december-10-2026",
+          "url": "https://docs.devin.ai/release-notes/overview#december-10-2026",
+          "collected_at": "2026-12-13T07:52:25+00:00",
+          "material_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "kiro-cli-3-10-2-20261210",
+      "entity_ids": [
+        "kiro"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "critical_fix"
+      ],
+      "title_zh": "Kiro CLI 3.10.2 发布：/context show 提示超大 steering 文件并支持自下载 Kiro Crew 安装器",
+      "summary_zh": "Kiro CLI 发布 3.10.2 补丁，在 `/context show` 中标出过大的 steering 文件并加速提示词末尾输入显示；支持 `kiro-cli crew` 直接通过 HTTPS 自行下载 Kiro Crew 安装器，并修复 Windows 剪贴板、启动、登录、`/settings`、鼠标与 Shell 命令问题。",
+      "key_points_zh": [
+        "`/context show` 自动标记过大的 steering 文件，优化提示词末尾键入文本响应速度。",
+        "`kiro-cli crew` 支持经 HTTPS 自下载 Kiro Crew 安装器，并修复 Windows 剪贴板、登录及鼠标/Shell 缺陷。"
+      ],
+      "importance_reason_zh": "改进 Kiro CLI 上下文规则可见性与 Crew 安装及 Windows 兼容性。",
+      "title_en": "Kiro CLI 3.10.2 Flags Oversized Steering Files and Self-Downloads Kiro Crew Installer",
+      "summary_en": "Kiro CLI 3.10.2 marks oversized steering files in `/context show`, renders typed text faster at the end of prompts, makes `kiro-cli crew` download the Kiro Crew installer directly over HTTPS, and fixes Windows clipboard, startup, sign-in, `/settings`, mouse, and shell issues.",
+      "key_points_en": [
+        "Highlights oversized steering files in `/context show` and speeds up typed-text display at prompt end.",
+        "Self-downloads the Kiro Crew installer via `kiro-cli crew` over HTTPS and fixes Windows clipboard, sign-in, and shell issues."
+      ],
+      "importance_reason_en": "Improves context diagnostics and cross-platform CLI reliability in Kiro CLI.",
+      "published_at": "2026-12-10",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-13T07:47:13+00:00",
+      "updated_at": "2026-12-13T16:22:00+08:00",
+      "sources": [
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/cli/3-10-2",
+          "url": "https://kiro.dev/changelog/cli/3-10-2",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "partial_text"
+        },
+        {
+          "source_id": "kiro-changelog",
+          "content_id": "https://kiro.dev/changelog/cli/3-10#patch-3-10-2",
+          "url": "https://kiro.dev/changelog/cli/3-10#patch-3-10-2",
+          "collected_at": "2026-12-13T07:47:13+00:00",
+          "material_scope": "partial_text"
         }
       ]
     },
@@ -1124,6 +3099,44 @@
           "url": "https://kiro.dev/changelog/ide/1-7-2",
           "collected_at": "2026-12-10T14:41:00+00:00",
           "material_scope": "partial_text"
+        }
+      ]
+    },
+    {
+      "id": "devin-windsurf-updates-20261209",
+      "entity_ids": [
+        "devin"
+      ],
+      "kind": "update",
+      "topics": [
+        "feature",
+        "compatibility"
+      ],
+      "title_zh": "Devin / Windsurf 更新（12-09）：Devin Review 深化 Azure DevOps 兼容，Teams 对齐 Slack 会话控制",
+      "summary_zh": "Cognition 公布 12 月 9 日 Devin / Windsurf 更新：Devin Review 显著强化 Azure DevOps 兼容（支持代码所有者自动指派匹配审阅人、自动警告不再阻塞分支策略与自动合并）；Microsoft Teams 现支持与 Slack 一致的全部会话控制指令及代码扫描表单；渗透测试结果新增“Rediscovered”重复发现标记与历史关联。",
+      "key_points_zh": [
+        "工作区标签页改用动态等宽布局、Activity 重复动作折叠显示、Browser Preview 支持长按或右键历史栈跳转、嵌入式 IDE 支持行内 Git Blame 悬浮详情。",
+        "Devin Review 适配 Azure DevOps 代码所有者与自动完成策略；Microsoft Teams 支持线程定位、模式切换、机器/池选择与 kill/archive 等全部 Slack 控制指令。"
+      ],
+      "importance_reason_zh": "持续补齐 Devin 在 Azure DevOps、Microsoft Teams 企业协同与内置 IDE 体验上的关键能力。",
+      "title_en": "Devin / Windsurf Updates (Dec 9): Azure DevOps Compatibility in Devin Review and Slack-Parity Controls in Teams",
+      "summary_en": "Cognition's Dec 9 Devin/Windsurf changelog brought stronger Azure DevOps compatibility to Devin Review (matching code owners and non-blocking automated warnings), brought full Slack-style session controls and scan setup forms to Microsoft Teams, added Rediscovered tracking in pentest results, and introduced inline git blame plus collapsible activity rows in the workspace.",
+      "key_points_en": [
+        "Workspace adds dynamic tab widths, folded repeated Activity rows, Browser Preview history stacks, and inline git blame in the embedded IDE.",
+        "Devin Review improves Azure DevOps PR workflows; Microsoft Teams gains thread placement, agent mode, Outpost pool, and kill/archive controls matching Slack."
+      ],
+      "importance_reason_en": "Significant enterprise compatibility upgrades across Azure DevOps, Microsoft Teams, and workspace UX.",
+      "published_at": "2026-12-09",
+      "date_precision": "date",
+      "first_collected_at": "2026-12-13T07:52:25+00:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
+      "sources": [
+        {
+          "source_id": "devin-changelog",
+          "content_id": "https://docs.devin.ai/release-notes/overview#december-9-2026",
+          "url": "https://docs.devin.ai/release-notes/overview#december-9-2026",
+          "collected_at": "2026-12-13T07:52:25+00:00",
+          "material_scope": "full_text"
         }
       ]
     },
@@ -2501,24 +4514,24 @@
       "topics": [
         "pricing"
       ],
-      "title_zh": "硅基流动公告：XingChenAGI 4 款语音识别模型将于 12 月 14 日起转为付费（¥0.000168/秒）",
-      "summary_zh": "硅基流动发布模型价格调整公告，宣布 `XingChenAGI/XingChenASR-V3.2`、`XingChenGSR-V1.0`、`XingChenASR-V3.2-Ultra` 与 `XingChenASR-Diarize-V3.0` 四款语音识别模型将于北京时间 2026-12-14 00:00 起由免费改为按音频时长计费，费率为 ¥0.000168 / 秒。",
+      "title_zh": "硅基流动公告：XingChenAGI 3 款语音识别模型将于 12 月 14 日起转为付费（¥0.000168/秒）",
+      "summary_zh": "硅基流动发布并修订模型价格调整公告，确认 `XingChenAGI/XingChenASR-V3.2`、`XingChenASR-V3.2-Ultra` 与 `XingChenASR-Diarize-V3.0` 三款语音识别模型将于北京时间 2026-12-14 00:00 起由免费改为按音频时长计费，费率为 ¥0.000168 / 秒。原公告曾列入的 `XingChenGSR-V1.0` 已移出转付费名单并另行公告将于 12 月 25 日下线。",
       "key_points_zh": [
-        "涉及 4 款语音识别模型：`XingChenASR-V3.2`、`XingChenGSR-V1.0`、`XingChenASR-V3.2-Ultra`、`XingChenASR-Diarize-V3.0`。",
-        "切换时刻为北京时间 2026-12-14 00:00，由免费调整为按音频时长 ¥0.000168 / 秒计费。"
+        "涉及 3 款语音识别模型：`XingChenASR-V3.2`、`XingChenASR-V3.2-Ultra`、`XingChenASR-Diarize-V3.0`。",
+        "切换时刻为北京时间 2026-12-14 00:00，由免费调整为按音频时长 ¥0.000168 / 秒计费；原列入的 `XingChenGSR-V1.0` 另行公告于 12 月 25 日下线。"
       ],
       "importance_reason_zh": "明确的平台模型由免费转付费计费变更通知。",
-      "title_en": "SiliconFlow Announces Paid Billing (¥0.000168/sec) for Four XingChenAGI ASR Models Starting Dec 14",
-      "summary_en": "SiliconFlow announced that four XingChenAGI speech recognition models (`XingChenASR-V3.2`, `XingChenGSR-V1.0`, `XingChenASR-V3.2-Ultra`, and `XingChenASR-Diarize-V3.0`) will switch from free to duration-based billing at ¥0.000168 per second starting Dec 14, 2026 at 00:00 Beijing time.",
+      "title_en": "SiliconFlow Updates Paid Billing Notice (¥0.000168/sec) to Three XingChenAGI ASR Models Starting Dec 14",
+      "summary_en": "SiliconFlow updated its model pricing notice to confirm that three XingChenAGI ASR models (`XingChenASR-V3.2`, `XingChenASR-V3.2-Ultra`, and `XingChenASR-Diarize-V3.0`) will switch from free to metered billing at ¥0.000168 per second starting Dec 14, 2026 at 00:00 (UTC+8). `XingChenGSR-V1.0`, previously listed in the earlier notice, was removed and scheduled for retirement on Dec 25 in a separate update.",
       "key_points_en": [
-        "Applies to four ASR models: `XingChenASR-V3.2`, `XingChenGSR-V1.0`, `XingChenASR-V3.2-Ultra`, and `XingChenASR-Diarize-V3.0`.",
-        "Transitions from free to ¥0.000168/second audio billing effective 2026-12-14 00:00 (UTC+8)."
+        "Applies to three ASR models: `XingChenASR-V3.2`, `XingChenASR-V3.2-Ultra`, and `XingChenASR-Diarize-V3.0`.",
+        "Transitions from free to ¥0.000168/second audio billing effective 2026-12-14 00:00 (UTC+8); `XingChenGSR-V1.0` was removed and scheduled for retirement on Dec 25 separately."
       ],
       "importance_reason_en": "Scheduled transition from free to metered billing for speech recognition APIs.",
       "published_at": "2026-12-07",
       "date_precision": "date",
       "first_collected_at": "2026-12-08T15:27:16+00:00",
-      "updated_at": "2026-12-08T23:45:00+08:00",
+      "updated_at": "2026-12-13T16:18:00+08:00",
       "sources": [
         {
           "source_id": "siliconflow-updates",
@@ -2526,6 +4539,24 @@
           "url": "https://docs.siliconflow.cn/docs/release-notes/overview#模型价格调整xingchenagi-语音识别系列-4-款模型开始计费",
           "collected_at": "2026-12-08T15:27:16+00:00",
           "material_scope": "full_text"
+        },
+        {
+          "source_id": "siliconflow-updates",
+          "content_id": "https://docs.siliconflow.cn/docs/release-notes/overview#模型价格调整xingchenagi-语音识别系列-3-款模型开始计费",
+          "url": "https://docs.siliconflow.cn/docs/release-notes/overview#模型价格调整xingchenagi-语音识别系列-3-款模型开始计费",
+          "collected_at": "2026-12-13T07:52:26+00:00",
+          "material_scope": "full_text"
+        }
+      ],
+      "related_event_ids": [
+        "siliconflow-xingchengsr-v1-0-sunset-20261211"
+      ],
+      "corrections": [
+        {
+          "at": "2026-12-13T16:18:00+08:00",
+          "reason_zh": "硅基流动修订原 2026-12-07 公告，将 12 月 14 日起转付费的 XingChenAGI 语音识别模型由 4 款调整为 3 款，移除 XingChenGSR-V1.0 并于 12 月 11 日另行公告下线。",
+          "reason_en": "SiliconFlow revised its Dec 7 notice, narrowing the Dec 14 paid-billing transition from four XingChenAGI ASR models to three and removing XingChenGSR-V1.0 for a separate retirement notice on Dec 11.",
+          "url": "https://docs.siliconflow.cn/docs/release-notes/overview#模型价格调整xingchenagi-语音识别系列-3-款模型开始计费"
         }
       ]
     },

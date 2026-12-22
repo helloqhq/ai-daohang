@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-22",
   "plans": [
     {
       "id": "gpt-6-astra",
@@ -177,6 +177,50 @@
       "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "checked_at": "2026-12-10",
       "updated_at": "2026-10-08"
+    },
+    {
+      "id": "claude-opus-5-6",
+      "category": "api",
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.6",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cached": null,
+        "cache_write": null
+      },
+      "scope_zh": "标准 API · 1M 上下文",
+      "scope_en": "Standard API · 1M context",
+      "note_zh": "与 Opus 5.5 标准单价相同（输入 $4、输出 $20 / 百万 tokens）。官方公告称思考模式始终开启（always on）；缓存读写单价尚未在本轮直取的发布公告中列明。Fast mode 现已在 Google Cloud 上线（最高 2.5 倍速，输入 $8、输出 $40 / 百万 tokens），原生 Claude Platform 即将支持。",
+      "note_en": "Same standard rate as Opus 5.5 ($4 input, $20 output per million tokens). The announcement notes thinking is always on; cache read/write rates were not listed in the release post fetched this run. Fast mode is live on Google Cloud (up to 2.5x speed, $8 input / $40 output per Mtok), coming soon to the native Claude Platform.",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "checked_at": "2026-12-22",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "category": "api",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5.6",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cached": null,
+        "cache_write": null
+      },
+      "scope_zh": "标准 API · 1M 上下文",
+      "scope_en": "Standard API · 1M context",
+      "note_zh": "与 Sonnet 5.5 标准单价相同（输入 $2、输出 $10 / 百万 tokens）。官方公告称思考模式始终开启（always on）；缓存读写单价尚未在本轮直取的发布公告中列明。claude.ai 免费版已默认切换为 Sonnet 5.6。",
+      "note_en": "Same standard rate as Sonnet 5.5 ($2 input, $10 output per million tokens). The announcement notes thinking is always on; cache read/write rates were not listed in the release post fetched this run. Sonnet 5.6 is now the default model on the claude.ai Free plan.",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "checked_at": "2026-12-22",
+      "updated_at": "2026-12-21"
     },
     {
       "id": "claude-haiku-5-5",
@@ -370,11 +414,11 @@
       },
       "scope_zh": "高峰价 · deepseek-flash",
       "scope_en": "Peak rates · deepseek-flash",
-      "note_zh": "非高峰每百万 tokens：输入 $0.15、输出 $0.60、缓存命中 $0.003。高峰为周一至周五北京时间 09:00–12:00、14:00–18:00，中国法定节假日除外；其余时间按非高峰计费。模型名为 deepseek-flash；旧模型名 deepseek-v4-flash、deepseek-v4-flash-vision-exp 仍可调用，请求由 DeepSeek-V4.1-Flash-1017 承接并按 Flash 价计费。 当前服务版本为 DeepSeek-V4.1-Flash-1017，模型调用名及 token 价格不变。Search / Fetch API 单独按成功请求计费，各为 $0.75 / 千次；经 DeepSeek Harness、Claude Code 或 Codex 的服务端工具调用目前免费，自北京时间 2026-11-01 00:00 起按请求计费，不换算成 tokens。",
-      "note_en": "Off-peak per million tokens: input $0.15, output $0.60, cache hits $0.003. Peak hours are Monday–Friday, 09:00–12:00 and 14:00–18:00 Beijing time, excluding Chinese public holidays; all other hours are off-peak. The model name is deepseek-flash; the legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, served by DeepSeek-V4.1-Flash-1017 and billed at Flash rates. The served version is DeepSeek-V4.1-Flash-1017; the API model name and token rates are unchanged. Search and Fetch APIs are billed separately at $0.75 per 1,000 successful requests each. Server-side tool calls through DeepSeek Harness, Claude Code or Codex are currently free, with per-request billing starting at 00:00 Beijing time on November 1, 2026; these charges are not converted to tokens.",
+      "note_zh": "非高峰每百万 tokens：输入 $0.15、输出 $0.60、缓存命中 $0.003。高峰为周一至周五北京时间 09:00–12:00、14:00–18:00，中国法定节假日除外；其余时间按非高峰计费。模型名为 deepseek-flash，当前服务版本已更新为 DeepSeek-V4.1-Flash-1214，调用方式及 token 价格不变；旧模型名 deepseek-v4-flash、deepseek-v4-flash-vision-exp 对应模型已退役，请求由 DeepSeek-V4.1-Flash-1214 承接并按 Flash 价计费。Search / Fetch API 单独按成功请求计费，各为 $0.75 / 千次；自北京时间 2026-11-18 12:00 起，调用模型时触发的服务端搜索与网页抓取工具调用不再单独计费，返回结果计入模型上下文并按模型 token 用量计费。",
+      "note_en": "Off-peak per million tokens: input $0.15, output $0.60, cache hits $0.003. Peak hours are Monday–Friday, 09:00–12:00 and 14:00–18:00 Beijing time, excluding Chinese public holidays; all other hours are off-peak. The model name is deepseek-flash, now served by DeepSeek-V4.1-Flash-1214 with unchanged API calling and token rates; legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are retired and routed to DeepSeek-V4.1-Flash-1214 at Flash rates. Search and Fetch APIs are billed separately at $0.75 per 1,000 successful requests each. Starting 12:00 on November 18, 2026 (Beijing time), server-side search and fetch tool calls triggered by the model are no longer billed separately; returned results are appended to context and billed as model tokens.",
       "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
-      "checked_at": "2026-12-10",
-      "updated_at": "2026-10-17",
+      "checked_at": "2026-12-22",
+      "updated_at": "2026-12-22",
       "offers": [
         {
           "id": "off-peak",
@@ -385,7 +429,7 @@
             "DeepSeek V4.1 Flash"
           ],
           "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "非高峰每百万 tokens：输入 $0.15、输出 $0.60、缓存命中 $0.003。高峰为周一至周五北京时间 09:00–12:00、14:00–18:00，中国法定节假日除外；其余时间按非高峰计费。",
           "conditions_en": "Off-peak per million tokens: input $0.15, output $0.60, cache hits $0.003. Peak hours are Monday–Friday, 09:00–12:00 and 14:00–18:00 Beijing time, excluding Chinese public holidays; all other hours are off-peak.",
           "eligibility_zh": "符合官方非高峰时段的模型 API 用量",
@@ -408,7 +452,7 @@
               "cached": 0.006
             },
             "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-22",
             "comparison_zh": "相同模型、币种和计费单位；适用时段见条件",
             "comparison_en": "Same model, currency and billing unit; see conditions for eligible hours"
           }
@@ -434,7 +478,7 @@
       "note_zh": "对应 DeepSeek-V4-Pro-0813；非高峰每百万 tokens：输入 $0.66、输出 $1.98、缓存命中 $0.022。高峰为周一至周五北京时间 09:00–12:00、14:00–18:00，中国法定节假日除外；其余时间按非高峰计费。",
       "note_en": "Serves DeepSeek-V4-Pro-0813. Off-peak per million tokens: input $0.66, output $1.98, cache hits $0.022. Peak hours are Monday–Friday, 09:00–12:00 and 14:00–18:00 Beijing time, excluding Chinese public holidays; all other hours are off-peak.",
       "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-10-06",
       "offers": [
         {
@@ -446,7 +490,7 @@
             "DeepSeek V4 Pro"
           ],
           "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "对应 DeepSeek-V4-Pro-0813；非高峰每百万 tokens：输入 $0.66、输出 $1.98、缓存命中 $0.022。高峰为周一至周五北京时间 09:00–12:00、14:00–18:00，中国法定节假日除外；其余时间按非高峰计费。",
           "conditions_en": "Serves DeepSeek-V4-Pro-0813. Off-peak per million tokens: input $0.66, output $1.98, cache hits $0.022. Peak hours are Monday–Friday, 09:00–12:00 and 14:00–18:00 Beijing time, excluding Chinese public holidays; all other hours are off-peak.",
           "eligibility_zh": "符合官方非高峰时段的模型 API 用量",
@@ -469,7 +513,7 @@
               "cached": 0.044
             },
             "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
-            "checked_at": "2026-12-10",
+            "checked_at": "2026-12-22",
             "comparison_zh": "相同模型、币种和计费单位；适用时段见条件",
             "comparison_en": "Same model, currency and billing unit; see conditions for eligible hours"
           }
@@ -857,7 +901,7 @@
       "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-10-25 复核：官方概述页标明套餐“每月 18 美元起”（Starting at just 18 USD per month）并确认各档 credits 与模型路由不变；各档完整结算价在需登录的订阅页展示，仍待核验。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Lite $12.6/月（原标 $18），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
       "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-10-25: the official overview states plans \"Starting at just 18 USD per month\" and confirms tier credits and model routing unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
@@ -885,7 +929,7 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
           "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
@@ -916,7 +960,7 @@
       "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Pro $56/月（原标 $80），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
       "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
@@ -944,7 +988,7 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
           "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
@@ -975,7 +1019,7 @@
       "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Max $117.6/月（原标 $168），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
       "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
@@ -1003,7 +1047,7 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
           "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
@@ -1365,11 +1409,13 @@
       "note_en": "Monthly $20; annual $200. Usage limits apply; API usage is billed separately.",
       "source_url": "https://claude.com/pricing",
       "checked_at": "2026-12-10",
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-22",
       "product_id": "claude-code",
       "product_name": "Claude Code",
       "tier_name": "Pro",
       "supported_models": [
+        "Claude Sonnet 5.6",
+        "Claude Opus 5.6",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
         "Claude Haiku 5.5",
@@ -1378,8 +1424,8 @@
         "Claude Fable 5.1",
         "Claude Fable 5"
       ],
-      "models_note_zh": "官方模型文档：fable 别名在 Claude 应用网关会话解析为 Fable 5，其余环境解析为 Fable 5.2。Fable 5 / 5.1 需额外购买 usage credits，不包含在 Pro 额度内；定价页 FAQ 称 Max 与 Ultra 包含 Fable 至多每周额度一半，Pro 未如此列明。 Haiku 5.5 支持 1M 上下文，超过 100K 提示适用较高 token 费率；额度消耗以套餐面板为准。新版模型需更新 Claude Code 客户端。",
-      "models_note_en": "Per the official model docs, the fable alias resolves to Fable 5 in Claude apps gateway sessions and to Fable 5.2 everywhere else. Fable 5 / 5.1 require purchased usage credits and are not included in Pro limits; the pricing FAQ says Max and Ultra include Fable for up to half the weekly limit, with no such statement for Pro. Haiku 5.5 supports 1M context, with higher token rates for prompts over 100K; plan usage is determined by the usage dashboard. Update Claude Code for newer models.",
+      "models_note_zh": "官方模型文档：fable 别名在 Claude 应用网关会话解析为 Fable 5，其余环境解析为 Fable 5.2。Fable 5 / 5.1 需额外购买 usage credits，不包含在 Pro 额度内；定价页 FAQ 称 Max 与 Ultra 包含 Fable 至多每周额度一半，Pro 未如此列明。 Haiku 5.5 支持 1M 上下文，超过 100K 提示适用较高 token 费率；额度消耗以套餐面板为准。新版模型需更新 Claude Code 客户端。 2026-12-21 官方公告：即日起至 2027-01-03 16:00 PT，符合条件的既有 Pro/Max/Ultra/Team/席位制 Enterprise 账号（12-21 10:00 PT 前创建）享最高 2 倍使用额度；多数既有付费用户另获 1 次免费重置额度（须于 12-24 23:59 PT 前使用）。",
+      "models_note_en": "Per the official model docs, the fable alias resolves to Fable 5 in Claude apps gateway sessions and to Fable 5.2 everywhere else. Fable 5 / 5.1 require purchased usage credits and are not included in Pro limits; the pricing FAQ says Max and Ultra include Fable for up to half the weekly limit, with no such statement for Pro. Haiku 5.5 supports 1M context, with higher token rates for prompts over 100K; plan usage is determined by the usage dashboard. Update Claude Code for newer models. Per Anthropic's 2026-12-21 launch post: eligible Pro/Max/Ultra/Team/seat-based Enterprise accounts created before Dec 21 at 10:00 a.m. PT receive up to 2x usage limits through Jan 3, 2027 at 4:00 p.m. PT, plus one free banked reset usable by Dec 24 at 11:59 p.m. PT.",
       "models_source_urls": [
         "https://code.claude.com/docs/en/model-config",
         "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan",
@@ -1404,11 +1450,13 @@
       "note_en": "Billed monthly at $100. 5× Pro usage every 5 hours and weekly; includes $100/month in Claude Platform API credits (new), with Fable included up to half the weekly limit. The former 20× usage tier is replaced by the new Ultra tier. API credit eligibility and usage follow official terms, without conversion into a fixed token allowance. Re-checked on 2026-12-10 on the USD pricing page: includes Claude Sheets/Whiteboards (beta) and $100/month in API credits.",
       "source_url": "https://claude.com/pricing",
       "checked_at": "2026-12-10",
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-22",
       "product_id": "claude-code",
       "product_name": "Claude Code",
       "tier_name": "Max",
       "supported_models": [
+        "Claude Sonnet 5.6",
+        "Claude Opus 5.6",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
         "Claude Haiku 5.5",
@@ -1417,8 +1465,8 @@
         "Claude Fable 5.1",
         "Claude Fable 5"
       ],
-      "models_note_zh": "Fable 5 / 5.1 / 5.2 最多使用每周额度的 50%（定价页 FAQ：Max 与 Ultra 包含 Fable 至多每周额度一半）；达到上限后需额外 credits 或切换模型。官方模型文档：fable 别名在 Claude 应用网关会话解析为 Fable 5，其余环境解析为 Fable 5.2。 Haiku 5.5 支持 1M 上下文，超过 100K 提示适用较高 token 费率；额度消耗以套餐面板为准。新版模型需更新客户端。",
-      "models_note_en": "Fable 5 / 5.1 / 5.2 can use up to 50% of weekly limits (pricing FAQ: Max and Ultra include Fable for up to half the weekly limit); then use purchased credits or switch models. Per the official model docs, the fable alias resolves to Fable 5 in Claude apps gateway sessions and to Fable 5.2 everywhere else. Haiku 5.5 supports 1M context, with higher token rates for prompts over 100K; plan usage is determined by the usage dashboard. Newer models require an updated client.",
+      "models_note_zh": "Fable 5 / 5.1 / 5.2 最多使用每周额度的 50%（定价页 FAQ：Max 与 Ultra 包含 Fable 至多每周额度一半）；达到上限后需额外 credits 或切换模型。官方模型文档：fable 别名在 Claude 应用网关会话解析为 Fable 5，其余环境解析为 Fable 5.2。 Haiku 5.5 支持 1M 上下文，超过 100K 提示适用较高 token 费率；额度消耗以套餐面板为准。新版模型需更新客户端。 2026-12-21 官方公告：即日起至 2027-01-03 16:00 PT，符合条件的既有 Pro/Max/Ultra/Team/席位制 Enterprise 账号（12-21 10:00 PT 前创建）享最高 2 倍使用额度；多数既有付费用户另获 1 次免费重置额度（须于 12-24 23:59 PT 前使用）。",
+      "models_note_en": "Fable 5 / 5.1 / 5.2 can use up to 50% of weekly limits (pricing FAQ: Max and Ultra include Fable for up to half the weekly limit); then use purchased credits or switch models. Per the official model docs, the fable alias resolves to Fable 5 in Claude apps gateway sessions and to Fable 5.2 everywhere else. Haiku 5.5 supports 1M context, with higher token rates for prompts over 100K; plan usage is determined by the usage dashboard. Newer models require an updated client. Per Anthropic's 2026-12-21 launch post: eligible Pro/Max/Ultra/Team/seat-based Enterprise accounts created before Dec 21 at 10:00 a.m. PT receive up to 2x usage limits through Jan 3, 2027 at 4:00 p.m. PT, plus one free banked reset usable by Dec 24 at 11:59 p.m. PT.",
       "models_source_urls": [
         "https://code.claude.com/docs/en/model-config",
         "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan",
@@ -1443,11 +1491,13 @@
       "note_en": "Billed monthly at $200, replacing the former Max 20× usage tier. 10× Pro weekly usage with no 5-hour limit for verified accounts; includes $200/month in Claude Platform API credits; Fable included up to half the weekly limit. API credit eligibility and usage follow official terms, without conversion into a fixed token allowance. Re-checked on 2026-12-10 on the USD pricing page: includes Claude Sheets/Whiteboards (beta) and $200/month in API credits.",
       "source_url": "https://claude.com/pricing",
       "checked_at": "2026-12-10",
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-22",
       "product_id": "claude-code",
       "product_name": "Claude Code",
       "tier_name": "Ultra",
       "supported_models": [
+        "Claude Sonnet 5.6",
+        "Claude Opus 5.6",
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
         "Claude Haiku 5.5",
@@ -1456,8 +1506,8 @@
         "Claude Fable 5.1",
         "Claude Fable 5"
       ],
-      "models_note_zh": "Fable 5 / 5.1 / 5.2 最多使用每周额度的 50%（定价页 FAQ：Max 与 Ultra 包含 Fable 至多每周额度一半）；达到上限后需额外 credits 或切换模型。官方模型文档：fable 别名在 Claude 应用网关会话解析为 Fable 5，其余环境解析为 Fable 5.2。 Haiku 5.5 支持 1M 上下文，超过 100K 提示适用较高 token 费率；额度消耗以套餐面板为准。新版模型需更新客户端。",
-      "models_note_en": "Fable 5 / 5.1 / 5.2 can use up to 50% of weekly limits (pricing FAQ: Max and Ultra include Fable for up to half the weekly limit); then use purchased credits or switch models. Per the official model docs, the fable alias resolves to Fable 5 in Claude apps gateway sessions and to Fable 5.2 everywhere else. Haiku 5.5 supports 1M context, with higher token rates for prompts over 100K; plan usage is determined by the usage dashboard. Newer models require an updated client.",
+      "models_note_zh": "Fable 5 / 5.1 / 5.2 最多使用每周额度的 50%（定价页 FAQ：Max 与 Ultra 包含 Fable 至多每周额度一半）；达到上限后需额外 credits 或切换模型。官方模型文档：fable 别名在 Claude 应用网关会话解析为 Fable 5，其余环境解析为 Fable 5.2。 Haiku 5.5 支持 1M 上下文，超过 100K 提示适用较高 token 费率；额度消耗以套餐面板为准。新版模型需更新客户端。 2026-12-21 官方公告：即日起至 2027-01-03 16:00 PT，符合条件的既有 Pro/Max/Ultra/Team/席位制 Enterprise 账号（12-21 10:00 PT 前创建）享最高 2 倍使用额度；多数既有付费用户另获 1 次免费重置额度（须于 12-24 23:59 PT 前使用）。",
+      "models_note_en": "Fable 5 / 5.1 / 5.2 can use up to 50% of weekly limits (pricing FAQ: Max and Ultra include Fable for up to half the weekly limit); then use purchased credits or switch models. Per the official model docs, the fable alias resolves to Fable 5 in Claude apps gateway sessions and to Fable 5.2 everywhere else. Haiku 5.5 supports 1M context, with higher token rates for prompts over 100K; plan usage is determined by the usage dashboard. Newer models require an updated client. Per Anthropic's 2026-12-21 launch post: eligible Pro/Max/Ultra/Team/seat-based Enterprise accounts created before Dec 21 at 10:00 a.m. PT receive up to 2x usage limits through Jan 3, 2027 at 4:00 p.m. PT, plus one free banked reset usable by Dec 24 at 11:59 p.m. PT.",
       "models_source_urls": [
         "https://code.claude.com/docs/en/model-config",
         "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan",
@@ -1777,7 +1827,7 @@
             "GitHub Copilot Fusion Standard"
           ],
           "source_url": "https://docs.github.com/copilot/concepts/models/copilot-fusion",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "官方 Fusion 文档、套餐页横幅与用量计费文档均确认：付费 Copilot 套餐使用 Fusion 可享模型成本 30% 折扣，活动写至 2026-12-31。该折扣只针对 Fusion 模型成本，不是套餐月费折扣。",
           "conditions_en": "The Fusion documentation, plans-page banner and usage-billing documentation all confirm that paid Copilot plans receive 30% off model costs when using Fusion through 2026-12-31. This discounts Fusion model costs, not the monthly subscription fee.",
           "eligibility_zh": "仅 Pro 的 Fusion Standard。",
@@ -1867,7 +1917,7 @@
             "GitHub Copilot Fusion Max"
           ],
           "source_url": "https://docs.github.com/copilot/concepts/models/copilot-fusion",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "官方 Fusion 文档、套餐页横幅与用量计费文档均确认：付费 Copilot 套餐使用 Fusion 可享模型成本 30% 折扣，活动写至 2026-12-31。该折扣只针对 Fusion 模型成本，不是套餐月费折扣。",
           "conditions_en": "The Fusion documentation, plans-page banner and usage-billing documentation all confirm that paid Copilot plans receive 30% off model costs when using Fusion through 2026-12-31. This discounts Fusion model costs, not the monthly subscription fee.",
           "eligibility_zh": "Pro+ / Max 的 Fusion Standard、High 与 Max。",
@@ -1956,7 +2006,7 @@
             "GitHub Copilot Fusion Max"
           ],
           "source_url": "https://docs.github.com/copilot/concepts/models/copilot-fusion",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "官方 Fusion 文档、套餐页横幅与用量计费文档均确认：付费 Copilot 套餐使用 Fusion 可享模型成本 30% 折扣，活动写至 2026-12-31。该折扣只针对 Fusion 模型成本，不是套餐月费折扣。",
           "conditions_en": "The Fusion documentation, plans-page banner and usage-billing documentation all confirm that paid Copilot plans receive 30% off model costs when using Fusion through 2026-12-31. This discounts Fusion model costs, not the monthly subscription fee.",
           "eligibility_zh": "Pro+ / Max 的 Fusion Standard、High 与 Max。",
@@ -2292,7 +2342,7 @@
       "note_zh": "Windsurf 已升级为 Devin Desktop。免费档模型有限；公开文档确认 SWE-2 Flash Medium、SWE-2 与 SWE-2.1 的 self-serve 免费活动，其他内置型号以客户端为准。",
       "note_en": "Windsurf became Devin Desktop. Free has limited models; public docs confirm SWE-2 Flash Medium and the self-serve SWE-2/SWE-2.1 offers, while other built-ins remain client-dependent.",
       "source_url": "https://devin.ai/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-12-10",
       "product_id": "devin",
       "product_name": "Devin / Windsurf",
@@ -2303,8 +2353,8 @@
         "SWE-2.1",
         "Devin built-in models (limited; client selector is authoritative)"
       ],
-      "models_note_zh": "免费档模型有限。官方公开文档明确 Free 可选择 SWE-2 Flash Medium，并确认 self-serve 计划的 SWE-2 与 SWE-2.1 免费活动；其他 Free 内置型号仍以客户端为准。SWE-2 Flash Medium 在 Desktop / CLI 免费至 2026-12-04 18:00 UTC（不含 cloud），其后每百万 tokens 输入 / 缓存读取 / 缓存写入 / 输出为 $0.10 / $0.01 / $0.125 / $0.50。SWE-2 免费至 2026-12-01 00:00 Pacific time（不含）；12 月 1–31 日输入 / 输出 / 缓存读取为 $0.50 / $2.50 / $0.05，其后 $3 / $15 / $0.30。SWE-2.1 免费至 2026-12-09 00:00 Pacific time（不含）；12 月 9 日至 2027-01-30 为 $0.50 / $2.50 / $0.05，其后 $2 / $10 / $0.20；Ultrafast 与 cloud 不在免费范围。SWE-2 Flash High / Max 需付费计划。付费计划型号费率、Fusion、Voice 与 GPT-5.6 Sol / GPT-6 Sol 文档冲突记录在付费计划中；Free 实际型号以客户端 selector 为准。 2026-12-01 复核：SWE-2 self-serve 免费期（至 2026-11-30 PT）已结束，自 2026-12-01 至 2026-12-31（Pacific time）按优惠价输入 $0.50 / 输出 $2.50 / 缓存读取 $0.05 每百万 tokens 计费（之后恢复 $3/$15/$0.30）；Gemini 4 Argon 已于 2026-12-01 08:00 UTC 恢复常规价 $4 / $20 / $0.20。 2026-12-06 复核：SWE-2 Flash 免费期已于 2026-12-04 18:00 UTC 结束并转按标准价 $0.10 / $0.01 / $0.125 / $0.50 计费（文档表格正文仍残留 Free 字样，以顶部说明为准）。 2026-12-10 复核：SWE-2.1 在 self-serve 免费期已于 2026-12-09 00:00 PST 结束，自 2026-12-09 至 2027-01-30（Pacific time）对 Free/Trial 按 $0.50/$2.50/$0.05 优惠费率计费。",
-      "models_note_en": "Free has limited model availability. Public docs explicitly confirm SWE-2 Flash Medium on Free, free SWE-2 on self-serve plans, and the self-serve SWE-2.1 offer; other Free built-ins remain client-dependent. SWE-2 Flash Medium is free in Desktop/CLI through 2026-12-04 18:00 UTC (not cloud), then $0.10/$0.01/$0.125/$0.50 per million input/cache read/cache write/output tokens. SWE-2 is free through 2026-12-01 00:00 Pacific time (exclusive); December 1–31 costs $0.50/$2.50/$0.05 input/output/cache read, then list $3/$15/$0.30. SWE-2.1 is free through 2026-12-09 00:00 Pacific time (exclusive); December 9–January 30 costs $0.50/$2.50/$0.05, then list $2/$10/$0.20; Ultrafast and cloud are excluded from the free offer. High/Max SWE-2 Flash require a paid plan. Paid-plan model rates, Fusion, Voice and the GPT-5.6 Sol/GPT-6 Sol documentation conflict are recorded on the paid plans; the Free client selector is authoritative. Re-checked on 2026-12-01: SWE-2's free self-serve window ended Nov 30, 2026 PT and is billed from Dec 1 through Dec 31, 2026 PT at $0.50 input / $2.50 output / $0.05 cache reads per million tokens (list pricing $3/$15/$0.30 afterward); Gemini 4 Argon shifted at Dec 1, 2026 08:00 UTC to regular pricing ($4/$20/$0.20). Re-checked on 2026-12-06: SWE-2 Flash's free window ended at Dec 4, 2026 18:00 UTC and now bills at $0.10 / $0.01 / $0.125 / $0.50 (the main table row still displays Free, superseded by the header note). Re-checked on 2026-12-10: SWE-2.1's self-serve free period ended at Dec 9, 2026 00:00 PST; from Dec 9, 2026 through Jan 30, 2027 PT, trial/free plans bill at $0.50/$2.50/$0.05.",
+      "models_note_zh": "免费档模型有限。官方公开文档明确 Free 可选择 SWE-2 Flash Medium，并确认 self-serve 计划的 SWE-2 与 SWE-2.1 免费活动；其他 Free 内置型号仍以客户端为准。SWE-2 Flash Medium 在 Desktop / CLI 免费至 2026-12-04 18:00 UTC（不含 cloud），其后每百万 tokens 输入 / 缓存读取 / 缓存写入 / 输出为 $0.10 / $0.01 / $0.125 / $0.50。SWE-2 免费至 2026-12-01 00:00 Pacific time（不含）；12 月 1–31 日输入 / 输出 / 缓存读取为 $0.50 / $2.50 / $0.05，其后 $3 / $15 / $0.30。SWE-2.1 免费至 2026-12-09 00:00 Pacific time（不含）；12 月 9 日至 2027-01-30 为 $0.50 / $2.50 / $0.05，其后 $2 / $10 / $0.20；Ultrafast 与 cloud 不在免费范围。SWE-2 Flash High / Max 需付费计划。付费计划型号费率、Fusion、Voice 与 GPT-5.6 Sol / GPT-6 Sol 文档冲突记录在付费计划中；Free 实际型号以客户端 selector 为准。 2026-12-01 复核：SWE-2 self-serve 免费期（至 2026-11-30 PT）已结束，自 2026-12-01 至 2026-12-31（Pacific time）按优惠价输入 $0.50 / 输出 $2.50 / 缓存读取 $0.05 每百万 tokens 计费（之后恢复 $3/$15/$0.30）；Gemini 4 Argon 已于 2026-12-01 08:00 UTC 恢复常规价 $4 / $20 / $0.20。 2026-12-06 复核：SWE-2 Flash 免费期已于 2026-12-04 18:00 UTC 结束并转按标准价 $0.10 / $0.01 / $0.125 / $0.50 计费（文档表格正文仍残留 Free 字样，以顶部说明为准）。 2026-12-10 复核：SWE-2.1 在 self-serve 免费期已于 2026-12-09 00:00 PST 结束，自 2026-12-09 至 2027-01-30（Pacific time）对 Free/Trial 按 $0.50/$2.50/$0.05 优惠费率计费。 2026-12-22 核验 docs.devin.ai/desktop/models：SWE-2 与 SWE-2.1 在 Pro/Max/Teams 的 Devin Desktop 与 CLI 免费无截止日（不含 cloud sessions）；试用套餐 SWE-2 至 2026-12-31（PT）为 $0.50/$2.50/$0.05，SWE-2.1 自 2026-12-09 至 2027-01-30（PT）为 $0.50/$2.50/$0.05。",
+      "models_note_en": "Free has limited model availability. Public docs explicitly confirm SWE-2 Flash Medium on Free, free SWE-2 on self-serve plans, and the self-serve SWE-2.1 offer; other Free built-ins remain client-dependent. SWE-2 Flash Medium is free in Desktop/CLI through 2026-12-04 18:00 UTC (not cloud), then $0.10/$0.01/$0.125/$0.50 per million input/cache read/cache write/output tokens. SWE-2 is free through 2026-12-01 00:00 Pacific time (exclusive); December 1–31 costs $0.50/$2.50/$0.05 input/output/cache read, then list $3/$15/$0.30. SWE-2.1 is free through 2026-12-09 00:00 Pacific time (exclusive); December 9–January 30 costs $0.50/$2.50/$0.05, then list $2/$10/$0.20; Ultrafast and cloud are excluded from the free offer. High/Max SWE-2 Flash require a paid plan. Paid-plan model rates, Fusion, Voice and the GPT-5.6 Sol/GPT-6 Sol documentation conflict are recorded on the paid plans; the Free client selector is authoritative. Re-checked on 2026-12-01: SWE-2's free self-serve window ended Nov 30, 2026 PT and is billed from Dec 1 through Dec 31, 2026 PT at $0.50 input / $2.50 output / $0.05 cache reads per million tokens (list pricing $3/$15/$0.30 afterward); Gemini 4 Argon shifted at Dec 1, 2026 08:00 UTC to regular pricing ($4/$20/$0.20). Re-checked on 2026-12-06: SWE-2 Flash's free window ended at Dec 4, 2026 18:00 UTC and now bills at $0.10 / $0.01 / $0.125 / $0.50 (the main table row still displays Free, superseded by the header note). Re-checked on 2026-12-10: SWE-2.1's self-serve free period ended at Dec 9, 2026 00:00 PST; from Dec 9, 2026 through Jan 30, 2027 PT, trial/free plans bill at $0.50/$2.50/$0.05. Verified 2026-12-22 at docs.devin.ai/desktop/models: SWE-2 and SWE-2.1 are free with no end date in Devin Desktop and CLI on Pro/Max/Teams (excluding cloud sessions); on trial plans, SWE-2 is $0.50/$2.50/$0.05 through Dec 31, 2026 (PT) and SWE-2.1 is $0.50/$2.50/$0.05 from Dec 9, 2026 through Jan 30, 2027 (PT).",
       "models_source_urls": [
         "https://docs.devin.ai/desktop/models",
         "https://cognition.com/blog/introducing-devin-desktop",
@@ -2393,7 +2443,7 @@
       "note_zh": "Windsurf 已升级为 Devin Desktop；付费 self-serve 计划为完整模型可用性。额外用量按 API 价格购买，账号实际型号与收费以客户端为准。",
       "note_en": "Windsurf became Devin Desktop; paid self-serve plans have full model availability. Extra usage is purchased at API rates, with account-specific models and charges shown in the client.",
       "source_url": "https://devin.ai/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-12-10",
       "product_id": "devin",
       "product_name": "Devin / Windsurf",
@@ -2418,8 +2468,8 @@
         "SWE-2 Flash Medium",
         "SWE-2 High"
       ],
-      "models_note_zh": "2026-11-25 以渲染后的官方公开 self-serve 模型表复核；页面标注表内价格截至 2026-11-09，supported_models 列出全部 18 行。Pro / Max / Teams 为完整模型可用性；账号实际可用型号与收费仍以客户端 selector 为准。SWE-2 Flash Medium / High / Max 在 Desktop / CLI 免费至 2026-12-04 18:00 UTC（不含 cloud），其后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。SWE-2 在 self-serve Desktop / CLI 免费至 2026-12-01 00:00 Pacific time（不含）；12 月 1–31 日 Pacific time 每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05，其后标准价 $3 / $15 / $0.30。SWE-2.1 免费至 2026-12-09 00:00 Pacific time（不含）；12 月 9 日至 2027-01-30 为 $0.50 / $2.50 / $0.05，其后 $2 / $10 / $0.20。Ultrafast 不在优惠内，为 $5 / $25 / $0.50；cloud preview 至 12 月 22 日。Gemini 3.7 / 3.8 Flash 介绍价 $0.75 / $3.75 至 12 月 31 日（未给时区），其后 $1.50 / $7.50。Gemini 4 Argon 为 $2 / $10 / $0.10 至 12 月 1 日 08:00 UTC，其后 $4 / $20 / $0.20。Claude Fable 5.2 仅付费非试用计划并随 rollout 开放，$8 / $40 / $0.20 缓存读取 / $10 缓存写入，Fast 为 2×；launch-gift 标记不是折扣。官方表将 GPT-6 Sol 标准上下文价列为 $2 / $10，但正文称 GPT-5.6 Sol 自 11 月 21 日起为 $5 / $30；该官方页面冲突未解决，不擅自归一。Fusion 对配对中的每个模型分别计费。Voice mode 使用独立 agent model，消耗 quota / ACUs，不享受模型专属促销。GPT-6 超过 272K 的长上下文价与缓存维度以官方表为准；表中显示破折号时不补造缓存写入价。 2026-12-01 复核：SWE-2 self-serve 免费期（至 2026-11-30 PT）已结束，自 2026-12-01 至 2026-12-31（Pacific time）按优惠价输入 $0.50 / 输出 $2.50 / 缓存读取 $0.05 每百万 tokens 计费（之后恢复 $3/$15/$0.30）；Gemini 4 Argon 已于 2026-12-01 08:00 UTC 恢复常规价 $4 / $20 / $0.20。 2026-12-06 复核：SWE-2 Flash 免费期已于 2026-12-04 18:00 UTC 结束并转按标准价 $0.10 / $0.01 / $0.125 / $0.50 计费（文档表格正文仍残留 Free 字样，以顶部说明为准）。 2026-12-10 复核：官方文档更新确认 SWE-2 Flash 与 SWE-2.1 在 Pro、Max 和 Teams 套餐的 Devin Desktop 与 Devin CLI 中均为无截止期免费（不适用于 Devin cloud sessions）；Free 与 trial 计划的 SWE-2.1 免费期已于 2026-12-09 00:00 PST 结束。",
-      "models_note_en": "Public self-serve directory re-read in rendered form on 2026-11-25; the page labels its table prices as of 2026-11-09, and supported_models lists all 18 table rows. Pro/Max/Teams have full model availability; the client selector remains authoritative for account-specific availability and charged prices. SWE-2 Flash Medium/High/Max is free in Desktop/CLI through 2026-12-04 18:00 UTC (not cloud), then costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. SWE-2 is free for self-serve Desktop/CLI through 2026-12-01 00:00 Pacific time (exclusive); December 1–31 Pacific time costs $0.50 input, $2.50 output and $0.05 cache reads, then list pricing is $3/$15/$0.30. SWE-2.1 is free through 2026-12-09 00:00 Pacific time (exclusive); December 9–January 30 costs $0.50/$2.50/$0.05, then list pricing is $2/$10/$0.20. Ultrafast is excluded and costs $5/$25/$0.50; cloud preview runs through December 22. Gemini 3.7/3.8 Flash introductory rates are $0.75/$3.75 through December 31 (no timezone published), then $1.50/$7.50. Gemini 4 Argon is $2/$10/$0.10 through December 1 at 08:00 UTC, then $4/$20/$0.20. Claude Fable 5.2 is paid non-trial and rollout-dependent at $8 input, $40 output, $0.20 cache reads and $10 cache writes; Fast costs 2×, and the launch-gift badge is not a discount. The table lists GPT-6 Sol at $2/$10 standard-context rates while the prose says GPT-5.6 Sol changed to $5/$30 on November 21; this official-page conflict remains unresolved and is not normalized. Fusion bills each paired model separately. Voice mode uses a separate agent model and consumes quota/ACUs without model-specific promotions. GPT-6 long-context rates above 272K and cache dimensions follow the official table; no cache-write price is inferred where the table shows an em dash. Re-checked on 2026-12-01: SWE-2's free self-serve window ended Nov 30, 2026 PT and is billed from Dec 1 through Dec 31, 2026 PT at $0.50 input / $2.50 output / $0.05 cache reads per million tokens (list pricing $3/$15/$0.30 afterward); Gemini 4 Argon shifted at Dec 1, 2026 08:00 UTC to regular pricing ($4/$20/$0.20). Re-checked on 2026-12-06: SWE-2 Flash's free window ended at Dec 4, 2026 18:00 UTC and now bills at $0.10 / $0.01 / $0.125 / $0.50 (the main table row still displays Free, superseded by the header note). Re-checked on 2026-12-10: Official docs now specify that both SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans (excluding Devin cloud sessions); on Free and trial plans, SWE-2.1's free window ended at Dec 9, 2026 00:00 PST.",
+      "models_note_zh": "2026-11-25 以渲染后的官方公开 self-serve 模型表复核；页面标注表内价格截至 2026-11-09，supported_models 列出全部 18 行。Pro / Max / Teams 为完整模型可用性；账号实际可用型号与收费仍以客户端 selector 为准。SWE-2 Flash Medium / High / Max 在 Desktop / CLI 免费至 2026-12-04 18:00 UTC（不含 cloud），其后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。SWE-2 在 self-serve Desktop / CLI 免费至 2026-12-01 00:00 Pacific time（不含）；12 月 1–31 日 Pacific time 每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05，其后标准价 $3 / $15 / $0.30。SWE-2.1 免费至 2026-12-09 00:00 Pacific time（不含）；12 月 9 日至 2027-01-30 为 $0.50 / $2.50 / $0.05，其后 $2 / $10 / $0.20。Ultrafast 不在优惠内，为 $5 / $25 / $0.50；cloud preview 至 12 月 22 日。Gemini 3.7 / 3.8 Flash 介绍价 $0.75 / $3.75 至 12 月 31 日（未给时区），其后 $1.50 / $7.50。Gemini 4 Argon 为 $2 / $10 / $0.10 至 12 月 1 日 08:00 UTC，其后 $4 / $20 / $0.20。Claude Fable 5.2 仅付费非试用计划并随 rollout 开放，$8 / $40 / $0.20 缓存读取 / $10 缓存写入，Fast 为 2×；launch-gift 标记不是折扣。官方表将 GPT-6 Sol 标准上下文价列为 $2 / $10，但正文称 GPT-5.6 Sol 自 11 月 21 日起为 $5 / $30；该官方页面冲突未解决，不擅自归一。Fusion 对配对中的每个模型分别计费。Voice mode 使用独立 agent model，消耗 quota / ACUs，不享受模型专属促销。GPT-6 超过 272K 的长上下文价与缓存维度以官方表为准；表中显示破折号时不补造缓存写入价。 2026-12-01 复核：SWE-2 self-serve 免费期（至 2026-11-30 PT）已结束，自 2026-12-01 至 2026-12-31（Pacific time）按优惠价输入 $0.50 / 输出 $2.50 / 缓存读取 $0.05 每百万 tokens 计费（之后恢复 $3/$15/$0.30）；Gemini 4 Argon 已于 2026-12-01 08:00 UTC 恢复常规价 $4 / $20 / $0.20。 2026-12-06 复核：SWE-2 Flash 免费期已于 2026-12-04 18:00 UTC 结束并转按标准价 $0.10 / $0.01 / $0.125 / $0.50 计费（文档表格正文仍残留 Free 字样，以顶部说明为准）。 2026-12-10 复核：官方文档更新确认 SWE-2 Flash 与 SWE-2.1 在 Pro、Max 和 Teams 套餐的 Devin Desktop 与 Devin CLI 中均为无截止期免费（不适用于 Devin cloud sessions）；Free 与 trial 计划的 SWE-2.1 免费期已于 2026-12-09 00:00 PST 结束。 2026-12-22 核验 docs.devin.ai/desktop/models：SWE-2 与 SWE-2.1 在 Pro/Max/Teams 的 Devin Desktop 与 CLI 免费无截止日（不含 cloud sessions）；试用套餐 SWE-2 至 2026-12-31（PT）为 $0.50/$2.50/$0.05，SWE-2.1 自 2026-12-09 至 2027-01-30（PT）为 $0.50/$2.50/$0.05。",
+      "models_note_en": "Public self-serve directory re-read in rendered form on 2026-11-25; the page labels its table prices as of 2026-11-09, and supported_models lists all 18 table rows. Pro/Max/Teams have full model availability; the client selector remains authoritative for account-specific availability and charged prices. SWE-2 Flash Medium/High/Max is free in Desktop/CLI through 2026-12-04 18:00 UTC (not cloud), then costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. SWE-2 is free for self-serve Desktop/CLI through 2026-12-01 00:00 Pacific time (exclusive); December 1–31 Pacific time costs $0.50 input, $2.50 output and $0.05 cache reads, then list pricing is $3/$15/$0.30. SWE-2.1 is free through 2026-12-09 00:00 Pacific time (exclusive); December 9–January 30 costs $0.50/$2.50/$0.05, then list pricing is $2/$10/$0.20. Ultrafast is excluded and costs $5/$25/$0.50; cloud preview runs through December 22. Gemini 3.7/3.8 Flash introductory rates are $0.75/$3.75 through December 31 (no timezone published), then $1.50/$7.50. Gemini 4 Argon is $2/$10/$0.10 through December 1 at 08:00 UTC, then $4/$20/$0.20. Claude Fable 5.2 is paid non-trial and rollout-dependent at $8 input, $40 output, $0.20 cache reads and $10 cache writes; Fast costs 2×, and the launch-gift badge is not a discount. The table lists GPT-6 Sol at $2/$10 standard-context rates while the prose says GPT-5.6 Sol changed to $5/$30 on November 21; this official-page conflict remains unresolved and is not normalized. Fusion bills each paired model separately. Voice mode uses a separate agent model and consumes quota/ACUs without model-specific promotions. GPT-6 long-context rates above 272K and cache dimensions follow the official table; no cache-write price is inferred where the table shows an em dash. Re-checked on 2026-12-01: SWE-2's free self-serve window ended Nov 30, 2026 PT and is billed from Dec 1 through Dec 31, 2026 PT at $0.50 input / $2.50 output / $0.05 cache reads per million tokens (list pricing $3/$15/$0.30 afterward); Gemini 4 Argon shifted at Dec 1, 2026 08:00 UTC to regular pricing ($4/$20/$0.20). Re-checked on 2026-12-06: SWE-2 Flash's free window ended at Dec 4, 2026 18:00 UTC and now bills at $0.10 / $0.01 / $0.125 / $0.50 (the main table row still displays Free, superseded by the header note). Re-checked on 2026-12-10: Official docs now specify that both SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans (excluding Devin cloud sessions); on Free and trial plans, SWE-2.1's free window ended at Dec 9, 2026 00:00 PST. Verified 2026-12-22 at docs.devin.ai/desktop/models: SWE-2 and SWE-2.1 are free with no end date in Devin Desktop and CLI on Pro/Max/Teams (excluding cloud sessions); on trial plans, SWE-2 is $0.50/$2.50/$0.05 through Dec 31, 2026 (PT) and SWE-2.1 is $0.50/$2.50/$0.05 from Dec 9, 2026 through Jan 30, 2027 (PT).",
       "models_source_urls": [
         "https://docs.devin.ai/desktop/models",
         "https://cognition.com/blog/introducing-devin-desktop",
@@ -2502,7 +2552,7 @@
             "SWE-2 Flash"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "在 Pro、Max 与 Teams 套餐的 Devin Desktop 和 Devin CLI 中，SWE-2 Flash 与 SWE-2.1 免费使用且无截止日期；不适用于 Devin cloud sessions，SWE-2.1 Ultrafast 与 Voice 通话不适用。",
           "conditions_en": "SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans; excludes Devin cloud sessions, SWE-2.1 Ultrafast, and Voice calls.",
           "eligibility_zh": "Devin Pro、Max 或 Teams 付费订阅用户。",
@@ -2531,7 +2581,7 @@
       "note_zh": "Windsurf 已升级为 Devin Desktop；付费 self-serve 计划为完整模型可用性。额外用量按 API 价格购买，账号实际型号与收费以客户端为准。",
       "note_en": "Windsurf became Devin Desktop; paid self-serve plans have full model availability. Extra usage is purchased at API rates, with account-specific models and charges shown in the client.",
       "source_url": "https://devin.ai/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-12-10",
       "product_id": "devin",
       "product_name": "Devin / Windsurf",
@@ -2556,8 +2606,8 @@
         "SWE-2 Flash Medium",
         "SWE-2 High"
       ],
-      "models_note_zh": "2026-11-25 以渲染后的官方公开 self-serve 模型表复核；页面标注表内价格截至 2026-11-09，supported_models 列出全部 18 行。Pro / Max / Teams 为完整模型可用性；账号实际可用型号与收费仍以客户端 selector 为准。SWE-2 Flash Medium / High / Max 在 Desktop / CLI 免费至 2026-12-04 18:00 UTC（不含 cloud），其后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。SWE-2 在 self-serve Desktop / CLI 免费至 2026-12-01 00:00 Pacific time（不含）；12 月 1–31 日 Pacific time 每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05，其后标准价 $3 / $15 / $0.30。SWE-2.1 免费至 2026-12-09 00:00 Pacific time（不含）；12 月 9 日至 2027-01-30 为 $0.50 / $2.50 / $0.05，其后 $2 / $10 / $0.20。Ultrafast 不在优惠内，为 $5 / $25 / $0.50；cloud preview 至 12 月 22 日。Gemini 3.7 / 3.8 Flash 介绍价 $0.75 / $3.75 至 12 月 31 日（未给时区），其后 $1.50 / $7.50。Gemini 4 Argon 为 $2 / $10 / $0.10 至 12 月 1 日 08:00 UTC，其后 $4 / $20 / $0.20。Claude Fable 5.2 仅付费非试用计划并随 rollout 开放，$8 / $40 / $0.20 缓存读取 / $10 缓存写入，Fast 为 2×；launch-gift 标记不是折扣。官方表将 GPT-6 Sol 标准上下文价列为 $2 / $10，但正文称 GPT-5.6 Sol 自 11 月 21 日起为 $5 / $30；该官方页面冲突未解决，不擅自归一。Fusion 对配对中的每个模型分别计费。Voice mode 使用独立 agent model，消耗 quota / ACUs，不享受模型专属促销。GPT-6 超过 272K 的长上下文价与缓存维度以官方表为准；表中显示破折号时不补造缓存写入价。 2026-12-01 复核：SWE-2 self-serve 免费期（至 2026-11-30 PT）已结束，自 2026-12-01 至 2026-12-31（Pacific time）按优惠价输入 $0.50 / 输出 $2.50 / 缓存读取 $0.05 每百万 tokens 计费（之后恢复 $3/$15/$0.30）；Gemini 4 Argon 已于 2026-12-01 08:00 UTC 恢复常规价 $4 / $20 / $0.20。 2026-12-06 复核：SWE-2 Flash 免费期已于 2026-12-04 18:00 UTC 结束并转按标准价 $0.10 / $0.01 / $0.125 / $0.50 计费（文档表格正文仍残留 Free 字样，以顶部说明为准）。 2026-12-10 复核：官方文档更新确认 SWE-2 Flash 与 SWE-2.1 在 Pro、Max 和 Teams 套餐的 Devin Desktop 与 Devin CLI 中均为无截止期免费（不适用于 Devin cloud sessions）；Free 与 trial 计划的 SWE-2.1 免费期已于 2026-12-09 00:00 PST 结束。",
-      "models_note_en": "Public self-serve directory re-read in rendered form on 2026-11-25; the page labels its table prices as of 2026-11-09, and supported_models lists all 18 table rows. Pro/Max/Teams have full model availability; the client selector remains authoritative for account-specific availability and charged prices. SWE-2 Flash Medium/High/Max is free in Desktop/CLI through 2026-12-04 18:00 UTC (not cloud), then costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. SWE-2 is free for self-serve Desktop/CLI through 2026-12-01 00:00 Pacific time (exclusive); December 1–31 Pacific time costs $0.50 input, $2.50 output and $0.05 cache reads, then list pricing is $3/$15/$0.30. SWE-2.1 is free through 2026-12-09 00:00 Pacific time (exclusive); December 9–January 30 costs $0.50/$2.50/$0.05, then list pricing is $2/$10/$0.20. Ultrafast is excluded and costs $5/$25/$0.50; cloud preview runs through December 22. Gemini 3.7/3.8 Flash introductory rates are $0.75/$3.75 through December 31 (no timezone published), then $1.50/$7.50. Gemini 4 Argon is $2/$10/$0.10 through December 1 at 08:00 UTC, then $4/$20/$0.20. Claude Fable 5.2 is paid non-trial and rollout-dependent at $8 input, $40 output, $0.20 cache reads and $10 cache writes; Fast costs 2×, and the launch-gift badge is not a discount. The table lists GPT-6 Sol at $2/$10 standard-context rates while the prose says GPT-5.6 Sol changed to $5/$30 on November 21; this official-page conflict remains unresolved and is not normalized. Fusion bills each paired model separately. Voice mode uses a separate agent model and consumes quota/ACUs without model-specific promotions. GPT-6 long-context rates above 272K and cache dimensions follow the official table; no cache-write price is inferred where the table shows an em dash. Re-checked on 2026-12-01: SWE-2's free self-serve window ended Nov 30, 2026 PT and is billed from Dec 1 through Dec 31, 2026 PT at $0.50 input / $2.50 output / $0.05 cache reads per million tokens (list pricing $3/$15/$0.30 afterward); Gemini 4 Argon shifted at Dec 1, 2026 08:00 UTC to regular pricing ($4/$20/$0.20). Re-checked on 2026-12-06: SWE-2 Flash's free window ended at Dec 4, 2026 18:00 UTC and now bills at $0.10 / $0.01 / $0.125 / $0.50 (the main table row still displays Free, superseded by the header note). Re-checked on 2026-12-10: Official docs now specify that both SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans (excluding Devin cloud sessions); on Free and trial plans, SWE-2.1's free window ended at Dec 9, 2026 00:00 PST.",
+      "models_note_zh": "2026-11-25 以渲染后的官方公开 self-serve 模型表复核；页面标注表内价格截至 2026-11-09，supported_models 列出全部 18 行。Pro / Max / Teams 为完整模型可用性；账号实际可用型号与收费仍以客户端 selector 为准。SWE-2 Flash Medium / High / Max 在 Desktop / CLI 免费至 2026-12-04 18:00 UTC（不含 cloud），其后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。SWE-2 在 self-serve Desktop / CLI 免费至 2026-12-01 00:00 Pacific time（不含）；12 月 1–31 日 Pacific time 每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05，其后标准价 $3 / $15 / $0.30。SWE-2.1 免费至 2026-12-09 00:00 Pacific time（不含）；12 月 9 日至 2027-01-30 为 $0.50 / $2.50 / $0.05，其后 $2 / $10 / $0.20。Ultrafast 不在优惠内，为 $5 / $25 / $0.50；cloud preview 至 12 月 22 日。Gemini 3.7 / 3.8 Flash 介绍价 $0.75 / $3.75 至 12 月 31 日（未给时区），其后 $1.50 / $7.50。Gemini 4 Argon 为 $2 / $10 / $0.10 至 12 月 1 日 08:00 UTC，其后 $4 / $20 / $0.20。Claude Fable 5.2 仅付费非试用计划并随 rollout 开放，$8 / $40 / $0.20 缓存读取 / $10 缓存写入，Fast 为 2×；launch-gift 标记不是折扣。官方表将 GPT-6 Sol 标准上下文价列为 $2 / $10，但正文称 GPT-5.6 Sol 自 11 月 21 日起为 $5 / $30；该官方页面冲突未解决，不擅自归一。Fusion 对配对中的每个模型分别计费。Voice mode 使用独立 agent model，消耗 quota / ACUs，不享受模型专属促销。GPT-6 超过 272K 的长上下文价与缓存维度以官方表为准；表中显示破折号时不补造缓存写入价。 2026-12-01 复核：SWE-2 self-serve 免费期（至 2026-11-30 PT）已结束，自 2026-12-01 至 2026-12-31（Pacific time）按优惠价输入 $0.50 / 输出 $2.50 / 缓存读取 $0.05 每百万 tokens 计费（之后恢复 $3/$15/$0.30）；Gemini 4 Argon 已于 2026-12-01 08:00 UTC 恢复常规价 $4 / $20 / $0.20。 2026-12-06 复核：SWE-2 Flash 免费期已于 2026-12-04 18:00 UTC 结束并转按标准价 $0.10 / $0.01 / $0.125 / $0.50 计费（文档表格正文仍残留 Free 字样，以顶部说明为准）。 2026-12-10 复核：官方文档更新确认 SWE-2 Flash 与 SWE-2.1 在 Pro、Max 和 Teams 套餐的 Devin Desktop 与 Devin CLI 中均为无截止期免费（不适用于 Devin cloud sessions）；Free 与 trial 计划的 SWE-2.1 免费期已于 2026-12-09 00:00 PST 结束。 2026-12-22 核验 docs.devin.ai/desktop/models：SWE-2 与 SWE-2.1 在 Pro/Max/Teams 的 Devin Desktop 与 CLI 免费无截止日（不含 cloud sessions）；试用套餐 SWE-2 至 2026-12-31（PT）为 $0.50/$2.50/$0.05，SWE-2.1 自 2026-12-09 至 2027-01-30（PT）为 $0.50/$2.50/$0.05。",
+      "models_note_en": "Public self-serve directory re-read in rendered form on 2026-11-25; the page labels its table prices as of 2026-11-09, and supported_models lists all 18 table rows. Pro/Max/Teams have full model availability; the client selector remains authoritative for account-specific availability and charged prices. SWE-2 Flash Medium/High/Max is free in Desktop/CLI through 2026-12-04 18:00 UTC (not cloud), then costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. SWE-2 is free for self-serve Desktop/CLI through 2026-12-01 00:00 Pacific time (exclusive); December 1–31 Pacific time costs $0.50 input, $2.50 output and $0.05 cache reads, then list pricing is $3/$15/$0.30. SWE-2.1 is free through 2026-12-09 00:00 Pacific time (exclusive); December 9–January 30 costs $0.50/$2.50/$0.05, then list pricing is $2/$10/$0.20. Ultrafast is excluded and costs $5/$25/$0.50; cloud preview runs through December 22. Gemini 3.7/3.8 Flash introductory rates are $0.75/$3.75 through December 31 (no timezone published), then $1.50/$7.50. Gemini 4 Argon is $2/$10/$0.10 through December 1 at 08:00 UTC, then $4/$20/$0.20. Claude Fable 5.2 is paid non-trial and rollout-dependent at $8 input, $40 output, $0.20 cache reads and $10 cache writes; Fast costs 2×, and the launch-gift badge is not a discount. The table lists GPT-6 Sol at $2/$10 standard-context rates while the prose says GPT-5.6 Sol changed to $5/$30 on November 21; this official-page conflict remains unresolved and is not normalized. Fusion bills each paired model separately. Voice mode uses a separate agent model and consumes quota/ACUs without model-specific promotions. GPT-6 long-context rates above 272K and cache dimensions follow the official table; no cache-write price is inferred where the table shows an em dash. Re-checked on 2026-12-01: SWE-2's free self-serve window ended Nov 30, 2026 PT and is billed from Dec 1 through Dec 31, 2026 PT at $0.50 input / $2.50 output / $0.05 cache reads per million tokens (list pricing $3/$15/$0.30 afterward); Gemini 4 Argon shifted at Dec 1, 2026 08:00 UTC to regular pricing ($4/$20/$0.20). Re-checked on 2026-12-06: SWE-2 Flash's free window ended at Dec 4, 2026 18:00 UTC and now bills at $0.10 / $0.01 / $0.125 / $0.50 (the main table row still displays Free, superseded by the header note). Re-checked on 2026-12-10: Official docs now specify that both SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans (excluding Devin cloud sessions); on Free and trial plans, SWE-2.1's free window ended at Dec 9, 2026 00:00 PST. Verified 2026-12-22 at docs.devin.ai/desktop/models: SWE-2 and SWE-2.1 are free with no end date in Devin Desktop and CLI on Pro/Max/Teams (excluding cloud sessions); on trial plans, SWE-2 is $0.50/$2.50/$0.05 through Dec 31, 2026 (PT) and SWE-2.1 is $0.50/$2.50/$0.05 from Dec 9, 2026 through Jan 30, 2027 (PT).",
       "models_source_urls": [
         "https://docs.devin.ai/desktop/models",
         "https://cognition.com/blog/introducing-devin-desktop",
@@ -2640,7 +2690,7 @@
             "SWE-2 Flash"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "在 Pro、Max 与 Teams 套餐的 Devin Desktop 和 Devin CLI 中，SWE-2 Flash 与 SWE-2.1 免费使用且无截止日期；不适用于 Devin cloud sessions，SWE-2.1 Ultrafast 与 Voice 通话不适用。",
           "conditions_en": "SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans; excludes Devin cloud sessions, SWE-2.1 Ultrafast, and Voice calls.",
           "eligibility_zh": "Devin Pro、Max 或 Teams 付费订阅用户。",
@@ -2669,7 +2719,7 @@
       "note_zh": "Windsurf 已升级为 Devin Desktop；付费 self-serve 计划为完整模型可用性。额外用量按 API 价格购买，账号实际型号与收费以客户端为准。",
       "note_en": "Windsurf became Devin Desktop; paid self-serve plans have full model availability. Extra usage is purchased at API rates, with account-specific models and charges shown in the client.",
       "source_url": "https://devin.ai/pricing",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-12-10",
       "product_id": "devin",
       "product_name": "Devin / Windsurf",
@@ -2694,8 +2744,8 @@
         "SWE-2 Flash Medium",
         "SWE-2 High"
       ],
-      "models_note_zh": "2026-11-25 以渲染后的官方公开 self-serve 模型表复核；页面标注表内价格截至 2026-11-09，supported_models 列出全部 18 行。Pro / Max / Teams 为完整模型可用性；账号实际可用型号与收费仍以客户端 selector 为准。SWE-2 Flash Medium / High / Max 在 Desktop / CLI 免费至 2026-12-04 18:00 UTC（不含 cloud），其后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。SWE-2 在 self-serve Desktop / CLI 免费至 2026-12-01 00:00 Pacific time（不含）；12 月 1–31 日 Pacific time 每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05，其后标准价 $3 / $15 / $0.30。SWE-2.1 免费至 2026-12-09 00:00 Pacific time（不含）；12 月 9 日至 2027-01-30 为 $0.50 / $2.50 / $0.05，其后 $2 / $10 / $0.20。Ultrafast 不在优惠内，为 $5 / $25 / $0.50；cloud preview 至 12 月 22 日。Gemini 3.7 / 3.8 Flash 介绍价 $0.75 / $3.75 至 12 月 31 日（未给时区），其后 $1.50 / $7.50。Gemini 4 Argon 为 $2 / $10 / $0.10 至 12 月 1 日 08:00 UTC，其后 $4 / $20 / $0.20。Claude Fable 5.2 仅付费非试用计划并随 rollout 开放，$8 / $40 / $0.20 缓存读取 / $10 缓存写入，Fast 为 2×；launch-gift 标记不是折扣。官方表将 GPT-6 Sol 标准上下文价列为 $2 / $10，但正文称 GPT-5.6 Sol 自 11 月 21 日起为 $5 / $30；该官方页面冲突未解决，不擅自归一。Fusion 对配对中的每个模型分别计费。Voice mode 使用独立 agent model，消耗 quota / ACUs，不享受模型专属促销。GPT-6 超过 272K 的长上下文价与缓存维度以官方表为准；表中显示破折号时不补造缓存写入价。 Teams 每名成员还可同时运行最多 2 个 Free（powered by SWE-2）cloud sessions；其他模式照常计费。 2026-12-01 复核：SWE-2 self-serve 免费期（至 2026-11-30 PT）已结束，自 2026-12-01 至 2026-12-31（Pacific time）按优惠价输入 $0.50 / 输出 $2.50 / 缓存读取 $0.05 每百万 tokens 计费（之后恢复 $3/$15/$0.30）；Gemini 4 Argon 已于 2026-12-01 08:00 UTC 恢复常规价 $4 / $20 / $0.20。 2026-12-06 复核：SWE-2 Flash 免费期已于 2026-12-04 18:00 UTC 结束并转按标准价 $0.10 / $0.01 / $0.125 / $0.50 计费（文档表格正文仍残留 Free 字样，以顶部说明为准）。 2026-12-10 复核：官方文档更新确认 SWE-2 Flash 与 SWE-2.1 在 Pro、Max 和 Teams 套餐的 Devin Desktop 与 Devin CLI 中均为无截止期免费（不适用于 Devin cloud sessions）；Free 与 trial 计划的 SWE-2.1 免费期已于 2026-12-09 00:00 PST 结束。",
-      "models_note_en": "Public self-serve directory re-read in rendered form on 2026-11-25; the page labels its table prices as of 2026-11-09, and supported_models lists all 18 table rows. Pro/Max/Teams have full model availability; the client selector remains authoritative for account-specific availability and charged prices. SWE-2 Flash Medium/High/Max is free in Desktop/CLI through 2026-12-04 18:00 UTC (not cloud), then costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. SWE-2 is free for self-serve Desktop/CLI through 2026-12-01 00:00 Pacific time (exclusive); December 1–31 Pacific time costs $0.50 input, $2.50 output and $0.05 cache reads, then list pricing is $3/$15/$0.30. SWE-2.1 is free through 2026-12-09 00:00 Pacific time (exclusive); December 9–January 30 costs $0.50/$2.50/$0.05, then list pricing is $2/$10/$0.20. Ultrafast is excluded and costs $5/$25/$0.50; cloud preview runs through December 22. Gemini 3.7/3.8 Flash introductory rates are $0.75/$3.75 through December 31 (no timezone published), then $1.50/$7.50. Gemini 4 Argon is $2/$10/$0.10 through December 1 at 08:00 UTC, then $4/$20/$0.20. Claude Fable 5.2 is paid non-trial and rollout-dependent at $8 input, $40 output, $0.20 cache reads and $10 cache writes; Fast costs 2×, and the launch-gift badge is not a discount. The table lists GPT-6 Sol at $2/$10 standard-context rates while the prose says GPT-5.6 Sol changed to $5/$30 on November 21; this official-page conflict remains unresolved and is not normalized. Fusion bills each paired model separately. Voice mode uses a separate agent model and consumes quota/ACUs without model-specific promotions. GPT-6 long-context rates above 272K and cache dimensions follow the official table; no cache-write price is inferred where the table shows an em dash. Teams also lets each member run up to two concurrent Free (powered by SWE-2) cloud sessions; other modes bill normally. Re-checked on 2026-12-01: SWE-2's free self-serve window ended Nov 30, 2026 PT and is billed from Dec 1 through Dec 31, 2026 PT at $0.50 input / $2.50 output / $0.05 cache reads per million tokens (list pricing $3/$15/$0.30 afterward); Gemini 4 Argon shifted at Dec 1, 2026 08:00 UTC to regular pricing ($4/$20/$0.20). Re-checked on 2026-12-06: SWE-2 Flash's free window ended at Dec 4, 2026 18:00 UTC and now bills at $0.10 / $0.01 / $0.125 / $0.50 (the main table row still displays Free, superseded by the header note). Re-checked on 2026-12-10: Official docs now specify that both SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans (excluding Devin cloud sessions); on Free and trial plans, SWE-2.1's free window ended at Dec 9, 2026 00:00 PST.",
+      "models_note_zh": "2026-11-25 以渲染后的官方公开 self-serve 模型表复核；页面标注表内价格截至 2026-11-09，supported_models 列出全部 18 行。Pro / Max / Teams 为完整模型可用性；账号实际可用型号与收费仍以客户端 selector 为准。SWE-2 Flash Medium / High / Max 在 Desktop / CLI 免费至 2026-12-04 18:00 UTC（不含 cloud），其后每百万 tokens 输入 $0.10、缓存读取 $0.01、缓存写入 $0.125、输出 $0.50。SWE-2 在 self-serve Desktop / CLI 免费至 2026-12-01 00:00 Pacific time（不含）；12 月 1–31 日 Pacific time 每百万 tokens 输入 $0.50、输出 $2.50、缓存读取 $0.05，其后标准价 $3 / $15 / $0.30。SWE-2.1 免费至 2026-12-09 00:00 Pacific time（不含）；12 月 9 日至 2027-01-30 为 $0.50 / $2.50 / $0.05，其后 $2 / $10 / $0.20。Ultrafast 不在优惠内，为 $5 / $25 / $0.50；cloud preview 至 12 月 22 日。Gemini 3.7 / 3.8 Flash 介绍价 $0.75 / $3.75 至 12 月 31 日（未给时区），其后 $1.50 / $7.50。Gemini 4 Argon 为 $2 / $10 / $0.10 至 12 月 1 日 08:00 UTC，其后 $4 / $20 / $0.20。Claude Fable 5.2 仅付费非试用计划并随 rollout 开放，$8 / $40 / $0.20 缓存读取 / $10 缓存写入，Fast 为 2×；launch-gift 标记不是折扣。官方表将 GPT-6 Sol 标准上下文价列为 $2 / $10，但正文称 GPT-5.6 Sol 自 11 月 21 日起为 $5 / $30；该官方页面冲突未解决，不擅自归一。Fusion 对配对中的每个模型分别计费。Voice mode 使用独立 agent model，消耗 quota / ACUs，不享受模型专属促销。GPT-6 超过 272K 的长上下文价与缓存维度以官方表为准；表中显示破折号时不补造缓存写入价。 Teams 每名成员还可同时运行最多 2 个 Free（powered by SWE-2）cloud sessions；其他模式照常计费。 2026-12-01 复核：SWE-2 self-serve 免费期（至 2026-11-30 PT）已结束，自 2026-12-01 至 2026-12-31（Pacific time）按优惠价输入 $0.50 / 输出 $2.50 / 缓存读取 $0.05 每百万 tokens 计费（之后恢复 $3/$15/$0.30）；Gemini 4 Argon 已于 2026-12-01 08:00 UTC 恢复常规价 $4 / $20 / $0.20。 2026-12-06 复核：SWE-2 Flash 免费期已于 2026-12-04 18:00 UTC 结束并转按标准价 $0.10 / $0.01 / $0.125 / $0.50 计费（文档表格正文仍残留 Free 字样，以顶部说明为准）。 2026-12-10 复核：官方文档更新确认 SWE-2 Flash 与 SWE-2.1 在 Pro、Max 和 Teams 套餐的 Devin Desktop 与 Devin CLI 中均为无截止期免费（不适用于 Devin cloud sessions）；Free 与 trial 计划的 SWE-2.1 免费期已于 2026-12-09 00:00 PST 结束。 2026-12-22 核验 docs.devin.ai/desktop/models：SWE-2 与 SWE-2.1 在 Pro/Max/Teams 的 Devin Desktop 与 CLI 免费无截止日（不含 cloud sessions）；试用套餐 SWE-2 至 2026-12-31（PT）为 $0.50/$2.50/$0.05，SWE-2.1 自 2026-12-09 至 2027-01-30（PT）为 $0.50/$2.50/$0.05。",
+      "models_note_en": "Public self-serve directory re-read in rendered form on 2026-11-25; the page labels its table prices as of 2026-11-09, and supported_models lists all 18 table rows. Pro/Max/Teams have full model availability; the client selector remains authoritative for account-specific availability and charged prices. SWE-2 Flash Medium/High/Max is free in Desktop/CLI through 2026-12-04 18:00 UTC (not cloud), then costs $0.10 input, $0.01 cache reads, $0.125 cache writes and $0.50 output per million tokens. SWE-2 is free for self-serve Desktop/CLI through 2026-12-01 00:00 Pacific time (exclusive); December 1–31 Pacific time costs $0.50 input, $2.50 output and $0.05 cache reads, then list pricing is $3/$15/$0.30. SWE-2.1 is free through 2026-12-09 00:00 Pacific time (exclusive); December 9–January 30 costs $0.50/$2.50/$0.05, then list pricing is $2/$10/$0.20. Ultrafast is excluded and costs $5/$25/$0.50; cloud preview runs through December 22. Gemini 3.7/3.8 Flash introductory rates are $0.75/$3.75 through December 31 (no timezone published), then $1.50/$7.50. Gemini 4 Argon is $2/$10/$0.10 through December 1 at 08:00 UTC, then $4/$20/$0.20. Claude Fable 5.2 is paid non-trial and rollout-dependent at $8 input, $40 output, $0.20 cache reads and $10 cache writes; Fast costs 2×, and the launch-gift badge is not a discount. The table lists GPT-6 Sol at $2/$10 standard-context rates while the prose says GPT-5.6 Sol changed to $5/$30 on November 21; this official-page conflict remains unresolved and is not normalized. Fusion bills each paired model separately. Voice mode uses a separate agent model and consumes quota/ACUs without model-specific promotions. GPT-6 long-context rates above 272K and cache dimensions follow the official table; no cache-write price is inferred where the table shows an em dash. Teams also lets each member run up to two concurrent Free (powered by SWE-2) cloud sessions; other modes bill normally. Re-checked on 2026-12-01: SWE-2's free self-serve window ended Nov 30, 2026 PT and is billed from Dec 1 through Dec 31, 2026 PT at $0.50 input / $2.50 output / $0.05 cache reads per million tokens (list pricing $3/$15/$0.30 afterward); Gemini 4 Argon shifted at Dec 1, 2026 08:00 UTC to regular pricing ($4/$20/$0.20). Re-checked on 2026-12-06: SWE-2 Flash's free window ended at Dec 4, 2026 18:00 UTC and now bills at $0.10 / $0.01 / $0.125 / $0.50 (the main table row still displays Free, superseded by the header note). Re-checked on 2026-12-10: Official docs now specify that both SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans (excluding Devin cloud sessions); on Free and trial plans, SWE-2.1's free window ended at Dec 9, 2026 00:00 PST. Verified 2026-12-22 at docs.devin.ai/desktop/models: SWE-2 and SWE-2.1 are free with no end date in Devin Desktop and CLI on Pro/Max/Teams (excluding cloud sessions); on trial plans, SWE-2 is $0.50/$2.50/$0.05 through Dec 31, 2026 (PT) and SWE-2.1 is $0.50/$2.50/$0.05 from Dec 9, 2026 through Jan 30, 2027 (PT).",
       "models_source_urls": [
         "https://docs.devin.ai/desktop/models",
         "https://cognition.com/blog/introducing-devin-desktop",
@@ -2798,7 +2848,7 @@
             "SWE-2 Flash"
           ],
           "source_url": "https://docs.devin.ai/desktop/models",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-22",
           "conditions_zh": "在 Pro、Max 与 Teams 套餐的 Devin Desktop 和 Devin CLI 中，SWE-2 Flash 与 SWE-2.1 免费使用且无截止日期；不适用于 Devin cloud sessions，SWE-2.1 Ultrafast 与 Voice 通话不适用。",
           "conditions_en": "SWE-2 Flash and SWE-2.1 are free with no end date in Devin Desktop and Devin CLI on Pro, Max, and Teams plans; excludes Devin cloud sessions, SWE-2.1 Ultrafast, and Voice calls.",
           "eligibility_zh": "Devin Pro、Max 或 Teams 付费订阅用户。",
@@ -3106,7 +3156,7 @@
       "note_zh": "官方提供 SSO / OIDC / SCIM、审计日志、SLA、专属支持、模型 / 提供商控制与 Shared Private Gateway BYOK；订阅金额需联系销售。AI usage、credits、Kilo Pass 与单独计费服务不包含在 Cursor Exodus 的 $0 订阅优惠中。一次性与自动 credits 充值、月付 / 年付 Kilo Pass 收取不退还的 5% 处理费；Teams / Enterprise 席位订阅及 invoice、wire、ACH 付款豁免。",
       "note_en": "Official features include SSO/OIDC/SCIM, audit logs, SLA, dedicated support, model/provider controls and Shared Private Gateway BYOK; subscription pricing requires sales. AI usage, credits, Kilo Pass and separately billed services are excluded from the $0 Cursor Exodus subscription offer. A non-refundable 5% processing fee applies to one-off and automatic credit top-ups and monthly/annual Kilo Pass purchases. Teams/Enterprise seat subscriptions and invoice, wire or ACH payments are exempt.",
       "source_url": "https://kilo.ai/pricing",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-22",
       "updated_at": "2026-12-01",
       "product_id": "kilo-code",
       "product_name": "Kilo Code",
@@ -3141,7 +3191,7 @@
             "Eligible ChatGPT subscription models"
           ],
           "source_url": "https://kilo.ai/cursor-exodus",
-          "checked_at": "2026-12-13",
+          "checked_at": "2026-12-22",
           "conditions_zh": "获批后 Kilo Enterprise 订阅费为 $0，覆盖符合条件的有效付费 Cursor Enterprise 合同剩余期限，最长 12 个月；席位数按遮盖合同中的 Cursor 席位数 1:1 匹配。AI usage、usage credits、Kilo Pass 与单独计费服务不含在内。需签署有效合同声明并提交仅保留客户名、档位、席位数与合同结束日的遮盖证明；提交申请不等于自动批准，优惠可由官方修改或撤销，也不取消或报销 Cursor 合同。",
           "conditions_en": "For approved customers, the Kilo Enterprise subscription fee is $0 for the remainder of an eligible active paid Cursor Enterprise contract, up to 12 months, with seats matched 1:1 to the redacted Cursor contract. AI usage, usage credits, Kilo Pass and separately billed services are excluded. A signed active-contract attestation and redacted proof showing only customer name, tier, seat count and contract end date are required. Submission is not approval; the discretionary offer may be changed or withdrawn and does not cancel or reimburse Cursor.",
           "eligibility_zh": "持有效付费 Cursor Enterprise 合同的公司团队；须在 2026-11-30 前提交申请并满足官方审核，后续商业条款需另行确认。",
@@ -4638,7 +4688,7 @@
       "note_en": "Standard reference rates: $1.40 input, $1.40 cache write (1× input), $0.26 cache read, and $4.40 output per million tokens, settled at 1 USD = 1,000,000 Credits. Currently listed at 15% OFF on B.AI's promotions page.",
       "source_url": "https://docs.b.ai/llmservice/models/glm-5-4/",
       "checked_at": "2026-12-13",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-22",
       "offers": [
         {
           "id": "fifteen-percent-promotion",
@@ -4679,6 +4729,23 @@
             "comparison_zh": "相同平台、型号、币种及每百万 tokens 单位的标准价与活动价比较",
             "comparison_en": "Same platform, model, currency and per-million-token units for standard and promotional rates"
           }
+        },
+        {
+          "id": "thirty-five-percent-promotion",
+          "type": "discount",
+          "kind": "promotion",
+          "status": "pending",
+          "models": [
+            "GLM-5.4"
+          ],
+          "source_url": "https://x.com/BAI_AGI/status/2135324465969959308",
+          "checked_at": "2026-12-22",
+          "conditions_zh": "2026-12-22 官方 X 双语公告称 GLM-5.4 折扣由 8.5 折升级至 6.5 折（立省 35%），API 与 Chat 双端同步享受；因本轮 docs.b.ai 促销页超时未能直连核对折后单价与配额条款，暂标待核验。",
+          "conditions_en": "B.AI's 2026-12-22 bilingual X posts announce increasing the GLM-5.4 discount from 15% off to 35% off across API and Chat; kept pending until docs.b.ai promotions page is reachable to verify exact discounted rates and quota terms.",
+          "eligibility_zh": "B.AI API 与 Chat 用户（具体配额与条款待官网核验）",
+          "eligibility_en": "B.AI API and Chat users (exact quota terms pending docs verification)",
+          "card_required": "unknown",
+          "ends_at": null
         }
       ]
     },
@@ -7584,6 +7651,28 @@
           }
         }
       ]
+    },
+    {
+      "id": "gemini-decision-2",
+      "category": "api",
+      "provider": "Google",
+      "name": "Gemini Decision 2",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 0.1,
+        "output": 0,
+        "cached": null,
+        "cache_write": null
+      },
+      "scope_zh": "Gemini Decisions API · 原生多模态",
+      "scope_en": "Gemini Decisions API · Native multimodal",
+      "note_zh": "2026-12-15 官方公告：输入 $0.10 / 百万 tokens，输出 $0（零输出 token 计费），支持文本、图像、音频、视频与 PDF；已上线 Google AI Studio 与 Gemini for business 公测。",
+      "note_en": "Per Google's 2026-12-15 launch post: $0.10 per million input tokens and $0 output tokens, supporting native text, image, audio, video, and PDF inputs. Available in Google AI Studio and Gemini for business public preview.",
+      "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "checked_at": "2026-12-22",
+      "updated_at": "2026-12-15"
     }
   ]
 }

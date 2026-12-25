@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-25",
   "plans": [
     {
       "id": "gpt-6-astra",
@@ -898,10 +898,10 @@
       },
       "scope_zh": "2,000 credits / 5 小时 · 10,000 / 周",
       "scope_en": "2,000 credits / 5 hours · 10,000 / week",
-      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-10-25 复核：官方概述页标明套餐“每月 18 美元起”（Starting at just 18 USD per month）并确认各档 credits 与模型路由不变；各档完整结算价在需登录的订阅页展示，仍待核验。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Lite $12.6/月（原标 $18），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
-      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-10-25: the official overview states plans \"Starting at just 18 USD per month\" and confirms tier credits and model routing unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
+      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-10-25 复核：官方概述页标明套餐“每月 18 美元起”（Starting at just 18 USD per month）并确认各档 credits 与模型路由不变；各档完整结算价在需登录的订阅页展示，仍待核验。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Lite $12.6/月（原标 $18），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。 2026-12-25 复核概述页（docs.z.ai/devpack/overview）：GLM-5.3-Flash 全时段半价限时优惠已明确延期并写明“From November 24, 2026 to January 31, 2027”；档位结算价仍须登录订阅页核验。",
+      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-10-25: the official overview states plans \"Starting at just 18 USD per month\" and confirms tier credits and model routing unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending. Re-checked Dec 25, 2026 on docs.z.ai/devpack/overview: the GLM-5.3-Flash 50% credit promo is now explicitly dated 'From November 24, 2026 to January 31, 2027'; full per-tier checkout prices remain behind login.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-22",
+      "checked_at": "2026-12-25",
       "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
@@ -929,9 +929,9 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-22",
+          "checked_at": "2026-12-25",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
-          "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
+          "conditions_en": "The official page shows that from November 24, 2026 to January 31, 2027, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
           "eligibility_en": "All GLM Coding Plan users; applies only to plan credit consumption, not standard Model API billing.",
           "card_required": "yes",
@@ -939,8 +939,8 @@
           "quota_en": "GLM-5.3-Flash standard credit multipliers: 2.3 input, 0.56 cached input and 8 output; promotional multipliers: 1.15, 0.28 and 4.",
           "starts_at": null,
           "ends_at": null,
-          "end_note_zh": "官方页面显示“November 24 to December 24”，未注明年份、具体结束时刻或时区；不补造 ISO 截止时间。",
-          "end_note_en": "The official page says “November 24 to December 24” without a year, exact end time or timezone; no ISO end timestamp has been inferred."
+          "end_note_zh": "2026-12-25 复核官方页面已更新为“From November 24, 2026 to January 31, 2027”（已明确年份与延期），但仍未注明具体结束时刻或时区；不补造 ISO 截止时间。",
+          "end_note_en": "Re-checked Dec 25, 2026: the official page now says 'From November 24, 2026 to January 31, 2027' (year and extension confirmed), still without exact cutoff time or timezone; no ISO end timestamp inferred."
         }
       ]
     },
@@ -957,10 +957,10 @@
       },
       "scope_zh": "12,000 credits / 5 小时 · 60,000 / 周",
       "scope_en": "12,000 credits / 5 hours · 60,000 / week",
-      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Pro $56/月（原标 $80），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
-      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
+      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Pro $56/月（原标 $80），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。 2026-12-25 复核概述页（docs.z.ai/devpack/overview）：GLM-5.3-Flash 全时段半价限时优惠已明确延期并写明“From November 24, 2026 to January 31, 2027”；档位结算价仍须登录订阅页核验。",
+      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending. Re-checked Dec 25, 2026 on docs.z.ai/devpack/overview: the GLM-5.3-Flash 50% credit promo is now explicitly dated 'From November 24, 2026 to January 31, 2027'; full per-tier checkout prices remain behind login.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-22",
+      "checked_at": "2026-12-25",
       "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
@@ -988,9 +988,9 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-22",
+          "checked_at": "2026-12-25",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
-          "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
+          "conditions_en": "The official page shows that from November 24, 2026 to January 31, 2027, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
           "eligibility_en": "All GLM Coding Plan users; applies only to plan credit consumption, not standard Model API billing.",
           "card_required": "yes",
@@ -998,8 +998,8 @@
           "quota_en": "GLM-5.3-Flash standard credit multipliers: 2.3 input, 0.56 cached input and 8 output; promotional multipliers: 1.15, 0.28 and 4.",
           "starts_at": null,
           "ends_at": null,
-          "end_note_zh": "官方页面显示“November 24 to December 24”，未注明年份、具体结束时刻或时区；不补造 ISO 截止时间。",
-          "end_note_en": "The official page says “November 24 to December 24” without a year, exact end time or timezone; no ISO end timestamp has been inferred."
+          "end_note_zh": "2026-12-25 复核官方页面已更新为“From November 24, 2026 to January 31, 2027”（已明确年份与延期），但仍未注明具体结束时刻或时区；不补造 ISO 截止时间。",
+          "end_note_en": "Re-checked Dec 25, 2026: the official page now says 'From November 24, 2026 to January 31, 2027' (year and extension confirmed), still without exact cutoff time or timezone; no ISO end timestamp inferred."
         }
       ]
     },
@@ -1016,10 +1016,10 @@
       },
       "scope_zh": "28,000 credits / 5 小时 · 140,000 / 周",
       "scope_en": "28,000 credits / 5 hours · 140,000 / week",
-      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Max $117.6/月（原标 $168），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。",
-      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending.",
+      "note_zh": "保留官方 credits 额度，档位完整结算价待核验；credits 不等于 tokens。常规非高峰按半价扣 credits，高峰为周一至周五北京时间 14:00–18:00。2026-09-25 至 10-07 全天半价活动已结束。自 2026-10-16 起，标准模型 API 与 Coding Plan 的 API Key 分开管理：标准密钥在编码工具中也不消耗 Coding Plan 额度、可能按量计费；Coding Plan 密钥按套餐额度计费，切换端点不改变计费类型；存量密钥自动归类，无需替换。 2026-11-17 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），各档 credits、模型路由与非高峰半价（高峰为周一至周五 14:00–18:00 UTC+8）不变；各档完整结算价仍在需登录的订阅页展示，保持待核验。  2026-11-21 复核：概述页仍标明“每月 18 美元起”（Starting at just 18 USD per month），官方 API 价格页同称套餐自每月 18 美元起；各档 credits、模型路由与非高峰半价不变。2026-04-21 官方迁移公告列示参考月价 Lite $18 / Pro $72 / Max $160（注明仅供参考）；各档当前结算价仍在需登录的订阅页展示，保持待核验。 2026-11-26 复核：官方概述页仍显示套餐每月 18 美元起、三档模型与 credits 倍率不变；完整档位结算价仍需登录，保持待核验。Flash 优惠页仍只写 11 月 24 日至 12 月 24 日，未补造年份、截止时刻或时区。 2026-12-01 复核：DevPack 概述页仍维持每月 18 美元起与 GLM-5.3-Flash 半价文案，未补充年份、截止时刻或完整三档结算价，继续保持待核验。 2026-12-04 复核：DevPack 概述页维持三档 credits 与 Flash 半价文案（仍缺年份与具体截止时刻）；ZCode 英文官网（zcode.z.ai/en）公开展示了 Max $117.6/月（原标 $168），并注明最终条款以 z.ai 为准，z.ai 订阅页仍需登录核验，故保持待核验。 2026-12-25 复核概述页（docs.z.ai/devpack/overview）：GLM-5.3-Flash 全时段半价限时优惠已明确延期并写明“From November 24, 2026 to January 31, 2027”；档位结算价仍须登录订阅页核验。",
+      "note_en": "Official credit allowances are retained; complete tier checkout prices remain unverified. Credits are not tokens. Off-peak usage consumes half the credits; peak hours are Monday–Friday, 14:00–18:00 UTC+8. The all-day half-credit campaign of September 25–October 7, 2026 has ended. Since October 16, 2026, standard API and Coding Plan keys are managed separately: a Standard key used in coding tools does not consume Coding Plan quota and may incur pay-as-you-go charges; Coding Plan keys bill against plan quota, and switching endpoints does not change the billing type; existing keys are classified automatically and need no replacement. Re-checked on 2026-11-17: the overview still states plans \"Starting at just 18 USD per month\" and confirms tier credits, model routing and off-peak half-credit billing (peak Monday–Friday 14:00–18:00 UTC+8) unchanged; full per-tier checkout prices remain behind the login-only subscribe page and stay pending.  Re-checked on 2026-11-21: the overview still states plans \"Starting at just 18 USD per month\" and the official API pricing page likewise says plans start at $18 per month; tier credits, model routing and off-peak half-credit billing are unchanged. The official April 21, 2026 migration notice lists reference monthly prices of Lite $18 / Pro $72 / Max $160 (marked for reference only); current per-tier checkout prices remain behind the login-only subscribe page and stay pending. Re-checked on 2026-11-26: the official overview still says plans start at $18 per month and confirms the three tiers’ models and credit multipliers; complete tier checkout prices remain login-gated and pending. The Flash promotion still gives only November 24 to December 24, with no year, cutoff time or timezone inferred. Re-checked on 2026-12-01: the DevPack overview still states 'Starting at just 18 USD per month' and the GLM-5.3-Flash 50% credit discount without year, cutoff time, or all-tier checkout prices, so status remains pending. Re-checked on 2026-12-04: the DevPack overview keeps the same credit tiers and undated Flash half-credit offer; ZCode's public site (zcode.z.ai/en) displays promotional/list monthly pricing ($12.6/$18 Lite, $56/$80 Pro, $117.6/$168 Max) noting final details are shown on z.ai, while z.ai checkout remains login-gated, so status stays pending. Re-checked Dec 25, 2026 on docs.z.ai/devpack/overview: the GLM-5.3-Flash 50% credit promo is now explicitly dated 'From November 24, 2026 to January 31, 2027'; full per-tier checkout prices remain behind login.",
       "source_url": "https://docs.z.ai/devpack/overview",
-      "checked_at": "2026-12-22",
+      "checked_at": "2026-12-25",
       "updated_at": "2026-12-04",
       "product_id": "glm-coding-plan",
       "product_name": "GLM Coding Plan",
@@ -1047,9 +1047,9 @@
             "GLM-5.3-Flash"
           ],
           "source_url": "https://docs.z.ai/devpack/overview",
-          "checked_at": "2026-12-22",
+          "checked_at": "2026-12-25",
           "conditions_zh": "官方页面显示 11 月 24 日至 12 月 24 日期间，GLM-5.3-Flash 的 Coding Plan credits 消耗按标准费率的 50% 结算，即可用额度翻倍。该优惠不改变 Model API 的 Token 价格；活动年份、结束时刻与时区未注明，因此保持待核验。 非高峰时段按标准 credits 费率的 50% 扣减；高峰为周一至周五 14:00–18:00（UTC+8）。",
-          "conditions_en": "The official page shows that from November 24 to December 24, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
+          "conditions_en": "The official page shows that from November 24, 2026 to January 31, 2027, GLM-5.3-Flash consumes Coding Plan credits at 50% of the standard rate, effectively doubling available quota. It does not change Model API token prices. The year, exact end time and timezone are not stated, so the offer remains pending. Off-peak usage consumes 50% of the standard credit rate; peak hours are Monday–Friday, 14:00–18:00 UTC+8.",
           "eligibility_zh": "所有 GLM Coding Plan 用户；仅适用于套餐 credits 消耗，不适用于标准 Model API 计费。",
           "eligibility_en": "All GLM Coding Plan users; applies only to plan credit consumption, not standard Model API billing.",
           "card_required": "yes",
@@ -1057,8 +1057,8 @@
           "quota_en": "GLM-5.3-Flash standard credit multipliers: 2.3 input, 0.56 cached input and 8 output; promotional multipliers: 1.15, 0.28 and 4.",
           "starts_at": null,
           "ends_at": null,
-          "end_note_zh": "官方页面显示“November 24 to December 24”，未注明年份、具体结束时刻或时区；不补造 ISO 截止时间。",
-          "end_note_en": "The official page says “November 24 to December 24” without a year, exact end time or timezone; no ISO end timestamp has been inferred."
+          "end_note_zh": "2026-12-25 复核官方页面已更新为“From November 24, 2026 to January 31, 2027”（已明确年份与延期），但仍未注明具体结束时刻或时区；不补造 ISO 截止时间。",
+          "end_note_en": "Re-checked Dec 25, 2026: the official page now says 'From November 24, 2026 to January 31, 2027' (year and extension confirmed), still without exact cutoff time or timezone; no ISO end timestamp inferred."
         }
       ]
     },
@@ -4407,30 +4407,29 @@
       "billing": "token",
       "status": "verified",
       "price": {
-        "input": 0,
-        "output": 0,
-        "cached": 0,
+        "input": 0.3,
+        "output": 1.2,
+        "cached": 0.015,
         "cache_write": null
       },
-      "scope_zh": "国内 API · 限时免费至 2026-12-15 · XingChenAGI/Xing4.1-Preview",
-      "scope_en": "Domestic API · free through 2026-12-15 · XingChenAGI/Xing4.1-Preview",
-      "note_zh": "中国电信星辰大模型千亿参数开源 MoE 模型（总参数 285B、激活 17B，1M 上下文）。2026-12-01 官方定价页在上线免费期内展示输入/输出/缓存均为免费（0 元）；官方上线公告确认 2026-12-01 至 2026-12-15 免费调用，2026-12-16 至 2026-12-20 享限时 2 折优惠。标准人民币原价尚未公开；未单列缓存写入价，不视为常规永久免费。",
-      "note_en": "China Telecom TeleAI 285B-total / 17B-active open MoE model with 1M context. On Dec 1, 2026 the SiliconFlow pricing page lists input, output, and cached input as free during launch; the launch announcement sets free API usage through Dec 15, 2026, followed by 80% off (20% of standard price) from Dec 16 to Dec 20, 2026. Standard post-promo CNY rates are unpublished; cache_write is unlisted.",
-      "source_url": "https://siliconflow.cn/pricing",
-      "checked_at": "2026-12-13",
-      "updated_at": "2026-12-01",
-      "valid_until": "2026-12-15",
+      "scope_zh": "国内 API · 常规收费 · XingChenAGI/Xing4.1-Preview",
+      "scope_en": "Domestic API · standard rates · XingChenAGI/Xing4.1-Preview",
+      "note_zh": "中国电信星辰大模型千亿参数开源 MoE 模型（总参数 285B、激活 17B，1M 上下文）。2026-12-01 至 12-15 上线免费、12-16 至 12-20 限时 2 折。2026-12-25 实测硅基流动国内站公开定价页（https://www.siliconflow.cn/pricing），已恢复常规收费：输入 ¥0.30 / 输出 ¥1.20 / 缓存读取 ¥0.015 每百万 tokens；未单列缓存写入价。",
+      "note_en": "China Telecom TeleAI 285B-total / 17B-active open MoE model with 1M context. Launch promos ran free Dec 1–15, 2026 and 80% off Dec 16–20, 2026. Re-checked on Dec 25, 2026 at https://www.siliconflow.cn/pricing: standard rates are now ¥0.30 input / ¥1.20 output / ¥0.015 cached read per million tokens; cache_write is unlisted.",
+      "source_url": "https://www.siliconflow.cn/pricing",
+      "checked_at": "2026-12-25",
+      "updated_at": "2026-12-25",
       "offers": [
         {
           "id": "launch-free",
           "type": "free",
           "kind": "limited-time",
-          "status": "pending",
+          "status": "paused",
           "models": [
             "XingChenAGI/Xing4.1-Preview"
           ],
           "source_url": "https://siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
-          "checked_at": "2026-12-10",
+          "checked_at": "2026-12-25",
           "conditions_zh": "硅基流动国内站上线免费活动：即日起至 2026-12-15 开发者可免费调用 Xing4.1-Preview；2026-12-16 至 2026-12-20 享限时 2 折优惠（标准原价暂未公布）。",
           "conditions_en": "Launch promotion on SiliconFlow China: Xing4.1-Preview API usage is free through Dec 15, 2026, then 80% off (20% of list price) from Dec 16 through Dec 20, 2026 (standard list rates not yet published).",
           "eligibility_zh": "硅基流动平台开发者",
@@ -4438,8 +4437,8 @@
           "card_required": "unknown",
           "starts_at": null,
           "ends_at": null,
-          "end_note_zh": "官网公告免费期至 2026-12-15（未公布具体时刻与时区），12-16 至 12-20 转限时 2 折",
-          "end_note_en": "Official announcement states free through Dec 15, 2026 without cutoff timestamp or timezone; 80% off runs Dec 16–20",
+          "end_note_zh": "官网公告免费期至 2026-12-15、2 折至 2026-12-20；2026-12-25 复核公开定价页已恢复常规收费 ¥0.30/¥1.20/¥0.015。",
+          "end_note_en": "Official promo stated free through Dec 15 and 80% off through Dec 20, 2026; re-checked Dec 25, 2026 and standard rates ¥0.30/¥1.20/¥0.015 are live.",
           "quota_zh": "活动期内输入、输出与缓存读取免费（具体并发/限流遵循平台规则）",
           "quota_en": "Input, output, and cache read are free during the launch window subject to platform rate limits",
           "price": {
@@ -6419,6 +6418,52 @@
           "end_note_en": "As of 2026-10-25 the model page listed only standard prices with no promotion text; no end date was published; GA standard rates replaced the preview standard rates from 2026-10-05"
         }
       ]
+    },
+    {
+      "id": "mistral-5-nano",
+      "category": "api",
+      "provider": "Mistral AI",
+      "name": "Mistral 5 Nano (Preview)",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 0.105,
+        "output": 0.3,
+        "cached": 0.0125,
+        "cache_write": null
+      },
+      "scope_zh": "官方 API · Preview · 95B 总参 / 7B 激活",
+      "scope_en": "Official API · Preview · 95B total / 7B active",
+      "note_zh": "2026-12-17 发布的 Mistral 5（NemoChonk）开放权重预览系列，与 NVIDIA 及 Nemotron Coalition 合作预训练。2026-12-25 实测官方博客（mistral.ai/news/mistral-5/）列明预览 API 价格：输入 $0.105、缓存输入 $0.0125、输出 $0.30 每百万 tokens；未公布缓存写入价。",
+      "note_en": "Open-weight preview released Dec 17, 2026 (NemoChonk family), co-pretrained with NVIDIA and the Nemotron Coalition. Checked Dec 25, 2026 on mistral.ai/news/mistral-5/: preview API pricing is $0.105 input, $0.0125 cached input, and $0.30 output per million tokens; cache_write is unlisted.",
+      "source_url": "https://mistral.ai/news/mistral-5/",
+      "checked_at": "2026-12-25",
+      "updated_at": "2026-12-17",
+      "offers": []
+    },
+    {
+      "id": "mistral-5-flash",
+      "category": "api",
+      "provider": "Mistral AI",
+      "name": "Mistral 5 Flash (Preview)",
+      "currency": "USD",
+      "billing": "token",
+      "status": "verified",
+      "price": {
+        "input": 0.21,
+        "output": 0.6,
+        "cached": 0.025,
+        "cache_write": null
+      },
+      "scope_zh": "官方 API · Preview · 422B 总参 / 24B 激活",
+      "scope_en": "Official API · Preview · 422B total / 24B active",
+      "note_zh": "2026-12-17 发布的 Mistral 5（NemoChonk）开放权重预览系列，与 NVIDIA 及 Nemotron Coalition 合作预训练。2026-12-25 实测官方博客（mistral.ai/news/mistral-5/）列明预览 API 价格：输入 $0.21、缓存输入 $0.025、输出 $0.60 每百万 tokens；未公布缓存写入价。",
+      "note_en": "Open-weight preview released Dec 17, 2026 (NemoChonk family), co-pretrained with NVIDIA and the Nemotron Coalition. Checked Dec 25, 2026 on mistral.ai/news/mistral-5/: preview API pricing is $0.21 input, $0.025 cached input, and $0.60 output per million tokens; cache_write is unlisted.",
+      "source_url": "https://mistral.ai/news/mistral-5/",
+      "checked_at": "2026-12-25",
+      "updated_at": "2026-12-17",
+      "offers": []
     },
     {
       "id": "opencode-mistral-large-4",
